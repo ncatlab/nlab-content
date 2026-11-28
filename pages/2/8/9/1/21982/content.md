@@ -275,6 +275,9 @@ Also, actual checks of the proposal that D-brane charge is given by K-theory, vi
 * {#FredenhagenQuella05} [[Stefan Fredenhagen]], [[Thomas Quella]]: *Generalised permutation branes*, JHEP 0511:004 (2005) \[<a href="https://arxiv.org/abs/hep-th/0509153">arXiv:hep-th/0509153</a>, <a href="https://iopscience.iop.org/article/10.1088/1126-6708/2005/11/004">doi:10.1088/1126-6708/2005/11/004</a>\]
   > "It might surprise that despite all the progress that has been made in understanding branes on group manifolds, there are usually not enough D-branes known to explain the whole charge group predicted by (twisted) K-theory. \[...\]  it is fair to say that a satisfactory answer is still missing."
 
+* Samuel Monnier: *New WZW D-branes from the algebra of Wilson loop operators*, JHEP10 (2009) 016 \[<a href="https://doi.org/10.1088/1126-6708/2009/10/016">doi:10.1088/1126-6708/2009/10/016</a>, [arXiv:0907.2921](https://arxiv.org/abs/0907.2921)\]
+  > "K-theory predicts that D-branes on a Lie group of rank $t$ can carry $2r-1$ different types of charges (one of which is the D0-brane charge), but so far D-branes carrying all of the possible charges are known only for $SU(2)$ and $SU(3)$ (see [26] for a recent account). One may wonder if the D-branes constructed here may carry some of the missing charges. Unfortunately, the sequence of flows displayed above shows that they cannot carry any charge other than the D0-brane charge."
+
 The closest available towards an actual check of the argument for K-theory via [[Sen's conjecture|open superstring tachyon condensation]] ([Witten 98, Section 3](#Witten98)) seems to be
 
 * {#Erler13} [[Theodore Erler]]: _Analytic Solution for Tachyon Condensation in Berkovits' Open Superstring Field Theory_, JHEP 1311 (2013) 007 \[<a href="https://doi.org/10.1007/JHEP11(2013)007">doi:10.1007/JHEP11(2013)007</a>, [arXiv:1308.4400](https://arxiv.org/abs/1308.4400)\]
