@@ -1245,7 +1245,7 @@ On this non-nilpotent generalization see also:
 * [[Urtzi Buijs]], [[Yves Félix]], [[Aniceto Murillo]], [[Daniel Tanré]], _Homotopy theory of complete Lie algebras and Lie models of simplicial sets_, Journal of Topology (2018) 799-825 ([arXiv:1601.05331](https://arxiv.org/abs/1601.05331), [doi:10.1112/topo.12073](https://doi.org/10.1112/topo.12073))
 
 
-Emphasis of the role of [[de Rham complexes]] of [[smooth manifolds]])
+Emphasis of the role of [[de Rham complexes]] of [[smooth manifolds]]:
 
 * {#GriffithsMorgan13} [[Phillip Griffiths]], [[John Morgan]]: *Rational Homotopy Theory and Differential Forms*,  Progress in Mathematics **16**, Birkhäuser (2013) &lbrack;[doi:10.1007/978-1-4614-8468-4](https://doi.org/10.1007/978-1-4614-8468-4)&rbrack;
 
@@ -1273,14 +1273,13 @@ Survey and review:
 
 * {#Ivanov22} [[Sergei O. Ivanov]], _An Overview of Rationalization Theories of Non-simply Connected Spaces and Non-nilpotent Groups_, Acta. Math. Sin.-English Ser. **38**  (2022) 1705–1721 &lbrack;[arXiv:2111.10694](https://arxiv.org/abs/2111.10694), [doi:10.1007/s10114-022-2063-9](https://doi.org/10.1007/s10114-022-2063-9)&rbrack;
 
-Review that makes the [[L-infinity algebra]] aspect completely manifest:
+Review that makes the [[L-infinity algebra|$L_\infty$-algebra]] aspect manifest:
 
-* {#BuijsFelixMurillo12} [[Urtzi Buijs]], [[Yves Félix]], [[Aniceto Murillo]], _$L_\infty$-rational homotopy of mapping spaces_,  published as _$L_\infty$-models of based mapping spaces_,  J. Math. Soc. Japan Volume 63, Number 2 (2011), 503-524 ([arXiv:1209.4756](https://arxiv.org/abs/1209.4756), [doi:10.2969/jmsj/06320503](https://doi.org/10.2969/jmsj/06320503))
-
+* {#BuijsFelixMurillo12} [[Urtzi Buijs]], [[Yves Félix]], [[Aniceto Murillo]]: _$L_\infty$-rational homotopy of mapping spaces_,  published as: _$L_\infty$-models of based mapping spaces_,  J. Math. Soc. Japan **63** 2 (2011) 503--524 &lbrack;[arXiv:1209.4756](https://arxiv.org/abs/1209.4756), [doi:10.2969/jmsj/06320503](https://doi.org/10.2969/jmsj/06320503)&rbrack;
   > (which otherwise is about [[Sullivan models of mapping spaces]]).
 
 
-* [[Alexander A. Voronov]], *Rational Homotopy Theory*,  in *[[Encyclopedia of Mathematical Physics 2nd ed]]*, Elsevier (2024) &lbrack;[arXiv:2404.00939](https://arxiv.org/abs/2404.00939)&rbrack;
+* [[Alexander A. Voronov]], *Rational Homotopy Theory*, in: *[[Encyclopedia of Mathematical Physics 2nd ed]]* **4**, Academic Press (2025) 24--38 &lbrack;[arXiv:2404.00939](https://arxiv.org/abs/2404.00939), [doi:10.1016/B978-0-323-95703-8.00207-X](http://doi.org/10.1016/B978-0-323-95703-8.00207-X)&rbrack;
 
 More on the Quillen model:
 
