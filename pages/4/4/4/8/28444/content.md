@@ -29,7 +29,7 @@ $$
   \,.
 $$
 
-Passing to [[ordinary homology|ordinary]] [[homology of loop spaces|homology of the loop space]] with [[coefficients]] in a [[finite field]], $H_\bullet\big( \Omega^n X; \mathbb{F}_p \big)$, the *Dyer-Lashof operations* are essentially the pushforward/images in homology under the binary operation $\mu_2$
+Passing to [[ordinary homology|ordinary]] [[homology of loop spaces|homology of the loop space]] with [[coefficients]] in a [[finite field]], $H_\bullet\big( \Omega^n X; \mathbb{F}_p \big)$, the *Dyer-Lashof operations* are essentially the [[pushforward]]/[[images]] in [[ordinary homology|homology]] under the binary operation $\mu_2$,
 
 $$
   H_\bullet\big(
