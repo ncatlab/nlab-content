@@ -14,9 +14,9 @@
 =--
 =--
 
-#Contents#
-* table of contents
-{:toc}
+
+\tableofcontents
+
 
 ## Idea
 
@@ -155,10 +155,9 @@ A clean formulation and review is provided in
 
 and
 
-* Kim Laine, _Geometric and topological aspects of Type IIB D-branes_, Master thesis ([arXiv:0912.0460](http://arxiv.org/abs/0912.0460))
- {#Laine}
+* {#Laine2009} Kim Laine: _Geometric and topological aspects of Type IIB D-branes_, Masters thesis, Helsinki (2009) &lbrack;[arXiv:0912.0460](http://arxiv.org/abs/0912.0460)&rbrack;
+  > (the discussion of FW-anomaly cancellation with finite-rank gauge bundles is towards the very end, culminating in equation (3.41)) 
 
-In ([Laine](#Laine)) the discussion of FW-anomaly cancellation with finite-rank gauge bundles is towards the very end, culminating in equation (3.41).
 
 A discussion from the point of view of [[higher geometric quantization]] or [[extended prequantum field theory]] is at the end of
 
@@ -170,22 +169,22 @@ Lecture notes along these lines are in _[Lagrangians and Action functionals -- 3
 
 The [[KK-theory]]-description of the FEK anomaly used above is discussed in 
 
-* [[Joost Nuiten]], _[[schreiber:master thesis Nuiten|Cohomological quantization of local prequantum boundary field theory]]_, master thesis, August 2013
- {#Nuiten}
+* {#Nuiten} [[Joost Nuiten]]: _[[schreiber:master thesis Nuiten|Cohomological quantization of local prequantum boundary field theory]]_, Masters Thesis, Utrecht (2013)
+ 
 
-### Relation to shifted C-field flux
+### Lift to 11D
 
-On relating the [[Freed-Witten anomaly]] to the [[shifted C-field flux quantization]]:
+On lifting the [[Freed-Witten anomaly]] to [[M-theory]].
 
-On [[D4-branes]]:
+For [[D4-branes]]:
 
-* [[Edward Witten]], Section 2 of: _Duality Relations Among Topological Effects In String Theory_, JHEP 0005:031, 2000 ([arXiv:hep-th/9912086](https://arxiv.org/abs/hep-th/9912086))
+* [[Edward Witten]], Section 2 and (5.10) of: _Duality Relations Among Topological Effects In String Theory_, JHEP 0005:031 (2000) &lbrack;[arXiv:hep-th/9912086](https://arxiv.org/abs/hep-th/9912086), [doi:10.1088/1126-6708/2000/05/031](https://doi.org/10.1088/1126-6708/2000/05/031)&rbrack;
 
-On [[D6-branes]]:
+For [[D6-branes]]:
 
-* [[Sergei Gukov]], [[James Sparks]], p. 21 of: _M-Theory on $Spin(7)$ Manifolds_, Nucl. Phys. B625 (2002) 3-69 ([arXiv:hep-th/0109025](https://arxiv.org/abs/hep-th/0109025))
+* [[Sergei Gukov]], [[James Sparks]]; p. 21 of: _M-Theory on $Spin(7)$ Manifolds_, Nucl. Phys. B **625** (2002) 3--69 &lbrack;[arXiv:hep-th/0109025](https://arxiv.org/abs/hep-th/0109025), <a href="https://doi.org/10.1016/S0550-3213(02)00018-4">doi:10.1016/S0550-3213(02)00018-4</a>&rbrack;
 
-* [[James Sparks]], _Global Worldsheet Anomalies from M-Theory_, JHEP 0408:037, 2004 ([arXiv:hep-th/0310147](https://arxiv.org/abs/hep-th/0310147))
+* [[James Sparks]]: _Global Worldsheet Anomalies from M-Theory_, JHEP 0408:037 (2004) &lbrack;[arXiv:hep-th/0310147](https://arxiv.org/abs/hep-th/0310147), [doi:10.1088/1126-6708/2004/08/037](https://doi.org/10.1088/1126-6708/2004/08/037)&rbrack;
 
 
 
