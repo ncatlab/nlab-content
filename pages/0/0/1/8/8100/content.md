@@ -113,39 +113,32 @@ is called the corresponding _[[D-brane charge]]_.
 
 The special case where the class of the restriction of the [[B-field]] to the D-brane _equals_ the third [[integral Stiefel-Whitney class]] of the D-brane was discussed in
 
-* [[Daniel Freed]], [[Edward Witten]], _Anomalies in String Theory with D-Branes_ ([arXiv:hep-th/9907189](http://arxiv.org/abs/hep-th/9907189))
+* [[Daniel Freed]], [[Edward Witten]], _Anomalies in String Theory with D-Branes_, Asian J.Math. **3** (1999) 819 &lbrack;[arXiv:hep-th/9907189](http://arxiv.org/abs/hep-th/9907189), [doi:10.4310/AJM.1999.v3.n4.a6](https://doi.org/10.4310/AJM.1999.v3.n4.a6)&rbrack;
 
 The generalization to the case that the two classes differ by a [[torsion]] class was considered in
 
-* {#Kapustin99} [[Anton Kapustin]], _D-branes in a topologically nontrivial B-field_, Adv. Theor. Math. Phys. 4, no. 1, pp. 127&#8211;154 (2000), ([arXiv:hep-th/9909089](http://arxiv.org/abs/hep-th/9909089))
+* {#Kapustin99} [[Anton Kapustin]]: _D-branes in a topologically nontrivial B-field_, Adv. Theor. Math. Phys. **4** 1 (2000) 127--154 &lbrack;[arXiv:hep-th/9909089](http://arxiv.org/abs/hep-th/9909089)&rbrack;
 
-Aspects of the interpretation of this by [[push-forward in generalized cohomology]] in [[twisted K-theory]] are formalized in 
+Aspects of the interpretation of this by [[push-forward in generalized cohomology]] in [[twisted K-theory]]:
 
-* [[Alan Carey]], [[Bai-Ling Wang]], _Thom isomorphism and Push-forward map in twisted K-theory_ ([arXiv:math/0507414](http://arxiv.org/abs/math/0507414))
- {#CareyWang05}
+* {#CareyWang05} [[Alan Carey]], [[Bai-Ling Wang]]: _Thom isomorphism and Push-forward map in twisted K-theory_ &lbrack;[arXiv:math/0507414](http://arxiv.org/abs/math/0507414)&rbrack;
+ 
 
-and section 10 of
+* {#AndoBlumbergGepner10} [[Matthew Ando]], [[Andrew Blumberg]], [[David Gepner]]; section 10 of: _Twists of K-theory and TMF_, in Robert S. Doran, Greg Friedman, [[Jonathan Rosenberg]] (eds.): _Superstrings, Geometry, Topology, and $C^*$-algebras_, Proceedings of Symposia in Pure Mathematics [vol 81](http://www.ams.org/bookstore-getitem/item=PSPUM-81), American Mathematical Society &lbrack;[arXiv:1002.3004](http://arxiv.org/abs/1002.3004)&rbrack;
+   > (which discusses twists as [[(infinity,1)-module bundles|$(\infty,1)$-module bundles]]).
 
-* [[Matthew Ando]], [[Andrew Blumberg]], [[David Gepner]], _Twists of K-theory and TMF_, in Robert S. Doran, Greg Friedman, [[Jonathan Rosenberg]], _Superstrings, Geometry, Topology, and $C^*$-algebras_, Proceedings of Symposia in Pure Mathematics [vol 81](http://www.ams.org/bookstore-getitem/item=PSPUM-81), American Mathematical Society ([arXiv:1002.3004](http://arxiv.org/abs/1002.3004))
- {#AndoBlumbergGepner10}
+The formulation by postcomposition with [[dual morphisms]] in [[KK-theory]] which we use above is based on: 
 
-(which discusses twists as [[(infinity,1)-module bundles]]).
+* {#BrodzkiMathaiRosenbergSzabo06} [[Jacek Brodzki]], [[Varghese Mathai]], [[Jonathan Rosenberg]], [[Richard Szabo]]; section 7 of:: _D-Branes, RR-Fields and Duality on Noncommutative Manifolds_, Commun. Math. Phys. **277** (2008) 643--706 &lbrack;[arXiv:hep-th/0607020](http://arxiv.org/abs/hep-th/0607020)&rbrack;
+ 
+generalized to equivariant [[KK-theory]] in
 
-The formulation by postcomposition with [[dual morphisms]] in [[KK-theory]] which we use above is based on the observations in section 7 of 
+* {#Tu06} [[Jean-Louis Tu]]: _Twisted K-theory and Poincar&#233; duality_ &lbrack;[arXiv:math/0609556](http://arxiv.org/abs/math/0609556)&rbrack;
+ 
 
-* Jacek Brodzki, [[Varghese Mathai]], [[Jonathan Rosenberg]], [[Richard Szabo]], _D-Branes, RR-Fields and Duality on Noncommutative Manifolds_, Commun. Math. Phys. 277:643-706,2008 ([arXiv:hep-th/0607020](http://arxiv.org/abs/hep-th/0607020))
- {#BrodzkiMathaiRosenbergSzabo06}
+A clean formulation and review:
 
-and generalized to equivariant [[KK-theory]] in
-
-* [[Jean-Louis Tu]], _Twisted K-theory and Poincar&#233; duality_ ([arXiv:math/0609556](http://arxiv.org/abs/math/0609556))
- {#Tu06}
-
-
-
-A clean formulation and review is provided in
-
-* Loriano Bonora, Fabio Ferrari Ruffino, Raffaele Savelli, _Classifying A-field and B-field configurations in the presence of D-branes_ ([arXiv:0810.4291](http://arxiv.org/abs/0810.4291))
+* Loriano Bonora, Fabio Ferrari Ruffino, Raffaele Savelli, _Classifying A-field and B-field configurations in the presence of D-branes_ &lbrack;[arXiv:0810.4291](http://arxiv.org/abs/0810.4291)&rbrack;
 
 * Fabio Ferrari Ruffino, _Topics on topology and superstring theory_ ([arXiv:0910.4524](http://arxiv.org/abs/0910.4524))
 
