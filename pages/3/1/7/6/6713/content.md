@@ -439,12 +439,11 @@ The need for [[twisted spin^c structures]] as [[quantum anomaly]]-cancellaton co
 
 More details are in 
 
-* [[Anton Kapustin]], _D-branes in a topologically nontrivial B-field_ , Adv. Theor. Math. Phys.
-4, no. 1, pp. 127&#8211;154 (2000), ([arXiv:hep-th/9909089](http://arxiv.org/abs/hep-th/9909089))
+* [[Anton Kapustin]], _D-branes in a topologically nontrivial B-field_ , Adv. Theor. Math. Phys. **4** 1 (2000) 127--154 &lbrack;[arXiv:hep-th/9909089](http://arxiv.org/abs/hep-th/9909089)&rbrack;
 
 A clean review is provided in
 
-* Kim Laine, _Geometric and topological aspects of Type IIB D-branes_ ([arXiv:0912.0460](http://arxiv.org/abs/0912.0460))
+* {#Laine2009} Kim Laine: _Geometric and topological aspects of Type IIB D-branes_, Masters thesis, Helsinki (2009) &lbrack;[arXiv:0912.0460](http://arxiv.org/abs/0912.0460)&rbrack;
 
 For more see at _[[Freed-Witten anomaly cancellation]]_.
 
