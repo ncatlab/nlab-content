@@ -4,8 +4,15 @@ With Imtak Jeon and Kanghoon Lee, Park developed a differential geometry that tr
 
 Stephen Angus, Kyoungho Cho and Park formulated the [Einstein Double Field Equation](https://ncatlab.org/nlab/show/double+field+theory#einstein_double_field_equation) as the unified field equation for the universal massless sector of closed string theory. In a Riemannian parametrization, this $\mathrm{O}(D,D)$-covariant equation encodes the equations of motion for the spacetime metric, the two-form field and the dilaton in the NS–NS sector.
 
-* [Homepage](https://park.sogang.ac.kr/)
-* [Gravity of Closed Strings](https://park.sogang.ac.kr/research-program/) (research program)
+* [personal page](https://park.sogang.ac.kr/)
+
+* [research program](https://park.sogang.ac.kr/research-program/)
+
+* [GoogleScholar page](https://scholar.google.com/citations?user=7rn7vo0AAAAJ&hl=en)
+
+* [inSpire page](https://inspirehep.net/authors/994237)
+
+* [ResearchGate page](https://www.researchgate.net/profile/Jeong-Hyuck-Park)
 
 ## Selected writings
 
