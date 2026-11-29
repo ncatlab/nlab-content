@@ -19,7 +19,23 @@
 
 ## Idea
 
+_Double field theory_ (DFT) is a low-energy theory of gravity for the universal massless sector of closed string theory. It extends [[general relativity]] by treating the spacetime metric $g_{\mu\nu}$, the two-form gauge field $B_{\mu\nu}$ and the [[dilaton]] $\phi$ together as gravitational fields.
+
+In 1993, Warren Siegel used independent left and right frames to describe the metric and the two-form so that $O(d,d)$ duality acts linearly ([Siegel 1993a](#Siegel1993a)). He then extended spacetime duality to superspace using an enlarged coordinate space ([Siegel 1993b](#Siegel1993b)). [Hull and Zwiebach (2009)](#HullZwiebach2009) later derived a cubic action for massless fields on a doubled torus from closed string field theory. In the generalized metric formulation of [Hohm, Hull and Zwiebach (2010)](#HohmHullZwiebach2010b), the spacetime metric and the two-form combine into a single generalized metric on the doubled space, making [[T-duality]] manifest.
+
 The term _double field theory_ has come to be used for [[field theory]] ([[prequantum field theory]]/[[quantum field theory]]) on [[spacetimes]] which are [[T-folds]] ([[doubled geometries]]) hence for "[[T-duality]]-[[equivariance|equivariant]] field theory".
+
+### Einstein Double Field Equation
+
+At two-derivative order, the _Einstein Double Field Equation_ of [Angus, Cho and Park (2018)](#AngusChoPark2018) is a unified field equation for the universal massless sector of closed string theory. It takes the $\mathrm{O}(D,D)$-covariant form
+
+$$
+  G_{AB} = T_{AB} \,.
+$$
+
+Here $A,B$ are doubled indices, $G_{AB}$ is the Einstein tensor constructed from the generalized metric and the generalized dilaton, and $T_{AB}$ is the energy-momentum tensor of the matter coupled to these fields. This normalization absorbs the gravitational coupling into $T_{AB}$, as in [Park (2025), §2.8](#Park2025DFT).
+
+On a physical section with the usual Riemannian parametrization, this tensor equation encodes three sets of equations of motion. The symmetric and antisymmetric parts of its mixed projection give the equations for the spacetime metric $g_{\mu\nu}$ and the two-form gauge field $B_{\mu\nu}$, respectively. Its scalar part gives the dilaton equation. Together these govern the massless NS–NS fields.
 
 ## Proposal of formalization in para-Hermitian geometry
 
@@ -221,6 +237,12 @@ Double field theory is supposed to formalize the [[non-geometric backgrounds]] o
 
 Original articles:
 
+Siegel's early frame and superspace formulations of duality are given in
+
+* {#Siegel1993a} Warren Siegel, _Two-vierbein formalism for string-inspired axionic gravity_, Phys. Rev. D **47** (1993), 5453–5459 ([arXiv:hep-th/9302036](https://arxiv.org/abs/hep-th/9302036), [doi:10.1103/PhysRevD.47.5453](https://doi.org/10.1103/PhysRevD.47.5453)).
+
+* {#Siegel1993b} Warren Siegel, _Superspace duality in low-energy superstrings_, Phys. Rev. D **48** (1993), 2826–2837 ([arXiv:hep-th/9305073](https://arxiv.org/abs/hep-th/9305073), [doi:10.1103/PhysRevD.48.2826](https://doi.org/10.1103/PhysRevD.48.2826)).
+
 The idea of "doubled spacetime geometry" is a variant of the idea of [[T-folds]], due to
 
 * {#Hull06} [[Chris Hull]], _Doubled geometry and T-folds_ JHEP0707:080,2007  ([arXiv:hep-th/0605149](http://arxiv.org/abs/hep-th/0605149))
@@ -236,13 +258,29 @@ The terminology "section condition" in double field hteory originates with the f
 
 The coinage of the term "double field theory" for field theory on such doubled geometry goes back to
 
-* [[Chris Hull]], [[Barton Zwiebach]], _Double Field Theory_, JHEP 0909:099,2009 ([arXiv:0904.4664](http://arxiv.org/abs/0904.4664))
+* {#HullZwiebach2009} [[Chris Hull]], [[Barton Zwiebach]], _Double Field Theory_, JHEP 0909:099,2009 ([arXiv:0904.4664](http://arxiv.org/abs/0904.4664))
+
+The background-independent action and its generalized metric formulation were developed in
+
+* {#HohmHullZwiebach2010a} [[Olaf Hohm]], [[Chris Hull]], [[Barton Zwiebach]], _Background independent action for double field theory_, JHEP **07** (2010), 016 ([arXiv:1003.5027](https://arxiv.org/abs/1003.5027)).
+
+* {#HohmHullZwiebach2010b} [[Olaf Hohm]], [[Chris Hull]], [[Barton Zwiebach]], _Generalized metric formulation of double field theory_, JHEP **08** (2010), 008 ([arXiv:1006.4823](https://arxiv.org/abs/1006.4823)).
+
+For a differential geometry treating the metric, two-form and dilaton together, see
+
+* {#JeonLeePark2011} Imtak Jeon, Kanghoon Lee, [[Jeong-Hyuck Park]], _Stringy differential geometry, beyond Riemann_, Phys. Rev. D **84** (2011), 044022 ([arXiv:1105.6294](https://arxiv.org/abs/1105.6294)).
+
+The field equation with matter sources is derived in
+
+* {#AngusChoPark2018} Stephen Angus, Kyoungho Cho, [[Jeong-Hyuck Park]], _Einstein double field equations_, Eur. Phys. J. C **78** (2018), 500 ([arXiv:1804.00964](https://arxiv.org/abs/1804.00964), [doi:10.1140/epjc/s10052-018-5982-y](https://doi.org/10.1140/epjc/s10052-018-5982-y)).
 
 Review:
 
 * Gerardo Aldazabal, Diego Marques, Carmen Nunez: *Double Field Theory: A Pedagogical Review*, Class. Quant. Grav. **30** (2013) 163001 &lbrack;[arXiv:1305.1907](https://arxiv.org/abs/1305.1907), [doi:10.1088/0264-9381/30/16/163001](https://doi.org/10.1088/0264-9381/30/16/163001)&rbrack;
 
 * [[Olaf Hohm]], [[Dieter Lüst]], [[Barton Zwiebach]]: *The Spacetime of Double Field Theory: Review, Remarks, and Outlook*, **61** 10 (2013) 926-966 &lbrack;[arXiv:1309.2977](https://arxiv.org/abs/1309.2977), [doi:10.1002/prop.201300024](https://doi.org/10.1002/prop.201300024)&rbrack;
+
+* {#Park2025DFT} [[Jeong-Hyuck Park]], _Gravitational core of double field theory: lecture notes_, Eur. Phys. J. C **85** (2025), 1104 ([arXiv:2505.10163](https://arxiv.org/abs/2505.10163), [doi:10.1140/epjc/s10052-025-14813-7](https://doi.org/10.1140/epjc/s10052-025-14813-7)).
 
 See also:
 
