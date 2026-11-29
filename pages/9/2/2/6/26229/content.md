@@ -249,7 +249,7 @@ On ([[quantum measurement|quantum]]) [[measurement]] in [[quantum field theory]]
 
 On [[rational homotopy theory]] in [[mathematical physics]], such as in [[Hypothesis H]]:
 
-* [[Alexander A. Voronov]], *Rational Homotopy Theory*,  in *[[Encyclopedia of Mathematical Physics 2nd ed]]*, Elsevier (2024) &lbrack;[arXiv:2404.00939](https://arxiv.org/abs/2404.00939)&rbrack;
+* [[Alexander A. Voronov]], *Rational Homotopy Theory*, in: *[[Encyclopedia of Mathematical Physics 2nd ed]]* **4**, Academic Press (2025) 24--38 &lbrack;[arXiv:2404.00939](https://arxiv.org/abs/2404.00939), [doi:10.1016/B978-0-323-95703-8.00207-X](http://doi.org/10.1016/B978-0-323-95703-8.00207-X)&rbrack;
 
 On [[topological index|topological indices]] in [[solid state physics]] ([[topological phases of matter]]):
 
