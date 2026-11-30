@@ -4,7 +4,7 @@
 
 ## Selected writings
 
-On [[quantum simulation]] of [[topological order]] and [[anyon]] [[braiding]] on [[trapped-ion quantum computing|trapped-ion]]:
+On [[quantum simulation]] of [[topological order]] and [[anyon]] [[braiding]] on [[trapped-ion quantum computing|trapped-ion quantum computers]]:
 
 * [[Mohsin Iqbal]], [[Nathanan Tantivasadakarn]]: *Topological Order from Measurements and Feed-Forward on a Trapped Ion Quantum Computer*, Nature Communications Physics **7** (2024) 205 \[<a href="https://doi.org/10.1038/s42005-024-01698-3">doi:10.1038/s42005-024-01698-3</a>, [arXiv:2302.01917](https://arxiv.org/abs/2302.01917)\]
 
