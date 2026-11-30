@@ -3537,6 +3537,18 @@ Weekly colloquium, broadly on [[quantum systems]], with focus on [[quantum compu
 
 \linebreak
 
+* {#IqbalNov2026} 30 Nov 2026
+
+  [[Mohsin Iqbal]] ([Quantinuum](https://www.quantinuum.com/)):
+
+  **Realizing Non-Abelian Anyons and Topological Order on Trapped-Ion Hardware**
+
+  cf.: [arXiv:2601.20956](https://arxiv.org/abs/2601.20956)
+
+  > Non-Abelian [[anyons]] offer a way to encode [[quantum information]] nonlocally and manipulate it through [[braiding]] and fusion. Their realization on [[quantum materials|quantum hardware]] connects the physics of [[topological phases of matter|topological phases]] with the development of [[quantum computation]]. In this talk, I will review experiments on Quantinuum’s trapped-ion processors that realize [[topological order]] and non-Abelian [[anyons]]. After outlining [[topological order]] and anyonic [[particle statistics|statistics]], I will explain how [[quantum measurement|measurements]] and feed-forward prepare [[long-range entanglement|long-range entangled states]]. Examples include qubit and qutrit [[toric codes]], [[parafermion]] and charge-conjugation defects, and intrinsic non-Abelian order in [[dihedral group|$D_4$]] and [[symmetric group|$S_3$]] [[quantum double]] models. I will conclude with [[logical qbit|logical]] [[qutrits]] encoded in non-Abelian anyons and [universal computational primitives](quantum+logic+gate#UniversalGateSets) realized through [[braiding]] and fusion, including qutrit [[magic state|magic-state]] preparation.
+
+\linebreak
+
 
 
 ***
