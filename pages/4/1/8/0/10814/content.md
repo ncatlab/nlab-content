@@ -35,6 +35,15 @@ $$
 
 Here $A,B$ are doubled indices, $G_{AB}$ is the Einstein tensor constructed from the generalized metric and the generalized dilaton, and $T_{AB}$ is the energy-momentum tensor of the matter coupled to these fields. This normalization absorbs the gravitational coupling into $T_{AB}$, as in [Park (2025), §2.8](#Park2025DFT).
 
+The Einstein tensor obeys a differential Bianchi identity off shell. The energy-momentum tensor is conserved on shell, once the matter fields satisfy their Euler–Lagrange equations. Both divergences contract the derivative with the first tensor index.
+
+$$
+  \nabla_A G^{A}{}_{B} = 0 \quad \text{(off shell)}, \qquad
+  \nabla_A T^{A}{}_{B} = 0 \quad \text{(on shell)} \,.
+$$
+
+Here $\nabla_A$ is the semi-covariant derivative on the doubled space. In the divergences $\nabla_A G^{A}{}_{B}$ and $\nabla_A T^{A}{}_{B}$, the non-tensorial terms cancel. Both divergences are therefore fully covariant under generalized diffeomorphisms, even before imposing any equations of motion. The DFT connection preserves the $\mathrm{O}(D,D)$ pairing, the generalized metric and the dilaton density $e^{-2d}$. It is distinct from the Levi-Civita connection of the spacetime metric $g_{\mu\nu}$. In a Riemannian parametrization, the matter conservation law contains both the dilaton gradient and the three-form field strength $H$ in addition to spacetime Levi-Civita derivatives. See [Park (2025), Eqs. (1.6), (2.64)–(2.66), (2.115), (2.144) and (2.150)](#Park2025DFT).
+
 On a physical section with the usual Riemannian parametrization, this tensor equation encodes three sets of equations of motion. The symmetric and antisymmetric parts of its mixed projection give the equations for the spacetime metric $g_{\mu\nu}$ and the two-form gauge field $B_{\mu\nu}$, respectively. Its scalar part gives the dilaton equation. Together these govern the massless NS–NS fields.
 
 ## Proposal of formalization in para-Hermitian geometry
