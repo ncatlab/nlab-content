@@ -27,3 +27,7 @@ A **strict 2-natural transformation** (sometimes called simply a "2-natural tran
 [[!redirects 2-natural transformation]]
 [[!redirects 2-natural transformations]]
 [[!redirects strict 2-natural transformations]]
+
+## References
+
+* {#KellyStreet74} [[Max Kelly]], [[Ross Street]], p. 81 of *Review of the elements of 2-categories*, in: G.M. Kelly (ed.), Category Seminar, Lecture Notes in Mathematics **420** (1974) &lbrack;[doi:10.1007/BFb0063101](https://doi.org/10.1007/BFb0063101)&rbrack;
