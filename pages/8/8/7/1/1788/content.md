@@ -7,6 +7,7 @@
 
 ***
 
+
 Let $T$ be a [[2-monad]] on a [[2-category]] $\mathcal{K}$.  The objects of the double category $T \mathbf{Alg}$ are the $T$-algebras, the horizontal morphisms are the [[lax morphism|lax]] $T$-morphisms, and the vertical morphisms are the colax $T$-morphisms.  The 2-cells are 2-cells in $\mathcal{K}$ between composites of underlying morphisms, such that a certain cube of structure 2-cells commutes. Namely, a 2-cell in the double category $T \mathbf{Alg}$
 
 \begin{tikzcd}[cramped,sep=large]
