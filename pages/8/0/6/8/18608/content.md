@@ -41,6 +41,18 @@ While there exist several models for the [[quantum hadrodynamics]] in [[confinem
 A more fundamental approach to [[confinement|confined]] [[QCD]]/[[Yang-Mills theory|YM]] is *[[holographic QCD]]*, where notably the [[Skyrmion|Skyrme]] model with its predicted [[baryon]] [[masses]] appears as an emergent effect. 
 
 
+## Status
+ {#Status}
+
+By autumn 2026, an [[AI]] model by *OpenAI* produced [[Lean]]-[[proof assistant|certified]] proofs of some aspects of the problem of [[constructive field theory|constructive]] quantum [[Yang-Mills theory]] (cf. references [below](#ReferencesTheOpenAIProof)). A proof of the expected mass gap, however, is not yet claimed.
+
+<center>
+<a href="/nlab/files/YM-Mass-Gap-Status_2026-11-30.pdf">
+<img src="/nlab/files/YM-Mass-Gap-Status_2026-11-30.png" width="900">
+</a>
+</center>
+
+
 ## Related pages
 
 * [[spectral gap]]
@@ -239,12 +251,30 @@ and in the combination to [[D=3 Yang-Mills-Chern-Simons theory]] (suggested by [
 
 * [[Dimitra Karabali]], Chanju Kim, [[V. P. Nair]]: *Gauge invariant variables and the Yang-Mills-Chern-Simons theory*, Nucl. Phys. B **566** (2000) 331-347 &lbrack;[arXiv:hep-th/9907078](https://arxiv.org/abs/hep-th/9907078), <a href="https://doi.org/10.1016/S0550-3213(99)00701-4">doi:10.1016/S0550-3213(99)00701-4</a>\]
 
-
-### In solid state physics
-
 Discussion in [[solid state physics]]:
 
 * Alessandra N. Braga, Wagner P. Pires, Jeferson Danilo L. Silva, Danilo T. Alves, Van Sérgio Alves, *Renormalization of the band gap in 2D materials near an interface between two dielectrics* &lbrack;[arXiv:2306.04759](https://arxiv.org/abs/2306.04759)&rbrack;
+
+
+### The OpenAI proof
+ {#ReferencesTheOpenAIProof}
+
+* [OpenAI](https://openai.com/): *[Existence of quantum chromodynamics and completions of the Standard Model](https://openai.com/index/building-scientific-understanding-with-academic-communities/#existence-of-quantum-chromodynamics-and-completions-of-the-standard-model)* (26 Oct 2026)
+
+* [[Michael Douglas]] et al.: *Validation of the OpenAI Yang--Mills construction* (10 Nov 2026) &lbrack;[pdf](https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf)&rbrack;
+
+* *[Statement by the Yang-Mills Working Group - November 25, 2026 Update](https://www.kitp.ucsb.edu/statement-by-the-yangmills-working-group)*
+
+* [[Lean]] code: [github.com/yang-mills-group/OpenAI-YM-20261028](https://github.com/yang-mills-group/OpenAI-YM-20261028)
+
+\linebreak
+
+\linebreak
+
+
+\linebreak
+
+\linebreak
 
 [[!redirects Yang-Mills mass gap problem]]
 
