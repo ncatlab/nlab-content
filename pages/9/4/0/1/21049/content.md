@@ -22,7 +22,7 @@
 
 ## Idea
 
-A [[topological twist]] of [[supergravity]].
+A (semi-)[[topological twist]] of [[supergravity]].
 
 ## Related concepts
 
@@ -48,5 +48,5 @@ For [[type IIB supergravity]]:
 * [[Fabian Hahner]]: *On square-zero elements in the IIB supersymmetry algebra* &lbrack;[arXiv:2511.05659](https://arxiv.org/abs/2511.05659)&rbrack;
 
 
-
+[[!redirects semi-topologically twisted supergravity]]
 
