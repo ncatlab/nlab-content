@@ -175,6 +175,9 @@ On higher curvature corrections to [[heterotic supergravity]]:
 
 [[!redirects higher curvature corrections]]
 
+[[!redirects higher-curvature correction]]
+[[!redirects higher-curvature corrections]]
+
 [[!redirects higher order curvature correction]]
 [[!redirects higher order curvature corrections]]
 
