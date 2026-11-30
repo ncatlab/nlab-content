@@ -9,29 +9,62 @@ There is no natural 2-category that contains *both* lax and colax morphisms, sin
 
 ## Definition
 
-Let $T$ be a [[2-monad]] on a [[2-category]] $\mathcal{K}$.  The objects of the double category $T \mathbf{Alg}$ are the $T$-algebras, the horizontal morphisms are the [[lax morphism|lax]] $T$-morphisms, and the vertical morphisms are the colax $T$-morphisms.  The 2-cells are 2-cells in $\mathcal{K}$ between composites of underlying morphisms, such that a certain cube of structure 2-cells commutes: consider a square
+Let $T$ be a [[2-monad]] on a [[2-category]] $\mathcal{K}$.  The objects of the double category $T \mathbf{Alg}$ are the $T$-algebras, the horizontal morphisms are the [[lax morphism|lax]] $T$-morphisms, and the vertical morphisms are the colax $T$-morphisms.  The 2-cells are 2-cells in $\mathcal{K}$ between composites of underlying morphisms, such that a certain cube of structure 2-cells commutes. Namely, a 2-cell in the double category $T \mathbf{Alg}$
 
-\begin{tikzcd}
+\begin{tikzcd}[cramped,sep=large]
+	A & B \\
+	C & D
+	\arrow["{(f,\varphi)}", from=1-1, to=1-2]
+	\arrow["{(r,\rho)}"', from=1-1, to=2-1]
+	\arrow["{(s,\sigma)}", from=1-2, to=2-2]
+	\arrow["{(g,\gamma)}"', from=2-1, to=2-2]
+\end{tikzcd}
+
+is a 2-cell in $\mathcal{K}$
+
+\begin{tikzcd}[cramped,sep=large]
 	A & B \\
 	C & D
 	\arrow["f", from=1-1, to=1-2]
-	\arrow["h"', from=1-1, to=2-1]
-	\arrow["\alpha"', shorten <=4pt, shorten >=4pt, Rightarrow, from=1-2, to=2-1]
-	\arrow["g", from=1-2, to=2-2]
-	\arrow["k"', from=2-1, to=2-2]
+	\arrow["r"', from=1-1, to=2-1]
+	\arrow["\pi"', Rightarrow, shorten <=3mm, shorten >=3mm, from=1-2, to=2-1]
+	\arrow["s", from=1-2, to=2-2]
+	\arrow["g"', from=2-1, to=2-2]
 \end{tikzcd}
 
-where horizontal arrows are lax $T$-morphism, and vertical ones are colax. A 2-cell $\alpha : g f \Rightarrow k h$ fills the square and it is such that the equality of pasting diagrams 
+such that the following equality of pasting diagrams holds:
 
-\begin{tikzcd}[row sep=5mm]
-& TB \ar[shorten <=12mm,shorten >=12mm, Rightarrow, dddl, "\bar f"]\arrow[rd, "Tg"] \arrow[dd] & & & & TB\ar[shorten <=4mm,shorten >=4mm, Rightarrow, dd, "T\alpha"] \arrow[rd, "Tg"] & \\
-TA \arrow[ru, "Tf"] \arrow[dd,"a"'] & & TD\arrow[dd, "d"] & & TA \arrow[rd, "Th"] \arrow[ru, "Tf"] \arrow[dd, "a"'] & & TD \ar[shorten <=12mm,shorten >=12mm, Rightarrow, dddl, "\bar k"] \arrow[dd,"d"] \\
-& B\ar[shorten <=4mm,shorten >=4mm, Rightarrow, ur, "\tilde g"] \ar[shorten <=4mm,shorten >=4mm, Rightarrow, dd, "\alpha"]\arrow[rd,"g"] & & = & & TC \arrow[ru, "Tk"] \arrow[dd] & \\
-A \arrow[ru, "f"] \arrow[rd, "h"'] & & D & & A \arrow[rd, "h"'] \ar[shorten <=4mm,shorten >=4mm, Rightarrow, ur, "\tilde h"] && D \\
- & C \arrow[ru,"k"'] & & & & C \arrow[ru,"k"'] & 
+\begin{tikzcd}[cramped,column sep=scriptsize,row sep=2.25em]
+	& TB && B &&&& TB && B & \\
+	TA && A && D & {=} & TA && A && D \\
+	& TC && C &&&& TC && C
+	\arrow["b", from=1-2, to=1-4]
+	\arrow["\varphi", Rightarrow, shorten <=3mm, shorten >=3mm, from=1-2, to=2-3]
+	\arrow["s", from=1-4, to=2-5]
+	\arrow["\pi", Rightarrow, shorten <=8mm, shorten >=8mm, from=1-4, to=3-4]
+	\arrow["b", from=1-8, to=1-10]
+	\arrow["Ts", from=1-8, to=2-9]
+	\arrow["{T\pi}", Rightarrow, shorten <=8mm, shorten >=8mm, from=1-8, to=3-8]
+	\arrow["\sigma"', Rightarrow, shorten <=3mm, shorten >=3mm, from=1-10, to=2-9]
+	\arrow["s", from=1-10, to=2-11]
+	\arrow["Tf", from=2-1, to=1-2]
+	\arrow["a"{description}, from=2-1, to=2-3]
+	\arrow["Tr"', from=2-1, to=3-2]
+	\arrow["f", from=2-3, to=1-4]
+	\arrow["\rho"', Rightarrow, shorten <=3mm, shorten >=3mm, from=2-3, to=3-2]
+	\arrow["r"', from=2-3, to=3-4]
+	\arrow["Tf", from=2-7, to=1-8]
+	\arrow["Tr"', from=2-7, to=3-8]
+	\arrow["d"{description}, from=2-9, to=2-11]
+	\arrow["\gamma", Rightarrow, shorten <=3mm, shorten >=3mm, from=2-9, to=3-10]
+	\arrow["c"', from=3-2, to=3-4]
+	\arrow["g"', from=3-4, to=2-5]
+	\arrow["Tg"', from=3-8, to=2-9]
+	\arrow["c"', from=3-8, to=3-10]
+	\arrow["g"', from=3-10, to=2-11]
 \end{tikzcd}
 
-holds. This means that a certain diagram of 2-cells, that can be obtained translating the above equality into a commutative hexagon, is commutative.
+This means that a certain diagram of 2-morphisms is commutative.
  
 For a concrete example in the case of monoidal categories, take [[lax monoidal functors]] $F:A\to B$ and $K:C\to D$ and colax monoidal functors $G:B\to D$ and $H:A\to C$, this cube becomes two commutative hexagons for the composition and unit constraints:
 
@@ -63,7 +96,7 @@ If $\mathcal{K}$ is a [[strict 2-category]], then $T \mathbf{Alg}$ is a strict d
 
 ## References
 
-* [[Robert Paré]] and [[Marco Grandis]], _Multiple categories of generalised quintets_, Pubbl. Mat. Univ. Genova, Preprint 607 (2017), arXiv:[2511.15264](https://arxiv.org/abs/2511.15264)
+* {#PareGrandis17} [[Robert Paré]] and [[Marco Grandis]], _Multiple categories of generalised quintets_, Pubbl. Mat. Univ. Genova, Preprint 607 (2017), arXiv:[2511.15264](https://arxiv.org/abs/2511.15264)
 
 [[!redirects double category of algebras]]
 [[!redirects double category of T-algebras]]
