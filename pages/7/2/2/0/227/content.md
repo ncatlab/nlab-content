@@ -348,7 +348,7 @@ For $X$ a [[topological space]], the [[direct sum]] of its [[ordinary cohomology
 
 Lecture notes:
 
-* Arno Fehm, _Ringe_ ([pdf](http://www.math.uni-konstanz.de/~fehm/teaching/algebra/geyer2.pdf)) (in German)
+* Arno Fehm, _Ringe_ ([pdf](https://web.archive.org/web/20130626045123/http://www.math.uni-konstanz.de/~fehm/teaching/algebra/geyer2.pdf)) (in German)
 
 Textbook accounts:
 
