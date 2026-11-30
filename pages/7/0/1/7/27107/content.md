@@ -83,7 +83,7 @@ More general *surface codes*:
 [[!include anyonic topological order on tori -- references]]
 
 
-
+[[!redirects toric codes]]
 
 
 
