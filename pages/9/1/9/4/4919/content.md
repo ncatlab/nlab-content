@@ -1,5 +1,5 @@
 
-A. John Power is a Theoretical Computer Scientist working at the University of Bath, England.
+A. John Power is a theoretical computer scientist, currently an Honorary Professor in Computing at Macquarie University, Australia.
 
 * [MathGenealogy page](https://genealogy.math.ndsu.nodak.edu/id.php?id=35740)
 
