@@ -51,6 +51,8 @@ With this data a solution to the equation exists and is unique. ([Klainerman-Nic
 
   * [[Hamilton's equations]], [[de Donder-Weyl-Hamilton equation]]
 
+  * [Einstein Double Field Equation](https://ncatlab.org/nlab/show/double+field+theory#einstein_double_field_equation), an $O(D,D)$-covariant extension of the Einstein equation that unifies the field equations for the spacetime metric, the antisymmetric two-form, and the dilaton in the massless NS–NS sector of closed string theory.
+
 
 ## References
 
