@@ -102,6 +102,10 @@ $$
   \,.
 $$
 
+
+## The table of U-duality groups
+ {#TheTableOfUDualityGroups}
+
 Continuing in the other direction to $d = 10$ ($n = 1$) connects to the [[T-duality]] group $O(d,d,\mathbb{Z})$ of [[type II string theory]].
 
 [[!include U-duality -- table]]
