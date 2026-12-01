@@ -74,7 +74,7 @@ $$
 \circ\multiscripts{_d}{T\pi}{}
 \circ\multiscripts{}{\gamma}{_{T r}}
 $$
-where presubscript and postsubscript means [[whiskering|prewhiskering and postwhiskering]]. For pseudo $T$-algebras, the definition is the same ([Paré, Grandis 2017, Sect. 5.4](#PareGrandis17)).
+where presubscript and postsubscript means [[whiskering|prewhiskering and postwhiskering]]. There is also a double category of pseudo $T$-algebras, the definition is the same ([Paré, Grandis 2017, Sect. 5.4](#PareGrandis17)), and $T \mathbf{Alg}$ is a doubly full subcategory of it.
  
 For a concrete example in the case of monoidal categories, take [[lax monoidal functors]] $F:A\to B$ and $K:C\to D$ and colax monoidal functors $G:B\to D$ and $H:A\to C$, this cube becomes two commutative hexagons for the composition and unit constraints:
 
