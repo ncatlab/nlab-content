@@ -1,6 +1,6 @@
-Joost Nuiten is a postdoc in mathematics at Université de Montpellier
+Joost Nuiten is a maître de conférences in mathematics at the Institut de Mathématiques de Toulouse, Université Paul Sabatier.
 
-Joost Nuiten did his PhD student in mathematics at Utrecht University with [[Ieke Moerdijk]]; his Master in mathematics and physics at Utrecht University with [[Urs Schreiber]].
+Joost Nuiten did his PhD in mathematics at Utrecht University with [[Ieke Moerdijk]]; his Master in mathematics and physics at Utrecht University with [[Urs Schreiber]].
 
 * [personal page](https://www.math.univ-toulouse.fr/~jnuiten/)
 
