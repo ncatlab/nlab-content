@@ -37,7 +37,7 @@ and the so-called **alternative** laws
 
 * $(u u) v = u (u v) $
 
-* $(u v) v = (u v) v$
+* $(u v) v = u (v v)$
 
 and the **flexible** law
 
