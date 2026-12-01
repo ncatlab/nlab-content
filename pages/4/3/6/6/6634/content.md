@@ -28,7 +28,7 @@ $$\array{ T A & \overset{T f}{\to} & T B\\
 ^{a} \downarrow & \swArrow & \downarrow^{b}\\
 A & \underset{f}{\to} & B}$$
 
-satisfying some axioms.
+satisfying a multiplication and unit axioms ([Kelly, Street 1974, eqs. (3.17), (3.18)](#KellyStreet74)).
 
 If the 2-cell goes in the other direction, then we say $f$ is a **colax $T$-morphism** (or **oplax $T$-morphism**).  Equivalently, a colax $T$-morphism is a lax $T^{co}$-morphism, where $T^{co}$ is the induced 2-monad on the 2-cell dual $K^{co}$ (see [[opposite 2-category]]).
 
@@ -42,7 +42,7 @@ $$\array{ C & \overset{f}{\to} & D\\
 ^{c} \downarrow & \swArrow & \downarrow^{d}\\
 W C & \underset{W f}{\to} & W D}$$
 
-satisfying some axioms.
+satisfying a multiplication and unit axioms.
 
 Note that a lax morphism of algebras for the 2-comonad $W$ is a *colax* morphism of algebras for the 2-monad $W^{op}$.  The reason we choose to call this direction for coalgebras "lax" is that if $T$ is a 2-monad with a right [[adjoint functor|adjoint]] $T^*$, then $T^*$ automatically becomes a 2-comonad such that $T^*$-coalgebras are the same as $T$-algebras, and with the above definition, lax $T$-morphisms coincide with lax $T^*$-morphisms.
 
@@ -101,6 +101,8 @@ However, the 2-categories $T Alg_l$ and $T Alg_c$ are not so well-behaved; they 
 ## References
 
 * R. Blackwell, [[Max Kelly]], [[John Power]], _Two-dimensional monad theory_, ([doi](https://doi.org/10.1016/0022-4049%2889%2990160-6))
+
+* {#KellyStreet74} [[Max Kelly]], [[Ross Street]], *Review of the elements of 2-categories*, in: G.M. Kelly (ed.), Category Seminar, Lecture Notes in Mathematics **420** (1974) &lbrack;[doi:10.1007/BFb0063101](https://doi.org/10.1007/BFb0063101)&rbrack;
 
 The convention about lax morphisms for coalgebras is discussed in §2.3 of:
 
