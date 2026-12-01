@@ -20,7 +20,7 @@ Let $T$ be a [[2-monad]] on a [[2-category]] $\mathcal{K}$.  The objects of the 
 	\arrow["{(g,\gamma)}"', from=2-1, to=2-2]
 \end{tikzcd}
 
-is a 2-cell in $\mathcal{K}$
+(where the horizontal and vertical morphisms are respectively lax and colax $T$-morphisms) is a 2-cell in $\mathcal{K}$
 
 \begin{tikzcd}[cramped,sep=large]
 	A & B \\
@@ -36,7 +36,7 @@ such that the following equality of pasting diagrams holds:
 
 \begin{tikzcd}[cramped,column sep=scriptsize,row sep=2.25em]
 	& TB && B &&&& TB && B & \\
-	TA && A && D & {=} & TA && A && D \\
+	TA && A && D & {=} & TA && TA && D \\
 	& TC && C &&&& TC && C
 	\arrow["b", from=1-2, to=1-4]
 	\arrow["\varphi", Rightarrow, shorten <=3mm, shorten >=3mm, from=1-2, to=2-3]
@@ -64,7 +64,17 @@ such that the following equality of pasting diagrams holds:
 	\arrow["g"', from=3-10, to=2-11]
 \end{tikzcd}
 
-This means that a certain diagram of 2-morphisms is commutative.
+That is, we have:
+
+$$
+\multiscripts{_s}{\varphi}{}
+\circ\pi_a
+\circ\multiscripts{_g}{\rho}{}
+=\sigma_{T f}
+\circ\multiscripts{_d}{T\pi}{}
+\circ\multiscripts{}{\gamma}{_{T r}}
+$$
+where presubscript and postsubscript means [[whiskering|prewhiskering and postwhiskering]]. For pseudo $T$-algebras, the definition is the same ([Paré, Grandis 2017, Sect. 5.4](#PareGrandis17)).
  
 For a concrete example in the case of monoidal categories, take [[lax monoidal functors]] $F:A\to B$ and $K:C\to D$ and colax monoidal functors $G:B\to D$ and $H:A\to C$, this cube becomes two commutative hexagons for the composition and unit constraints:
 
