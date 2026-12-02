@@ -144,6 +144,11 @@ Further comments:
 
 * [[Michael R. Douglas]]: *The Yang–Mills Millennium problem*, Nature Reviews Physics **8** (2026) 86–97 &lbrack;[doi:10.1038/s42254-025-00909-2](https://doi.org/10.1038/s42254-025-00909-2)&rbrack;
 
+* Wojciech Dybalski, Yoh Tanimoto, Alexander Stottmeister: *Towards an understanding of the Yang-Mills Existence and Mass Gap problem* &lbrack;[arXiv:2612.00046](https://arxiv.org/abs/2612.00046)&rbrack;
+
+
+
+
 Notes reviewing more technical details of the problem:
 
 * Jay Yablon, _The Origins of QCD Confinement in Yang-Mills Gauge Theory_, January 2008 ([pdf](http://jayryablon.files.wordpress.com/2008/01/qcd-confinement-handout-10.pdf))
