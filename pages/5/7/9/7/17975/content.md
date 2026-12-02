@@ -14,9 +14,8 @@
 =--
 
 
-#Contents#
-* table of contents
-{:toc}
+\tableofcontents
+
 
 ## Idea
 
@@ -84,6 +83,10 @@ Review:
 * {#Lee17} Jae-Weon Lee, _Brief History of Ultra-light Scalar Dark Matter Models_ ([arXiv:1704.05057](https://arxiv.org/abs/1704.05057))
 
 * Luca Visinelli: *Axions as Dark Matter, Dark Energy, and Dark Radiation* &lbrack;[arXiv:2509.17059](https://arxiv.org/abs/2509.17059)&rbrack;
+
+* Andrew Eberhardt, Elisa G. M. Ferreira: *Ultralight fuzzy dark matter review* &lbrack;[arXiv:2507.00705](https://arxiv.org/abs/2507.00705)&rbrack;
+
+
 
 Computer simulation of [[structure formation]] with fuzzy dark matter:
 
