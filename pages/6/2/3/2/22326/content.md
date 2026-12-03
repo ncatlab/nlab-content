@@ -52,7 +52,8 @@ See also the [superspace discussion at $I_8$](I8#WhatIsKnownAndWhatIsOpen).
 
 * {#HoweTsimpis03} [[Paul Howe]], [[Dimitrios Tsimpis]], _On higher-order corrections in M theory_, JHEP **09** (2003) 038. §§4–6 give the four-form deformation complex, the sourced seven-form identity and the conditional uniqueness argument. [arXiv:hep-th/0305129](https://arxiv.org/abs/hep-th/0305129), [doi](https://doi.org/10.1088/1126-6708/2003/09/038)
 
-* {#SoueresTsimpis17} [[Bertrand Souères]], [[Dimitrios Tsimpis]], _Action principle and the supersymmetrization of Chern-Simons terms in eleven-dimensional supergravity_, Physical Review D **95** (2017) 026013. §4.2 and Appendix C give the sufficient condition and the representation checks. §4.3 treats extension beyond first order. [arXiv:1612.02021](https://arxiv.org/abs/1612.02021), [doi](https://doi.org/10.1103/PhysRevD.95.026013)
+* {#SoueresTsimpis17} [[Bertrand Souères]], [[Dimitrios Tsimpis]]: _Action principle and the supersymmetrization of Chern-Simons terms in eleven-dimensional supergravity_, Physical Review D **95** (2017) 026013 \[<a href="https://doi.org/10.1103/PhysRevD.95.026013">doi:10.1103/PhysRevD.95.026013</a>, [arXiv:1612.02021](https://arxiv.org/abs/1612.02021)\]
+  > (§4.2 and §C give the sufficient condition and the representation checks, §4.3 treats extension beyond first order)
 
 * {#Soueres18} [[Bertrand Souères]], _Supergravities in Superspace_, doctoral thesis, Lyon (2018) &lbrack;[hal:tel-01998725](https://theses.hal.science/tel-01998725)&rbrack;
 
