@@ -41,6 +41,10 @@ On [[geometric engineering of QFTs]] cast in "[[generalized symmetry]]" language
 
 * [[Michele Del Zotto]], Shani Nadir Meynet, Robert Moscrop: *Remarks on Geometric Engineering, Symmetry TFTs and Anomalies* &lbrack;[arXiv:2503.19022](https://arxiv.org/abs/2503.19022)&rbrack;
 
+On [[asymptotic symmetries]]:
+
+* T. Daniel Brennan, [[Michele Del Zotto]], Jaipratap Singh Grewal, Andrea Grigoletto, Giorgio Pizzolo: *Asymptotic Generalized Symmetries* &lbrack;[arXiv:2612.02570](https://arxiv.org/abs/2612.02570)&rbrack;
+
 
 
 category: people
