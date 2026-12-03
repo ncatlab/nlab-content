@@ -27,13 +27,20 @@ reviewed in:
 
 * [[Meer Ashwinkumar]], *Matrix Quantization of Classical Nambu Brackets and Super $p$-Branes*, talk at *[M-Theory and Mathematics 2023](/nlab/show/M-Theory+and+Mathematics#2023)*, New York University, Abu Dhabi (2023) &lbrack;[web](/nlab/show/M-Theory+and+Mathematics#Ashwinkumar2023)&rbrack;
 
-On [[semi-holomorphic Chern-Simons theory]] in relation to the [[Breitenloher-Maison model]]:
+On [[semi-holomorphic D=4 Chern-Simons theory]]:
+
+* [[Meer Ashwinkumar]]: *An Introduction to Four-dimensional Chern-Simons Theory*, World Scientific (2026) &lbrack;[doi:10.1142/13900](https://doi.org/10.1142/13900)&rbrack;
+
+
+in relation to the [[Breitenloher-Maison model]]:
 
 * [[Meer Ashwinkumar]], [[Matthias Blau]]: *Integrable Deformations of the Breitenlohner-Maison Model from 4d Chern-Simons Theory* &lbrack;[arXiv:2604.26452](https://arxiv.org/abs/2604.26452)&rbrack;
 
-On [[semi-holomorphic D=4 Chern-Simons theory]] in relation to the [[Breitenloher-Maison model]]:
+in relation to [[renormalization group flow]]:
 
-* [[Meer Ashwinkumar]], [[Matthias Blau]]: *Integrable Deformations of the Breitenlohner-Maison Model from 4d Chern-Simons Theory* &lbrack;[arXiv:2604.26452](https://arxiv.org/abs/2604.26452)&rbrack;
+* [[Meer Ashwinkumar]], [[Masahito Yamazaki]]: *Renormalization Group Flow from 4d Chern-Simons Theory* &lbrack;[arXiv:2611.19517](https://arxiv.org/abs/2611.19517)&rbrack;
+
+
 
 
 ## Related entries
