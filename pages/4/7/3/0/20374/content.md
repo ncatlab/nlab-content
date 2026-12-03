@@ -73,6 +73,7 @@ Review:
 
 * [[Masahito Yamazaki]]: *Gauge Theory and Integrability: An Overview*, Proceedings of the International Conference of Basic Science 2025 &lbrack;[arXiv:2509.07628](https://arxiv.org/abs/2509.07628)&rbrack;
 
+* [[Meer Ashwinkumar]]: *An Introduction to Four-dimensional Chern-Simons Theory*, World Scientific (2026) &lbrack;[doi:10.1142/13900](https://doi.org/10.1142/13900)&rbrack;
 
 
 Discussion of realizations of semi-holomorphic 4d Chern-Simons theory as the [[worldvolume]] theory of [[intersecting brane|intersecting]] [[D-brane]]/[[NS5-brane]] models:
@@ -113,7 +114,8 @@ See also:
 
 * [[Marco Benini]], Ryan A. Cullinan, [[Alexander Schenkel]], Benoit Vicedo: *Computational homological methods for integrable field theories* &lbrack;[arXiv:2607.12142](https://arxiv.org/abs/2607.12142)&rbrack;
 
-
+* [[Meer Ashwinkumar]], [[Masahito Yamazaki]]: *Renormalization Group Flow from 4d Chern-Simons Theory* &lbrack;[arXiv:2611.19517](https://arxiv.org/abs/2611.19517)&rbrack;
+  > (relation to [[renormalization group flow]])
 
 
 
