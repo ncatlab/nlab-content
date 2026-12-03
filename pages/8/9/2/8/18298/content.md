@@ -1355,7 +1355,7 @@ This is called the _[[clutching construction]]_ of vector bundles over [[n-spher
 ###### Example
 **([[tangent bundle]])**
 
-For $X$ the [[topological space]] underlyithe ng a [[differentiable manifold]] then its [[tangent bundle]]
+For $X$ the [[topological space]] underlying a [[differentiable manifold]] then its [[tangent bundle]]
 $T X$ is a [[real vector bundle]] over $X$ whose [[rank of a vector bundle|rank]] is the [[dimension]] of $X$.
 
 =--
