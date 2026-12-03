@@ -12,7 +12,7 @@ Stephen Angus, Kyoungho Cho and Park formulated the [Einstein Double Field Equat
 
 * [inSpire page](https://inspirehep.net/authors/994237)
 
-* [ResearchGate page](https://www.researchgate.net/profile/Jeong-Hyuck-Park)
+
 
 ## Selected writings
 
