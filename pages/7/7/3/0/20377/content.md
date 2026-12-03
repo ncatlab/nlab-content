@@ -33,6 +33,10 @@ On [[semi-topological D=4 Chern-Simons theory]]:
 
 * Shota Komatsu, Jun-ichi Sakamoto, Anders Wallberg, [[Masahito Yamazaki]]: *Time-Dependent Integrability from Gauge Theory, I* &lbrack;[arXiv:2607.02648](https://arxiv.org/abs/2607.02648)&rbrack;
 
+and in relation to [[renormalization group flow]]:
+
+* [[Meer Ashwinkumar]], [[Masahito Yamazaki]]: *Renormalization Group Flow from 4d Chern-Simons Theory* &lbrack;[arXiv:2611.19517](https://arxiv.org/abs/2611.19517)&rbrack;
+
 
 
 ## Related entries
