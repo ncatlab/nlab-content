@@ -109,7 +109,7 @@ See also:
 
 * Diego Hidalgo, Stefan Vandoren, Huaxuan Zeng: *$BMS_3$ invariant field theories* &lbrack;[arXiv:2607.06826](https://arxiv.org/abs/2607.06826)&rbrack;
 
-
+* T. Daniel Brennan, [[Michele Del Zotto]], Jaipratap Singh Grewal, Andrea Grigoletto, Giorgio Pizzolo: *Asymptotic Generalized Symmetries* &lbrack;[arXiv:2612.02570](https://arxiv.org/abs/2612.02570)&rbrack;
 
 
 
