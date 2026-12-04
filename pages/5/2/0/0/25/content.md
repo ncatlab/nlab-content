@@ -52,7 +52,7 @@ $$
   \end{array}
 $$
 
-Beware, though, that this 2-functor is *not* [[locally fully faithful 2-functor|fully faithful]]: For $G, H \in Grpd$, the [[hom-groupoid]] between their [[delooping groupoids]] is not quite the set of [[group homomorphisms]] $G \to H$, but is the [[action groupoid]] of that by the pointwise [[adjoint action]] of $H$:
+Beware, though, that this 2-functor is *not* [[locally fully faithful 2-functor|fully faithful]]: For $G, H \in Grp$, the [[hom-groupoid]] between their [[delooping groupoids]] is not quite the set of [[group homomorphisms]] $G \to H$, but is the [[action groupoid]] of that by the pointwise [[adjoint action]] of $H$:
 $$
   Grpd\big(
     \mathbf{B}G
