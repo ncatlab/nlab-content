@@ -22,5 +22,7 @@ On [[torsion of a metric connection|torsion]] in [[gravity|gravitational]] [[cla
 
 * [[electromagnetism]]
 
+category: people
+
 
 [[!redirects Yuri Obukhov ]]
