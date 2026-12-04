@@ -17,3 +17,5 @@ On the emergence of [[higher spin gauge theory|higher spin]] [[gravity]] from th
 
 
 * [[Yuhma Asano]], [[Harold Steinacker]], *Spherically symmetric solutions of higher-spin gravity in the IKKT matrix model* ([arXiv:2112.08204](https://arxiv.org/abs/2112.08204))
+
+category: people
