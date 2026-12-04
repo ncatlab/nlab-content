@@ -39,4 +39,4 @@ Generalization to [[initial algebra of a presentable (infinity,1)-monad|homotopy
 
 Towards combining generalization to dependent and homotopical W-types:
 
-* [[Christian Sattler]], _On relating indexed W-types with ordinary ones_, in *[Types for Proofs and Programs -- TYPES 2015](https://cs.ioc.ee/types15/abstracts-book/)* (2015) 71-72 $[$[pdf](http://cs.ioc.ee/types15/abstracts-book/contrib31.pdf), [[Sattler-WTypes.pdf:file]]$]$
+* [[Christian Sattler]], _On relating indexed W-types with ordinary ones_, in *[Types for Proofs and Programs -- TYPES 2015](https://cs.ioc.ee/types15/abstracts-book/)* (2015) 71-72 $[$[pdf](https://web.archive.org/web/20260906142357/cs.ioc.ee/types15/abstracts-book/contrib31.pdf), [[Sattler-WTypes.pdf:file]], [slides](https://web.archive.org/web/20260721051038/https://cs.ioc.ee/types15/slides/sattler-slides.pdf)$]$
