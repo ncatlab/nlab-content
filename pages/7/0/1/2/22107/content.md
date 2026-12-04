@@ -17,3 +17,6 @@
   * V. Linear Malʹtsev conditions.
 
   * VI. Approximate operations.
+
+
+category: people
