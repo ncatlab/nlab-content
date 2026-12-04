@@ -64,7 +64,7 @@ We unwrap the definition of an extranatural transformation to obtain a more expl
 
 +-- {: .num_defn #wedge}
 ###### Definition
-Let $F: C^{op} \times C \to X$ be a [[functor]]. A **wedge** $e: w \to F$ **over F** is an object $w$ and maps $e_c: w\to F(c, c)$ for each object $c$, such that, given any morphism $f: c \to c'$, the following diagram commutes:
+Let $F: C^{op} \times C \to X$ be a [[functor]]. A **wedge** $e: w \to F$ **over F** is the datum of an object $w$ in $X$ and of maps $e_c: w\to F(c, c)$, for each object $c$, such that, given any morphism $f: c \to c'$, the following diagram commutes:
 $$
 \array{
 w & \overset{e_{c'}}{\to} & F(c', c')\\
