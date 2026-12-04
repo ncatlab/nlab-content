@@ -28,56 +28,140 @@ The term 'doctrinal' refers to the concept [[doctrine]], in particular to its de
 
 ## Statement
 
-+-- {: .num_theorem}
++-- {: .num_lemma #MatesColaxLax}
+###### Lemma
+
+([Kelly 1974, Lemma 1.1](#Kelly))
+Let $K$ be a [[2-category]] and let $T$ be a [[2-monad]] on $K$. Let $(A,a)$, $(B,b)$ be [[algebra over a monad|$T$-algebras]]. Suppose 
+
+$$\array{
+T A & \overset{T f}{\longrightarrow} & T B
+&\quad\quad\quad&
+T B & \overset{T u}{\longrightarrow} & T A\\
+^{a} \downarrow & ^{\tilde{f}}\neArrow & \downarrow^{b}
+&\quad\quad\quad&
+^{b} \downarrow & ^{\bar{u}}\swArrow & \downarrow^{a}\\
+A & \underset{f}{\longrightarrow} & B
+&\quad\quad\quad&
+B & \underset{u}{\longrightarrow} & A}
+$$
+
+are [[mates]] under the [[adjunction|adjunctions]] $T f\dashv T u$ and $f\dashv u$. Then $(f,\tilde{f})$ is a [[lax morphism#for_algebras_of_2monads|colax morphism of $T$-algebras]] if and only if $(u,\bar{u})$ is a [[lax morphism#for_algebras_of_2monads|lax morphism of $T$-algebras]].
+
+=--
+
+We immediately deduce:
+
++-- {: .num_theorem #DoctrinalAdjunction}
 ###### Theorem
 
+([Kelly 1974, Theorem 1.2](#Kelly))
 Let $f \dashv u$ be an [[adjunction]] in some [[2-category]] $K$ and let $T$ be a [[2-monad]] on $K$.
 
 There is a [[bijection]] between [[2-morphism]]s $\bar u$ making $(u,\bar u)$ a lax $T$-morphism and 2-morphisms $\tilde f$ making $(f,\tilde f)$ a colax $T$-morphism; it is given by taking [[mates]] with respect to the adjunctions $T f \dashv T u$ and $f \dashv u$.
 
 =--
 
-The proof ([Kelly](#Kelly))
-relies solely on the properties of the mate correspondence.
+Even though ([Kelly 1974](#Kelly)) does not explicitly says so, later authors refer a “doctrinal adjunction” to a pair $((f,\tilde f),(u,\bar u))$ corresponding to each other under the bijection of Theorem \ref{DoctrinalAdjunction}.
+
+We are led to the question: for a given doctrinal adjunction, when is $\tilde f$ an isomorphism? This is answered in ([Kelly 1974, Proposition 1.3](#Kelly)), here Proposition \ref{strength} below. Note that $\tilde f$ being an isomorphism does not imply $\bar u$ is an isomorphism (or vice versa), for the mate correspondence does not preserve isomorphisms in general. Thus, the dual (but not equivalent) problem is to characterize when $\bar u$ an isomorphism. This is Proposition \ref{strengthdual}.
 
 +-- {: .num_prop #strength}
 ###### Proposition
 
-For the unit and counit of the adjunction $f \dashv u$ to be $T$-transformations, and hence for the adjunction to live in $T$-$Alg_l$, it is necessary and sufficient that $\tilde f$ have an inverse $\bar f$ that makes $(f,\bar f)$ into a lax $T$-morphism, and hence $(f,\bar f)$ into a strong $T$-morphism.
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Let $(A,a)$, $(B,b)$ be $T$-algebras. Let $(f\colon A\rightleftarrows B\colon u,\eta,\epsilon)$ be an adjunction in $K$. Consider 2-cells in $K$:
+
+$$\array{
+T A & \overset{T f}{\longrightarrow} & T B
+&\quad\quad\quad&
+T A & \overset{T f}{\longrightarrow} & T B
+&\quad\quad\quad&
+T B & \overset{T u}{\longrightarrow} & T A\\
+^{a} \downarrow & ^{\tilde{f}}\neArrow & \downarrow^{b}
+&\quad\quad\quad&
+^{a} \downarrow & ^{\bar{f}}\swArrow & \downarrow^{b}
+&\quad\quad\quad&
+^{b} \downarrow & ^{\bar{u}}\swArrow & \downarrow^{a}\\
+A & \underset{f}{\longrightarrow} & B
+&\quad\quad\quad&
+A & \underset{f}{\longrightarrow} & B
+&\quad\quad\quad&
+B & \underset{u}{\longrightarrow} & A}$$
+
+Then any two of the following statements implies the third:
+
+1. $\tilde{f}$ and $\bar{f}$ are inverse to each other, and $(f,\tilde{f})$ is a colax morphism of $T$-algebras (equivalently, $(f,\bar{f})$ is a lax morphism of $T$-algebras).
+2. $\tilde{f}$, $\bar{u}$ are mates under the adjunctions $T f\dashv T u$ and $f\dashv u$, and $(f,\tilde{f})$ is a colax morphism of $T$-algebras (equivalently, $(u,\bar{u})$ is a lax morphism of $T$-algebras, by Lemma \ref{MatesColaxLax}).
+3. $((f,\bar{f}),(u,\bar{u}),\eta,\varepsilon)$ is an adjunction $(A,a)\rightleftarrows(B,b)$ in $T$ $Alg_l$.
+
+More precisely, if $\bar{u}$ satisfies $(u,\bar{u})\in T Alg_l$ and that its mate $\tilde{f}$ is invertible, then $(f,\tilde{f}^{-1})\dashv (u,\bar{u})$ in $T Alg_l$, and similarly for the other cases.
 
 =--
 
-Again, the proof hinges on the properties of mates:  we take the conditions for the unit and counit to be $T$-transformations and pass to mates wrt $T f \dashv T u$ and $1 \dashv 1$.  Noting that $\tilde f$ is the mate of $\bar u$, the conditions are seen to be equivalent to requiring that $\bar f$ and $\tilde f$ are mutually inverse.
+\begin{proof}
+The statement is just ([Shulman 2011, Proposition 5.24](#Shulman11)) applied to the [double category of algebras](#doublecategory), see also ([Shulman 2011, Remark 5.25 and Examples 5.4 and 5.8](#Shulman11)). Alternatively, see ([Kelly 1974, Proposition 1.3](#Kelly)).
+\end{proof}
 
-It follows that 
+The proof of ([Kelly 1974, Proposition 1.3](#Kelly)) hinges on the properties of mates:  we take the conditions for the unit and counit to be $T$-transformations and pass to mates wrt $T f \dashv T u$ and $1 \dashv 1$.  Noting that $\tilde f$ is the mate of $\bar u$, the conditions are seen to be equivalent to requiring that $\bar f$ and $\tilde f$ are mutually inverse.
 
-+-- {: .num_prop #mate}
++-- {: .num_cor}
+###### Corollary
+
+Every left adjoint in $T$ $Alg_l$ is a strong morphism of $T$-algebras.
+
+=--
+
++-- {: .num_prop #strengthdual}
 ###### Proposition
 
-$(f, \bar f) \dashv (u, \bar u)$ in $T$-$Alg_l$ if and only if $f \dashv u$ in $K$ and $\bar f$ has inverse $\tilde f$ = the mate of $\bar u$.
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Let $(A,a)$, $(B,b)$ be $T$-algebras. Let $(f\colon A\rightleftarrows B\colon u,\eta,\epsilon)$ be an adjunction in $K$. Consider 2-cells in $K$:
+
+$$\array{
+T A & \overset{T f}{\longrightarrow} & T B
+&\quad\quad\quad&
+T B & \overset{T u}{\longrightarrow} & T A
+&\quad\quad\quad&
+T B & \overset{T u}{\longrightarrow} & T A\\
+^{a} \downarrow & ^{\tilde{f}}\neArrow & \downarrow^{b}
+&\quad\quad\quad&
+^{b} \downarrow & ^{\tilde{u}}\neArrow & \downarrow^{a}
+&\quad\quad\quad&
+^{b} \downarrow & ^{\bar{u}}\swArrow & \downarrow^{a}\\
+A & \underset{f}{\longrightarrow} & B
+&\quad\quad\quad&
+B & \underset{u}{\longrightarrow} & A
+&\quad\quad\quad&
+B & \underset{u}{\longrightarrow} & A}$$
+
+Then any two of the following statements implies the third:
+
+1. $\bar{u}$ and $\tilde{u}$ are inverse to each other, and $(u,\bar{u})$ is a lax morphism of $T$-algebras (equivalently, $(u,\tilde{u})$ is a colax morphism of $T$-algebras).
+
+2. $\bar{u}$ and $\tilde{f}$ are mates under the adjunctions $T f\dashv T u$ and $f\dashv u$, and $(u,\bar{u})$ is a lax morphism of $T$-algebras (equivalently, $(f,\tilde{f})$ is a colax morphism of $T$-algebras, by Lemma \ref{MatesColaxLax}).
+
+3. $((f,\tilde{f}),(u,\tilde{u}),\eta,\varepsilon)$ is an adjunction $(A,a)\rightleftarrows(B,b)$ in $T$ $Alg_c$.
+
+More precisely, if $\tilde{f}$ satisfies $(f,\tilde{f})\in T Alg_c$ and its mate $\bar{u}$ is invertible, then $(f,\tilde{f})\dashv (u,\bar{u}^{-1})$ in $T Alg_c$, and similarly for the other cases.
 
 =--
 
-Dually, one has:
+\begin{proof}
+This is the dual result to Proposition \ref{strength}. See [[opposite 2-category]] and ([Bourke 2013, Sect. 2.5](#Bourke13)).
+\end{proof}
 
++-- {: .num_cor}
+###### Corollary
 
-+-- {: .num_prop #dual}
-###### Proposition
-
-Let $(f, \bar f)$ and $(u, \bar u)$ be [[colax morphisms]] of $T$-algebras.
-Suppose $f \dashv u$ as functors.
-
-1. There is a bijection between lax structures on $f$ and colax structures on $u$.
-2. The adjunction $f \dashv u$ lifts to an adjunction $(f, \bar f) \dashv (u, \bar u)$ if and only if the lax structure $\tilde u$ on $u$ induced by $(f,\bar f)$ is inverse to $\bar u$ (meaning, in particular, that $(u,\bar u)$ is strong).
+Every right adjoint in $T$ $Alg_c$ is a strong morphism of $T$-algebras.
 
 =--
 
 
-## In terms of double categories
+## In terms of double categories {#doublecategory}
 
-Doctrinal adjunction can be stated cleanly in terms of [[double categories]].  Namely, for any 2-monad $T$ there is a double category  $T$-**Alg** whose objects are $T$-algebras, whose horizontal arrows are lax $T$-morphisms, whose vertical arrows are colax $T$-morphisms, and whose 2-cells are 2-cells in the base 2-category $K$ that make a certain cube commute; see [[double category of algebras]].  The horizontal 2-category of this double category is $T$-$Alg_l$, and its vertical 2-category is $T$-$Alg_c$.  There is an obvious forgetful double functor $T \mathbf{Alg} \to \mathbf{Sq}(K)$, where $\mathbf{Sq}(K)$ is the double category of squares or [[quintets]] in $K$.
+Doctrinal adjunction can be stated cleanly in terms of [[double categories]]. Namely, for any 2-monad $T$ there is a double category  $T$-**Alg** whose objects are $T$-algebras, whose horizontal arrows are lax $T$-morphisms, whose vertical arrows are colax $T$-morphisms, and whose 2-cells are 2-cells in the base 2-category $K$ that make a certain cube commute; see [[double category of algebras]].  The horizontal 2-category of this double category is $T$-$Alg_l$, and its vertical 2-category is $T$-$Alg_c$.  There is an obvious forgetful double functor $T \mathbf{Alg} \to \mathbf{Sq}(K)$, where $\mathbf{Sq}(K)$ is the double category of squares or [[quintets]] in $K$.
 
-It is straightforward to verify that a [[conjunction]] in the double category $T$-**Alg** is precisely an adjunction in $K$ between $T$-algebras whose left adjoint is colax, whose right adjoint is lax, and for which the lax and colax structure maps are mates under the adjunction -- i.e. a "doctrinal adjunction" in the above sense.  Furthermore, an arrow in $T$-**Alg** has a [[companion]] precisely when it is a *strong* (= pseudo) $T$-morphism.  The two central results of Kelly's paper can then be stated as:
+It is straightforward to verify that a [[conjunction]] in the double category $T$-**Alg** is precisely an adjunction in $K$ between $T$-algebras whose left adjoint is colax, whose right adjoint is lax, and for which the lax and colax structure maps are mates under the adjunction -- i.e. a "doctrinal adjunction" in the above sense.  Furthermore, an arrow in $T$-**Alg** has a [[companion]] precisely when it is a *strong* (= pseudo) $T$-morphism.  The two central results of Kelly's paper (corresponding to Theorem \ref{DoctrinalAdjunction} and Proposition \ref{strength}) can then be stated as:
 
 1. The forgetful double functor $U\colon T \mathbf{Alg} \to \mathbf{Sq}(K)$ creates conjunctions.  I.e. given a horizontal arrow $u$ in $T \mathbf{Alg}$ and a left conjoint $f$ of $U(u)$ (i.e. a left adjoint of $u$ in $K$), there is a unique left conjoint of $u$ in $T\mathbf{Alg}$ lying over $f$.
 
@@ -148,9 +232,11 @@ From doctrinal adjunction, we know that if $T f$ admits a right adjoint in $K$, 
 
 * {#Pare21} [[Robert Paré]], _Three Easy Pieces: Imaginary seminar talks in honour of Bob Rosebrugh_, Theory and Applications of Categories, Vol. 36, No. 6, 2021, pp. 171-200. &lbrack;[TAC](http://www.tac.mta.ca/tac/volumes/36/6/36-06abs.html)&rbrack;
 
+* {#Bourke13} John Bourke, _Two dimensional monadicity_, 2013, [arxiv/1212.5123](http://arxiv.org/abs/1212.5123)
+
 The following article explains the double category perspective:
 
-* [[Mike Shulman]], _Comparing composites of left and right derived functors_, New York Journal of Mathematics, Volume 17 (2011) pp 75-125, ([arXiv:0706.2868](https://arxiv.org/abs/0706.2868), [journal abstract page](http://nyjm.albany.edu/j/2011/17-5.html))
+* {#Shulman11} [[Mike Shulman]], _Comparing composites of left and right derived functors_, New York Journal of Mathematics, Volume 17 (2011) pp 75-125, ([arXiv:0706.2868](https://arxiv.org/abs/0706.2868), [journal abstract page](http://nyjm.albany.edu/j/2011/17-5.html))
 
 Doctrinal adjunction is related to monadicity in:
 
