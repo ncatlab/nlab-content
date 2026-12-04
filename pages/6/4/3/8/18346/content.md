@@ -10,7 +10,7 @@
 
 On the [[categorical semantics]] of [[W-types]] by [[initial algebras over an endofunctor]] in [[homotopy type theory]]:
 
-* [[Christian Sattler]], _On relating indexed W-types with ordinary ones_, in *[Types for Proofs and Programs -- TYPES 2015](https://cs.ioc.ee/types15/abstracts-book/)* (2015) 71-72 &lbrack;[pdf](http://cs.ioc.ee/types15/abstracts-book/contrib31.pdf), [[Sattler-WTypes.pdf:file]]&rbrack;
+* [[Christian Sattler]], _On relating indexed W-types with ordinary ones_, in *[Types for Proofs and Programs -- TYPES 2015](https://cs.ioc.ee/types15/abstracts-book/)* (2015) 71-72 &lbrack;[pdf](https://web.archive.org/web/20260906142357/cs.ioc.ee/types15/abstracts-book/contrib31.pdf), [[Sattler-WTypes.pdf:file]], [slides](https://web.archive.org/web/20260721051038/https://cs.ioc.ee/types15/slides/sattler-slides.pdf)&rbrack;
 
 On a version of the [[Homotopy Type System]] with application to [[semi-simplicial types in homotopy type theory]]:
 
