@@ -95,13 +95,10 @@ $$
 ## Examples
 
 The [[Moore complex]] functor
-
 $$
   C : sAb \to Ch_\bullet^+
 $$
-
 from abelian [[simplicial group]]s to connective [[chain complex]]es is Frobenius, as is the normalzed chains complex functor
-
 $$
   N : sAb \to Ch_\bullet^+
   \,.
@@ -135,6 +132,8 @@ The concept of Frobenius monoidal functors is related to that of
 albeit in a nontrivial way. See Theorem 3.18 of ([Flake et al 2024](#FLP24)) for more on this.
 
 ## References
+
+The normalized chains functor is Frobenius by
 
 * {#AguiarMahajan} [[Marcelo Aguiar]], [[Swapneel Mahajan]], (3.26), (3.27) on [p. 81](http://www.math.tamu.edu/~maguiar/a.pdf) of: _[[Monoidal Functors, Species and Hopf Algebras]]_, CRM Monograph Series __29__, Amer. Math. Soc. (2010) &lbrack;[ISBN:978-0-8218-4776-3](https://bookstore.ams.org/crmm-29/), [pdf](http://www.math.cornell.edu/~maguiar/a.pdf)&rbrack;
 
