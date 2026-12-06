@@ -111,17 +111,13 @@ We first discuss the extent to which the [[Moore complex]] functor is monoidal. 
 ###### Proposition
 
 The [[Moore complex]] functor
-
 $$
   C_\bullet \colon sAb \to Ch_\bullet^+
 $$
-
 as well as the normalized chains/normalized Moore complex functor
-
 $$
   N_\bullet \colon sAb \to Ch_\bullet^+
 $$
-
 are both
 
 * [[symmetric monoidal functor|symmetric]]$\;$[[lax monoidal functors]] 
@@ -135,30 +131,25 @@ are both
 * [[Frobenius monoidal functors]].  
 
 The lax structure is given by the [[Eilenberg-Zilber map]]
-
 $$
   \nabla_{A,B} : N(A) \otimes N(B) \to N(A \otimes B)
   \,.
 $$
 
 The oplax structure is given by the [[Alexander-Whitney map]]
-
 $$
   \Delta_{A,B} : N(A \otimes B ) \to N(A) \otimes N(B)
   \,.
 $$
 
 The composite 
-
 $$
   N(A) \otimes N(B) \stackrel{\nabla_{A,B}}{\to}
   N(A \otimes B)
   \stackrel{\Delta_{A,B}}{\to}
   N(A) \otimes N(B)
 $$
-
 is the [[identity]], while the composite
-
 $$
   N(A \otimes B)
   \stackrel{\Delta_{A,B}}{\to}
@@ -166,14 +157,13 @@ $$
    \stackrel{\nabla_{A,B}}{\to}
   N(A \otimes B)
 $$
-
 is a chain [[homotopy equivalence]].
 
 
 =--
 
 Apparently the basic result (without the bilax and Frobenius structure)  appears in ([MacLaneHomology](#MacLaneHomology)).   The AW/EZ equivalences for the normalized chains functor are a special case of the strong deformation retract of chain complexes that was constructed in ([EilenbergMacLane](#EilenbergMacLane)).  A review of the proof of symmetric lax monoidalness can be found also in section 8.5.4 of ([Weibel](#Weibel)).
-The bilax monoidal and Frobenius structure is described in chapter 5 of ([AguiarMahajan](#AguiarMahajan)). The Frobenius structure has also been observed independently by [[Kathryn Hess]] and [[Steve Lack]].
+The bilax monoidal structure is described in Chapter 5 of ([AguiarMahajan](#AguiarMahajan)). The Frobenius structure has been observed independently by [[Kathryn Hess]] and [[Steve Lack]].
 See also section 2.3 of ([SchwedeShipley](#SchwedeShipley)).
 
 
@@ -1029,11 +1019,7 @@ This discusses the symmetric monoidalness of the chains functor in section 8.5.4
 
 The bilax monoidalness and Frobenius monoidalness of the normalized chains/Moore complex functor is discussed in section 5.4.2 of
 
-* [[Marcelo Aguiar]], [[Swapneel Mahajan]], 
-
-  _Coxeter Groups and Hopf Algebras_ Fields Institute Monographs, vol. 23 ([pdf](http://www.math.tamu.edu/~maguiar/monograph.pdf))
-
-   _[[Monoidal Functors, Species and Hopf Algebras]]_, 
+* [[Marcelo Aguiar]], [[Swapneel Mahajan]], _[[Monoidal Functors, Species and Hopf Algebras]]_, CRM Monograph Series, Vol 29 (2010).
 {#AguiarMahajan}
 
 Explicit details on many constructions of the lax/oplax structure are given in section 11 of
