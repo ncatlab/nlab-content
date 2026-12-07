@@ -3547,6 +3547,18 @@ Weekly colloquium, broadly on [[quantum systems]], with focus on [[quantum compu
 
   > Non-Abelian [[anyons]] offer a way to encode [[quantum information]] nonlocally and manipulate it through [[braiding]] and fusion. Their realization on [[quantum materials|quantum hardware]] connects the physics of [[topological phases of matter|topological phases]] with the development of [[quantum computation]]. In this talk, I will review experiments on Quantinuum’s trapped-ion processors that realize [[topological order]] and non-Abelian [[anyons]]. After outlining [[topological order]] and anyonic [[particle statistics|statistics]], I will explain how [[quantum measurement|measurements]] and feed-forward prepare [[long-range entanglement|long-range entangled states]]. Examples include qubit and qutrit [[toric codes]], [[parafermion]] and charge-conjugation defects, and intrinsic non-Abelian order in [[dihedral group|$D_4$]] and [[symmetric group|$S_3$]] [[quantum double]] models. I will conclude with [[logical qbit|logical]] [[qutrits]] encoded in non-Abelian anyons and [universal computational primitives](quantum+logic+gate#UniversalGateSets) realized through [[braiding]] and fusion, including qutrit [[magic state|magic-state]] preparation.
 
+
+\linebreak
+
+### Dec 2026
+
+* [Roberto Franzosi](https://scholar.google.com/citations?hl=it&user=pHUTWi8AAAAJ&view_op=list_works&sortby=pubdate) (University of Siena, Italy):
+
+  **Entanglement Distance: A Riemannian Approach to Multipartite Entanglement**
+
+  > [[quantum entanglement|Quantum entanglement]] is a key resource for [[quantum technologies]], yet its characterization and quantification remain challenging, particularly for multipartite and [[mixed states]]. We review a [[quantum metric|geometric approach]] to this problem based on the [[Fubini-Study metric]] on the [[nLab:projective space|projective]] [[Hilbert space]] of hybrid systems of $M$ [[qudits]]. When restricted to the [[orbits]] of the local [[unitary group]], [[quantum metric|the metric]] takes the form of the covariance matrix of the local [[Lie algebra]] generators. The [[traces]] of its single-qudit diagonal blocks, which are invariant under local unitary transformations, are used to define the *Entanglement Distance* (ED). The off-diagonal blocks of the metric encode inter-qudit correlations and provide information about $k$-separability.
+
+
 \linebreak
 
 
