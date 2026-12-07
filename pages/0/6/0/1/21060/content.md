@@ -1,6 +1,6 @@
 Jeong-Hyuck Park (박정혁) is a professor of theoretical physics at Sogang University in Seoul. He works on the geometry and dynamics of closed strings using [[double field theory]].
 
-With Imtak Jeon and Kanghoon Lee, Park developed a differential geometry that treats the spacetime metric, the two-form gauge field and the dilaton on an equal footing and makes [[T-duality]] manifest. Park and Kevin Morand classified non-Riemannian backgrounds of double field theory, for which the usual description in terms of an invertible spacetime metric breaks down.
+With Imtak Jeon and Kanghoon Lee, Park developed a differential geometry that treats the spacetime metric, the two-form gauge field and the dilaton on an equal footing and makes [[T-duality]] manifest. In a [2013 paper](https://arxiv.org/abs/1304.5946), Park proposed [coordinate gauge symmetry](https://ncatlab.org/nlab/show/double+field+theory#coordinate_gauge_symmetry) in double field theory, identifying each physical spacetime point with a gauge orbit in the doubled coordinate space. Park and Kevin Morand classified non-Riemannian backgrounds of double field theory, for which the usual description in terms of an invertible spacetime metric breaks down.
 
 Stephen Angus, Kyoungho Cho and Park formulated the [Einstein Double Field Equation](https://ncatlab.org/nlab/show/double+field+theory#einstein_double_field_equation) as the unified field equation for the universal massless sector of closed string theory. In a Riemannian parametrization, this $\mathrm{O}(D,D)$-covariant equation encodes the equations of motion for the spacetime metric, the two-form field and the dilaton in the NS–NS sector.
 
@@ -21,6 +21,7 @@ Park also investigates finite Bose gases and phase transitions in fluids. In a c
 On [[double field theory]]:
 
 * Imtak Jeon, Kanghoon Lee, [[Jeong-Hyuck Park]], _Stringy differential geometry, beyond Riemann_, Phys. Rev. D **84** (2011), 044022 ([arXiv:1105.6294](https://arxiv.org/abs/1105.6294)).
+* [[Jeong-Hyuck Park]], _Comments on double field theory and diffeomorphisms_, JHEP **06** (2013), 098 ([arXiv:1304.5946](https://arxiv.org/abs/1304.5946)).
 * Kevin Morand, [[Jeong-Hyuck Park]], _Classification of non-Riemannian doubled-yet-gauged spacetime_, Eur. Phys. J. C **77** (2017), 685 ([arXiv:1707.03713](https://arxiv.org/abs/1707.03713)).
 * Stephen Angus, Kyoungho Cho, [[Jeong-Hyuck Park]], _Einstein double field equations_, Eur. Phys. J. C **78** (2018), 500 ([arXiv:1804.00964](https://arxiv.org/abs/1804.00964)).
 * [[Jeong-Hyuck Park]], _Gravitational Core of Double Field Theory: Lecture Notes_, Eur. Phys. J. C **85** (2025), 1104 ([arXiv:2505.10163](https://arxiv.org/abs/2505.10163)).
