@@ -122,7 +122,7 @@ $$
 +-- {: .proof}
 ###### Proof
 
-By the [[universal property]] of the quotient it follows that $[0,2\pi]/(0 \sim 2\pi) \to S^1$ is a [[continuous function]]. Moreover, it is a [[bijection]] on the underlying sets by the $2\pi$-periodicity of sine and coside. Hence it is sufficient to see that it is an [[open map]] (by [this prop.](homeomorphism#HomeoContinuousOpenBijection)).
+By the [[universal property]] of the quotient it follows that $[0,2\pi]/(0 \sim 2\pi) \to S^1$ is a [[continuous function]]. Moreover, it is a [[bijection]] on the underlying sets by the $2\pi$-periodicity of sine and cosine. Hence it is sufficient to see that it is an [[open map]] (by [this prop.](homeomorphism#HomeoContinuousOpenBijection)).
 
 Since the open subsets of $[0,2\pi]$ are unions of 
 
