@@ -25,6 +25,16 @@ In 1993, Warren Siegel used independent left and right frames to describe the me
 
 The term _double field theory_ has come to be used for [[field theory]] ([[prequantum field theory]]/[[quantum field theory]]) on [[spacetimes]] which are [[T-folds]] ([[doubled geometries]]) hence for "[[T-duality]]-[[equivariance|equivariant]] field theory".
 
+### Coordinate gauge symmetry
+
+Under the strong section condition, every field takes the same value at doubled coordinates related by
+
+$$
+X^A \sim X^A + \sum_i f_i\,\partial^A g_i .
+$$
+
+Here $f_i$ and $g_i$ obey the section condition together with the fields, and $\partial^A=\eta^{AB}\partial_B$ uses the invariant $O(D,D)$ metric. [Park (2013), §2](#Park2013) calls this identification _coordinate gauge symmetry_. Each orbit of these shifts represents one physical spacetime point. On the standard section the shifts vary the dual coordinates $\tilde{x}_\mu$ while keeping $x^\mu$ fixed.
+
 ### Einstein Double Field Equation
 
 At two-derivative order, the _Einstein Double Field Equation_ of [Angus, Cho and Park (2018)](#AngusChoPark2018) is a unified field equation for the universal massless sector of closed string theory. It takes the $\mathrm{O}(D,D)$-covariant form
@@ -278,6 +288,10 @@ The background-independent action and its generalized metric formulation were de
 For a differential geometry treating the metric, two-form and dilaton together, see
 
 * {#JeonLeePark2011} Imtak Jeon, Kanghoon Lee, [[Jeong-Hyuck Park]], _Stringy differential geometry, beyond Riemann_, Phys. Rev. D **84** (2011), 044022 ([arXiv:1105.6294](https://arxiv.org/abs/1105.6294)).
+
+On coordinate gauge symmetry and finite coordinate transformations, see
+
+* {#Park2013} [[Jeong-Hyuck Park]], _Comments on double field theory and diffeomorphisms_, JHEP **06** (2013), 098 ([arXiv:1304.5946](https://arxiv.org/abs/1304.5946), [doi:10.1007/JHEP06(2013)098](https://doi.org/10.1007/JHEP06%282013%29098)).
 
 The field equation with matter sources is derived in
 
