@@ -68,13 +68,13 @@ which is required to satisfy the following axioms.
   ^{L^{[X,Y]}_{[X,U],[X,V]}}\downarrow && \\
   [ [ [X,Y],[X,U]],[ [X,Y],[X,V]]] & \underset{[L^X_{Y U},1]}{\to} & [ [Y,U],[ [X,Y],[X,V]]]}$$
 
-* Finally, the map $\gamma\colon C(X,Y) \to C(I,[X,Y])$ defined by $f \mapsto [1,f](j_X)$ is a [[bijection]].
+* Finally, the map $\gamma\colon C(X,Y) \to C(I,[X,Y])$ defined by $f \mapsto [id_X,f]\circ j_X$ is a [[bijection]].
 
 Note that both a left-closed (non-symmetric) monoidal category and a right-closed (non-symmetric) monoidal category give rise to a closed category in this sense. See the discussion [on the nForum](https://nforum.ncatlab.org/discussion/4632/closed-category/?Focus=66659#Comment_66659).
 
 ### The Eilenberg-Kelly definition
 
-The above definition is the one used in [LaPlaza](#LaPlaza77) and [Manzyuk](#Manzyuk09).  It differs slightly from the original definition in [Eilenberg & Kelly 1965](#EK65), which omitted the axiom involving $\gamma$ but assumed an "underlying-set-functor" $U\colon C \to Set$ as part of the structure, with an axiom asserting that $U([X,Y]) = C(X,Y)$ (naturally, i.e. as a strict equality of functors $C^{op}\times C\to Set$) and that the resulting isomorphism
+The above definition is the one used in [Laplaza](#Laplaza77) and [Manzyuk](#Manzyuk09).  It differs slightly from the original definition in [Eilenberg & Kelly 1965](#EK65), which omitted the axiom involving $\gamma$ but assumed an "underlying-set-functor" $U\colon C \to Set$ as part of the structure, with an axiom asserting that $U([X,Y]) = C(X,Y)$ (naturally, i.e. as a strict equality of functors $C^{op}\times C\to Set$) and that the resulting isomorphism
 $$ C(X,X) = U([X,X]) \overset{U i_{[X,X]}}{\to} U([I,[X,X]]) = C(I,[X,X]) $$
 sends $1_X$ to $j_X$.  (This is then essentially a definition of $j_X$, so that it could be omitted from the definition.)
 
@@ -82,7 +82,7 @@ The two are essentially equivalent, and the one given here is perhaps a little s
 
 ### Omitting units: prounital closed categories
 
-The fact (discussed below) that closed categories, in the above sense, are equivalent to closed [[multicategories]] with unit, suggests that there ought to be a version of closed categories that *don't* necessarily have a unit object $I$.  In fact in this case the definition becomes simpler because we can omit all the $i$'s and $j$'s, but there is an additional wrinkle that we have to include "left evaluation" as a new operation.  Furthermore, it seems that we have to use the Eilenberg-Kelly version of the definition, not the LaPlaza one; the "underlying set" functor $U:C\to Set$ corresponds to the nullary homsets $C(;-)$ of a multicategory.
+The fact (discussed below) that closed categories, in the above sense, are equivalent to closed [[multicategories]] with unit, suggests that there ought to be a version of closed categories that *don't* necessarily have a unit object $I$.  In fact in this case the definition becomes simpler because we can omit all the $i$'s and $j$'s, but there is an additional wrinkle that we have to include "left evaluation" as a new operation.  Furthermore, it seems that we have to use the Eilenberg-Kelly version of the definition, not the Laplaza one; the "underlying set" functor $U:C\to Set$ corresponds to the nullary homsets $C(;-)$ of a multicategory.
 
 A **prounital closed category** is a [[category]] $C$ together with the following data:
 
@@ -126,7 +126,7 @@ I haven't worked out exactly what axioms are required here.
 
 ### Symmetric and cartesian versions
 
-A **symmetric closed category** is additionally equipped with natural isomorphisms $C^{X Y}_Z : [X,[Y,Z]] \cong [Y,[X,Z]]$ satisfying appropriate axioms; see [deSchipper75](#deSchipper75) and [DayLaPlaza78](#DayLaPlaza78).  These should correspond to [[symmetric multicategories]].  
+A **symmetric closed category** is additionally equipped with natural isomorphisms $C^{X Y}_Z : [X,[Y,Z]] \cong [Y,[X,Z]]$ satisfying appropriate axioms; see [deSchipper75](#deSchipper75) and [DayLaplaza78](#DayLaplaza78).  These should correspond to [[symmetric multicategories]].  
 
 Similarly, a "cartesian closed category" (there is an unfortunate terminological clash with [[cartesian closed category]]) should furthermore have morphisms $K^X_Y : Y\to [X,Y]$ and $T^X_Y : [X,[X,Y]]\to [X,Y]$ satisfying appropriate axioms.  They should correspond to [[cartesian multicategories]].  The relation to [[combinatory logic]] suggests that it should also be possible to axiomatize the cartesian case by replacing $L$, $C$, and $T$ with a single family of morphisms $S^X_{Y Z} : [X,[Y,Z]]\to [ [X,Y],[X,Z]]$.
 
@@ -172,18 +172,18 @@ However, in the case when $C$ is a *symmetric* closed category, this stronger co
 
 $$ C(A, [B,X]) \cong C(A\otimes B, X). $$
 
-Put differently, any symmetric closed category has an underlying (symmetric) [[promonoidal category]], whereas for a non-symmetric closed category the associativity of the promonoidal structure is an extra condition.  See [Day-Laplaza, Proposition 2.3](#DayLaPlaza78).
+Put differently, any symmetric closed category has an underlying (symmetric) [[promonoidal category]], whereas for a non-symmetric closed category the associativity of the promonoidal structure is an extra condition.  See [Day-Laplaza, Proposition 2.3](#DayLaplaza78).
 
 
 ### Embedding into closed monoidal categories {#EmbedIntoCloseMon}
 
-By a result due to Miguel LaPlaza [(1977)](#LaPlaza77), every closed category embeds [[full and faithful functor|fully and faithfully]] into a [[closed monoidal category]] by a strong [[closed functor]], i.e., one respecting closed structure up to suitably coherent isomorphism, and this closed functor is also strong monoidal if the original closed category is closed monoidal.  In particular, this functor is defined as the composition $q = y \circ p$ of the functor
+By a result due to Miguel L. Laplaza [(1977)](#Laplaza77), every closed category embeds [[full and faithful functor|fully and faithfully]] into a [[closed monoidal category]] by a strong [[closed functor]], i.e., one respecting closed structure up to suitably coherent isomorphism, and this closed functor is also strong monoidal if the original closed category is closed monoidal.  In particular, this functor is defined as the composition $q = y \circ p$ of the functor
 
 $$p : C \to E^\op$$
 
 sending an object $X \in C$ to the object (endofunctor) $[X,-] \in E = [C,C]$, together with the [[Yoneda embedding]] $y : E^\op \to [E, Set]$.  The closed monoidal structure on the presheaf category $[E,Set]$ is given by [[Day convolution]], using the monoidal structure of the category of endofunctors $E$ (see [[closed monoidal structure on presheaves#presheaves_over_a_monoidal_category|closed monoidal structure on presheaves over a monoidal category]]).
 
-An alternative embedding was also sketched by Day [(1974)](#Day74), and later studied by Day and LaPlaza [(1978)](#DayLaPlaza78) in the case of symmetric closed categories.  This embedding is based on the fact that the construction of a closed monoidal category of presheaves does not actually require the base category to be monoidal: it suffices for it to be a [[promonoidal category#notes|promonoidal category]], and any closed category gives rise to such a promonoidal structure (perhaps a "lax" one with noninvertible associativity).  So, instead of using the category of copresheaves on the monoidal category of endofunctors $[ [C,C],Set]$ as in (LaPlaza 1977), the embedding in (Day 1974) and (Day and LaPlaza 1978) uses $[C,Set]$ itself.  One can then restrict to a small subcategory $A$ of $[C,Set]$ and compose further with a restricted version of its Yoneda embedding in order to obtain an embedding of $C$ into a closed monoidal category that also preserves certain colimits in $C$.
+An alternative embedding was also sketched by Day [(1974)](#Day74), and later studied by Day and Laplaza [(1978)](#DayLaplaza78) in the case of symmetric closed categories.  This embedding is based on the fact that the construction of a closed monoidal category of presheaves does not actually require the base category to be monoidal: it suffices for it to be a [[promonoidal category#notes|promonoidal category]], and any closed category gives rise to such a promonoidal structure (perhaps a "lax" one with noninvertible associativity).  So, instead of using the category of copresheaves on the monoidal category of endofunctors $[ [C,C],Set]$ as in (Laplaza 1977), the embedding in (Day 1974) and (Day and Laplaza 1978) uses $[C,Set]$ itself.  One can then restrict to a small subcategory $A$ of $[C,Set]$ and compose further with a restricted version of its Yoneda embedding in order to obtain an embedding of $C$ into a closed monoidal category that also preserves certain colimits in $C$.
 
 
 ### Monadicity and 2-categories
@@ -225,20 +225,19 @@ The relationship to [[monoidal categories]] was studied more deeply in:
 
 They were shown to be equivalent to closed unital [[multicategories]] here:
 
-* Oleksandr Manzyuk, _Closed categories vs. closed multicategories_, [arXiv](http://arxiv.org/abs/0904.3137), 2009
- {#Manzyuk09}, [TAC 26, 2012] (http://www.tac.mta.ca/tac/volumes/26/5/26-05abs.html)
+* {#Manzyuk09} Oleksandr Manzyuk, _Closed categories vs. closed multicategories_, [arXiv](http://arxiv.org/abs/0904.3137), 2009, [TAC 26, 2012] (http://www.tac.mta.ca/tac/volumes/26/5/26-05abs.html)
 
 You can get some of the idea from a [post by Owen Biesel at the $n$-Caf&#233;](http://golem.ph.utexas.edu/category/2009/02/monoidal_closed_categories_and.html#c022133).
 
-LaPlaza's theorem on embedding closed categories in closed monoidal categories is given in 
+Laplaza's theorem on embedding closed categories in closed monoidal categories is given in 
 
-* {#LaPlaza77} Miguel LaPlaza, [_Embedding of Closed Categories Into Monoidal Closed Categories_](http://www.jstor.org/pss/1997823), Trans. AMS, Vol. 233 (1977). 
+* {#Laplaza77} [[Miguel L. Laplaza]], [_Embedding of Closed Categories Into Monoidal Closed Categories_](http://www.jstor.org/pss/1997823), Trans. AMS, Vol. 233 (1977). 
 
 The alternative embedding of closed categories based on promonoidal Day convolution is discussed in
 
 * {#Day74} [[Brian Day]], An embedding theorem for closed categories, _Lecture Notes in Mathematics_ 420 (1974), 55-64.
 
-* {#DayLaPlaza78} B. J. Day and M. L. Laplaza, On Embedding Closed Categories, _Bull. Austral. Math. Soc._ 18 (1978), 357-371.
+* {#DayLaplaza78} B. J. Day and [[Miguel L. Laplaza|M. L. Laplaza]], On Embedding Closed Categories, _Bull. Austral. Math. Soc._ 18 (1978), 357-371.
 
 The latter uses the notion of symmetric closed category, which was first defined in
 
