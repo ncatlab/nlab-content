@@ -7,32 +7,57 @@
 
 ***
 
-+-- {: .num_cor #left_lax_adj_and_equiv_are_strong}
++-- {: .num_cor #left_lax_adj_is_strong}
 ###### Corollary
-Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. The following holds:
 
-1. Every left adjoint in $T$ $Alg_l$ is a strong morphism of $T$-algebras.
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Every left adjoint in $T$ $Alg_l$ is a strong morphism of $T$-algebras.
 
-2. Every equivalence in $T$ $Alg_l$ lies in $T$ $Alg_p$ (i.e., both the equivalence and its quasi-inverse are strong morphisms of $T$-algebras). Precisely: if $(f,\bar{f})\colon (A,a)\rightleftarrows (B,b)\colon (u,\bar{u})$ are lax morphisms of $T$-algebras such that $(u,\bar{u})\circ (f,\bar{f})$ and $(f,\bar{f})\circ (u,\bar{u})$ are isomorphic respectively to the identities on $(A,a)$ and $(B,b)$, then $\bar{f}$, $\bar{u}$ are isomorphisms.
+=--
+
++-- {: .num_cor #lax_equiv_is_strong}
+###### Corollary
+
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Let $(f,\bar{f})\colon (A,a)\to (B,b)$ be a lax morphism of $T$-algebras. The following are equivalent:
+
+1. $(f,\bar{f})$ is an equivalence in $T Alg_p$.
+
+2. $(f,\bar{f})$ is an equivalence in $T Alg_l$.
+
+3. $f$ is an equivalence in $K$ and $\bar{f}$ is an isomorphism.
 
 =--
 
 \begin{proof}
-The first point is a straight application of Lemma \ref{strength}. We prove the second point. Note that in a 2-category any equivalence may be promoted to an adjoint equivalence. Thus $\bar{f}$ is an isomorphism by the first point. Since the mate correspondence preserves isomorphisms with respect to adjoint equivalences, from Lemma \ref{strength} we deduce that $\bar{u}$ is also an isomorphism.
+1 $\Rightarrow$ 2. Trivial.
+
+2 $\Rightarrow$ 3. In a 2-category any equivalence promotes to an adjoint equivalence. Now use Corollary \ref{left_lax_adj_is_strong}.
+
+3 $\Rightarrow$ 1. Let $u\colon B\to A$ be a quasi-inverse to $f$ in $K$. We may assume $f\dashv u$ in $K$ with unit $\eta:id_A\overset{\cong}{\Rightarrow} u f$ and counit $\varepsilon\colon f u\overset{\cong}{\Rightarrow} id_B$ (in a 2-category any equivalence promotes to an adjoint equivalence). Then the mate $\bar{u}$ of $\bar{f}^{-1}$ as in Lemma \ref{MatesColaxLax} is an isomorphism, for the mate correspondence preserves isomorphisms with respect to adjoint equivalences. By Proposition \ref{strength}, $\eta\colon id_{(A,a)}\overset{\cong}{\Rightarrow}(u,\bar{u})\circ (f,\bar{f})$ and $\varepsilon\colon (f,\bar{f})\circ (u,\bar{u})\overset{\cong}{\Rightarrow}id_{(B,b)}$ are isomorphisms in $T Alg_l$, and hence in $T Alg_p$.
 \end{proof}
 
-+-- {: .num_cor #right_colax_adj_and_equiv_are_strong}
++-- {: .num_cor #right_colax_adj_is_strong}
 ###### Corollary
-Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. The following holds:
 
-1. Every right adjoint in $T$ $Alg_c$ is a strong morphism of $T$-algebras.
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Every right adjoint in $T$ $Alg_c$ is a strong morphism of $T$-algebras.
 
-2. Every equivalence in $T$ $Alg_c$ lies in $T$ $Alg_p$ (i.e., both the equivalence and its quasi-inverse are strong morphisms of $T$-algebras). Precisely: if $(f,\tilde{f})\colon (A,a)\rightleftarrows (B,b)\colon (u,\tilde{u})$ are colax morphisms of $T$-algebras such that $(u,\tilde{u})\circ (f,\tilde{f})$ and $(f,\tilde{f})\circ (u,\tilde{u})$ are isomorphic respectively to the identities on $(A,a)$ and $(B,b)$, then $\tilde{f}$, $\tilde{u}$ are isomorphisms.
+=--
+
++-- {: .num_cor #colax_equiv_is_strong}
+###### Corollary
+
+
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Let $(f,\tilde{f})\colon (A,a)\to (B,b)$ be a colax morphism of $T$-algebras. The following are equivalent:
+
+1. $(f,\tilde{f})$ is an equivalence in $T Alg_p$.
+
+2. $(f,\tilde{f})$ is an equivalence in $T Alg_c$.
+
+3. $f$ is an equivalence in $K$ and $\tilde{f}$ is an isomorphism.
 
 =--
 
 \begin{proof}
-Dual to Corollary \ref{left_lax_adj_and_equiv_are_strong}.
+Dual to Corollary \ref{lax_equiv_is_strong}.
 \end{proof}
 
 
