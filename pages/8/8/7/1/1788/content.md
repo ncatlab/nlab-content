@@ -7,133 +7,33 @@
 
 ***
 
-+-- {: .num_lemma #MatesColaxLax}
-###### Lemma
++-- {: .num_cor #left_lax_adj_and_equiv_are_strong}
+###### Corollary
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. The following holds:
 
-([Kelly 1974, Lemma 1.1](#Kelly))
-Let $K$ be a [[2-category]] and let $T$ be a [[2-monad]] on $K$. Let $(A,a)$, $(B,b)$ be [[algebra over a monad|$T$-algebras]]. Suppose 
+1. Every left adjoint in $T$ $Alg_l$ is a strong morphism of $T$-algebras.
 
-$$\array{
-T A & \overset{T f}{\longrightarrow} & T B
-&\quad\quad\quad&
-T B & \overset{T u}{\longrightarrow} & T A\\
-^{a} \downarrow & ^{\tilde{f}}\neArrow & \downarrow^{b}
-&\quad\quad\quad&
-^{b} \downarrow & ^{\bar{u}}\swArrow & \downarrow^{a}\\
-A & \underset{f}{\longrightarrow} & B
-&\quad\quad\quad&
-B & \underset{u}{\longrightarrow} & A}
-$$
-
-are [[mates]] under the [[adjunction|adjunctions]] $T f\dashv T u$ and $f\dashv u$. Then $(f,\tilde{f})$ is a [[lax morphism#for_algebras_of_2monads|colax morphism of $T$-algebras]] if and only if $(u,\bar{u})$ is a [[lax morphism#for_algebras_of_2monads|lax morphism of $T$-algebras]].
-
-=--
-
-We immediately deduce:
-
-+-- {: .num_theorem #DoctrinalAdjunction}
-###### Theorem
-
-([Kelly 1974, Theorem 1.2](#Kelly))
-Let $f \dashv u$ be an [[adjunction]] in some [[2-category]] $K$ and let $T$ be a [[2-monad]] on $K$.
-
-There is a [[bijection]] between [[2-morphism]]s $\bar u$ making $(u,\bar u)$ a lax $T$-morphism and 2-morphisms $\tilde f$ making $(f,\tilde f)$ a colax $T$-morphism; it is given by taking [[mates]] with respect to the adjunctions $T f \dashv T u$ and $f \dashv u$.
-
-=--
-
-Even though ([Kelly 1974](#Kelly)) does not explicitly says so, later authors refer a “doctrinal adjunction” to a pair $((f,\tilde f),(u,\bar u))$ corresponding to each other under the bijection of Theorem \ref{DoctrinalAdjunction}.
-
-We are led to the question: for a given doctrinal adjunction, when is $\tilde f$ an isomorphism? This is answered in ([Kelly 1974, Proposition 1.3](#Kelly)), here Proposition \ref{strength} below. Note that $\tilde f$ being an isomorphism does not imply $\bar u$ is an isomorphism (or vice versa), for the mate correspondence does not preserve isomorphisms in general. Thus, the dual (but not equivalent) problem is to characterize when $\bar u$ an isomorphism. This is Proposition \ref{strengthdual}.
-
-+-- {: .num_prop #strength}
-###### Proposition
-
-Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Let $(A,a)$, $(B,b)$ be $T$-algebras. Let $(f\colon A\rightleftarrows B\colon u,\eta,\epsilon)$ be an adjunction in $K$. Consider 2-cells in $K$:
-
-$$\array{
-T A & \overset{T f}{\longrightarrow} & T B
-&\quad\quad\quad&
-T A & \overset{T f}{\longrightarrow} & T B
-&\quad\quad\quad&
-T B & \overset{T u}{\longrightarrow} & T A\\
-^{a} \downarrow & ^{\tilde{f}}\neArrow & \downarrow^{b}
-&\quad\quad\quad&
-^{a} \downarrow & ^{\bar{f}}\swArrow & \downarrow^{b}
-&\quad\quad\quad&
-^{b} \downarrow & ^{\bar{u}}\swArrow & \downarrow^{a}\\
-A & \underset{f}{\longrightarrow} & B
-&\quad\quad\quad&
-A & \underset{f}{\longrightarrow} & B
-&\quad\quad\quad&
-B & \underset{u}{\longrightarrow} & A}$$
-
-Then any two of the following statements implies the third:
-
-1. $\tilde{f}$ and $\bar{f}$ are inverse to each other, and $(f,\tilde{f})$ is a colax morphism of $T$-algebras (equivalently, $(f,\bar{f})$ is a lax morphism of $T$-algebras).
-2. $\tilde{f}$, $\bar{u}$ are mates under the adjunctions $T f\dashv T u$ and $f\dashv u$, and $(f,\tilde{f})$ is a colax morphism of $T$-algebras (equivalently, $(u,\bar{u})$ is a lax morphism of $T$-algebras, by Lemma \ref{MatesColaxLax}).
-3. $((f,\bar{f}),(u,\bar{u}),\eta,\varepsilon)$ is an adjunction $(A,a)\rightleftarrows(B,b)$ in $T$ $Alg_l$.
-
-More precisely, if $\bar{u}$ satisfies $(u,\bar{u})\in T Alg_l$ and that its mate $\tilde{f}$ is invertible, then $(f,\tilde{f}^{-1})\dashv (u,\bar{u})$ in $T Alg_l$, and similarly for the other cases.
+2. Every equivalence in $T$ $Alg_l$ lies in $T$ $Alg_p$ (i.e., both the equivalence and its quasi-inverse are strong morphisms of $T$-algebras). Precisely: if $(f,\bar{f})\colon (A,a)\rightleftarrows (B,b)\colon (u,\bar{u})$ are lax morphisms of $T$-algebras such that $(u,\bar{u})\circ (f,\bar{f})$ and $(f,\bar{f})\circ (u,\bar{u})$ are isomorphic respectively to the identities on $(A,a)$ and $(B,b)$, then $\bar{f}$, $\bar{u}$ are isomorphisms.
 
 =--
 
 \begin{proof}
-The statement is just ([Shulman 2011, Proposition 5.24](#Shulman11)) applied to the [double category of algebras](#doublecategory), see also ([Shulman 2011, Remark 5.25 and Examples 5.4 and 5.8](#Shulman11)). Alternatively, see ([Kelly 1974, Proposition 1.3](#Kelly)) and its proof.
+The first point is a straight application of Lemma \ref{strength}. We prove the second point. Note that in a 2-category any equivalence may be promoted to an adjoint equivalence. Thus $\bar{f}$ is an isomorphism by the first point. Since the mate correspondence preserves isomorphisms with respect to adjoint equivalences, from Lemma \ref{strength} we deduce that $\bar{u}$ is also an isomorphism.
 \end{proof}
 
-+-- {: .num_cor}
++-- {: .num_cor #right_colax_adj_and_equiv_are_strong}
 ###### Corollary
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. The following holds:
 
-Every left adjoint in $T$ $Alg_l$ is a strong morphism of $T$-algebras.
+1. Every right adjoint in $T$ $Alg_c$ is a strong morphism of $T$-algebras.
 
-=--
-
-Again, the proof hinges on the properties of mates:  we take the conditions for the unit and counit to be $T$-transformations and pass to mates wrt $T f \dashv T u$ and $1 \dashv 1$.  Noting that $\tilde f$ is the mate of $\bar u$, the conditions are seen to be equivalent to requiring that $\bar f$ and $\tilde f$ are mutually inverse.
-
-+-- {: .num_prop #strengthdual}
-###### Proposition
-
-Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Let $(A,a)$, $(B,b)$ be $T$-algebras. Let $(f\colon A\rightleftarrows B\colon u,\eta,\epsilon)$ be an adjunction in $K$. Consider 2-cells in $K$:
-
-$$\array{
-T A & \overset{T f}{\longrightarrow} & T B
-&\quad\quad\quad&
-T B & \overset{T u}{\longrightarrow} & T A
-&\quad\quad\quad&
-T B & \overset{T u}{\longrightarrow} & T A\\
-^{a} \downarrow & ^{\tilde{f}}\neArrow & \downarrow^{b}
-&\quad\quad\quad&
-^{b} \downarrow & ^{\tilde{u}}\neArrow & \downarrow^{a}
-&\quad\quad\quad&
-^{b} \downarrow & ^{\bar{u}}\swArrow & \downarrow^{a}\\
-A & \underset{f}{\longrightarrow} & B
-&\quad\quad\quad&
-B & \underset{u}{\longrightarrow} & A
-&\quad\quad\quad&
-B & \underset{u}{\longrightarrow} & A}$$
-
-Then any two of the following statements implies the third:
-
-1. $\bar{u}$ and $\tilde{u}$ are inverse to each other, and $(u,\bar{u})$ is a lax morphism of $T$-algebras (equivalently, $(u,\tilde{u})$ is a colax morphism of $T$-algebras).
-
-2. $\bar{u}$ and $\tilde{f}$ are mates under the adjunctions $T f\dashv T u$ and $f\dashv u$, and $(u,\bar{u})$ is a lax morphism of $T$-algebras (equivalently, $(f,\tilde{f})$ is a colax morphism of $T$-algebras, by Lemma \ref{MatesColaxLax}).
-
-3. $((f,\tilde{f}),(u,\tilde{u}),\eta,\varepsilon)$ is an adjunction $(A,a)\rightleftarrows(B,b)$ in $T$ $Alg_c$.
-
-More precisely, if $\tilde{f}$ satisfies $(f,\tilde{f})\in T Alg_c$ and its mate $\bar{u}$ is invertible, then $(f,\tilde{f})\dashv (u,\bar{u}^{-1})$ in $T Alg_c$, and similarly for the other cases.
+2. Every equivalence in $T$ $Alg_c$ lies in $T$ $Alg_p$ (i.e., both the equivalence and its quasi-inverse are strong morphisms of $T$-algebras). Precisely: if $(f,\tilde{f})\colon (A,a)\rightleftarrows (B,b)\colon (u,\tilde{u})$ are colax morphisms of $T$-algebras such that $(u,\tilde{u})\circ (f,\tilde{f})$ and $(f,\tilde{f})\circ (u,\tilde{u})$ are isomorphic respectively to the identities on $(A,a)$ and $(B,b)$, then $\tilde{f}$, $\tilde{u}$ are isomorphisms.
 
 =--
 
 \begin{proof}
-This is the dual result to Proposition \ref{strength}.
+Dual to Corollary \ref{left_lax_adj_and_equiv_are_strong}.
 \end{proof}
-
-+-- {: .num_cor}
-###### Corollary
-
-Every right adjoint in $T$ $Alg_c$ is a strong morphism of $T$-algebras.
-
-=--
 
 
 * {#Kelly} [[Max Kelly]], _Doctrinal Adjunction_ Lecture Notes in Mathematics, (1974), Volume 420/1974, doi:[10.1007/BFb0063105](https://dx.doi.org/10.1007/BFb0063105)
