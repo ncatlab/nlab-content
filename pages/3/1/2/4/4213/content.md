@@ -19,9 +19,9 @@
 
 ## Idea
 
-_Doctrinal Adjunction_ is the title of a 1974 paper ([Kelly](#Kelly)) that gives conditions under which [[adjunction|adjoint morphisms]] $f \dashv u$ in a [[2-category]] $K$, and additionally the [[unit of an adjunction|unit]] and [[counit of an adjunction|counit]], may be lifted to the category $T$-$Alg_l$ for some [[2-monad]] $T$ on $K$.  
+_Doctrinal Adjunction_ is the title of a 1974 paper ([Kelly](#Kelly)) that gives conditions under which [[adjunction|adjoint morphisms]] $f \dashv u$ in a [[2-category]] $K$, and additionally the [[unit of an adjunction|unit]] and [[counit of an adjunction|counit]], may be lifted to the category $T$-$Alg_l$ for some [[2-monad]] $T$ on $K$. It follows that equivalences in $T$-$Alg_l$ are the same as equivalences in $T$-$Alg_p$.
 
-Here $T$-$Alg_l$ is the 2-category of strict $T$-algebras, [[lax morphism|lax $T$-morphisms]], and $T$-transformations, but the result works as well for pseudo algebras.
+Here $T$-$Alg_l$ (resp., $T$-$Alg_p$) is the 2-category of strict $T$-algebras, [[lax morphism#for_algebras_of_2monads|lax $T$-morphisms]] (resp., [[lax morphism#for_algebras_of_2monads|pseudo $T$-morphisms]]) and $T$-transformations, but the result works as well for pseudo algebras.
 
 The term 'doctrinal' refers to the concept [[doctrine]], in particular to its definition as a [2-monad](doctrine#as_2monads).
 
@@ -94,9 +94,9 @@ Then any two of the following statements implies the third:
 
 1. $\tilde{f}$ and $\bar{f}$ are inverse to each other, and $(f,\tilde{f})$ is a colax morphism of $T$-algebras (equivalently, $(f,\bar{f})$ is a lax morphism of $T$-algebras).
 2. $\tilde{f}$, $\bar{u}$ are mates under the adjunctions $T f\dashv T u$ and $f\dashv u$, and $(f,\tilde{f})$ is a colax morphism of $T$-algebras (equivalently, $(u,\bar{u})$ is a lax morphism of $T$-algebras, by Lemma \ref{MatesColaxLax}).
-3. $((f,\bar{f}),(u,\bar{u}),\eta,\varepsilon)$ is an adjunction $(A,a)\rightleftarrows(B,b)$ in $T$ $Alg_l$.
+3. $((f,\bar{f}),(u,\bar{u}),\eta,\epsilon)$ is an adjunction $(A,a)\rightleftarrows(B,b)$ in $T$-$Alg_l$.
 
-More precisely, if $\bar{u}$ satisfies $(u,\bar{u})\in T Alg_l$ and that its mate $\tilde{f}$ is invertible, then $(f,\tilde{f}^{-1})\dashv (u,\bar{u})$ in $T Alg_l$, and similarly for the other cases.
+More precisely, if $\bar{u}$ satisfies $(u,\bar{u})\in T$-$Alg_l$ and that its mate $\tilde{f}$ is invertible, then $(f,\tilde{f}^{-1})\dashv (u,\bar{u})$ in $T$-$Alg_l$, and similarly for the other cases.
 
 =--
 
@@ -106,18 +106,32 @@ The statement is just ([Shulman 2011, Proposition 5.24](#Shulman11)) applied to 
 
 The proof of ([Kelly 1974, Proposition 1.3](#Kelly)) hinges on the properties of mates:  we take the conditions for the unit and counit to be $T$-transformations and pass to mates wrt $T f \dashv T u$ and $1 \dashv 1$.  Noting that $\tilde f$ is the mate of $\bar u$, the conditions are seen to be equivalent to requiring that $\bar f$ and $\tilde f$ are mutually inverse.
 
-+-- {: .num_cor #left_lax_adj_and_equiv_are_strong}
++-- {: .num_cor #left_lax_adj_is_strong}
 ###### Corollary
-Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. The following holds:
 
-1. Every left adjoint in $T$ $Alg_l$ is a strong morphism of $T$-algebras.
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Every left adjoint in $T$-$Alg_l$ is a strong morphism of $T$-algebras.
 
-2. Every equivalence in $T$ $Alg_l$ lies in $T$ $Alg_p$ (i.e., both the equivalence and its quasi-inverse are strong morphisms of $T$-algebras). Precisely: if $(f,\bar{f})\colon (A,a)\rightleftarrows (B,b)\colon (u,\bar{u})$ are lax morphisms of $T$-algebras such that $(u,\bar{u})\circ (f,\bar{f})$ and $(f,\bar{f})\circ (u,\bar{u})$ are isomorphic respectively to the identities on $(A,a)$ and $(B,b)$, then $\bar{f}$, $\bar{u}$ are isomorphisms.
+=--
+
++-- {: .num_cor #lax_equiv_is_strong}
+###### Corollary
+
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Let $(f,\bar{f})\colon (A,a)\to (B,b)$ be a lax morphism of $T$-algebras. The following are equivalent:
+
+1. $(f,\bar{f})$ is an equivalence in $T$-$Alg_p$.
+
+2. $(f,\bar{f})$ is an equivalence in $T$-$Alg_l$.
+
+3. $f$ is an equivalence in $K$ and $\bar{f}$ is an isomorphism.
 
 =--
 
 \begin{proof}
-The first point is a straight application of Lemma \ref{strength}. We prove the second point. Note that in a 2-category any equivalence may be promoted to an adjoint equivalence. Thus $\bar{f}$ is an isomorphism by the first point. Since the mate correspondence preserves isomorphisms with respect to adjoint equivalences, from Lemma \ref{strength} we deduce that $\bar{u}$ is also an isomorphism.
+1 $\Rightarrow$ 2. Trivial.
+
+2 $\Rightarrow$ 3. In a 2-category any equivalence promotes to an adjoint equivalence. Now use Corollary \ref{left_lax_adj_is_strong}.
+
+3 $\Rightarrow$ 1. Let $u\colon B\to A$ be a quasi-inverse to $f$ in $K$. We may assume $f\dashv u$ in $K$ with unit $\eta:id_A\overset{\cong}{\Rightarrow} u f$ and counit $\epsilon\colon f u\overset{\cong}{\Rightarrow} id_B$ (in a 2-category any equivalence promotes to an adjoint equivalence). Then the mate $\bar{u}$ of $\bar{f}^{-1}$ as in Lemma \ref{MatesColaxLax} is an isomorphism, for the mate correspondence preserves isomorphisms with respect to adjoint equivalences. By Proposition \ref{strength}, $\eta\colon id_{(A,a)}\overset{\cong}{\Rightarrow}(u,\bar{u})\circ (f,\bar{f})$ and $\epsilon\colon (f,\bar{f})\circ (u,\bar{u})\overset{\cong}{\Rightarrow}id_{(B,b)}$ are isomorphisms in $T$-$Alg_l$, and hence in $T$-$Alg_p$.
 \end{proof}
 
 +-- {: .num_prop #strengthdual}
@@ -148,9 +162,9 @@ Then any two of the following statements implies the third:
 
 2. $\bar{u}$ and $\tilde{f}$ are mates under the adjunctions $T f\dashv T u$ and $f\dashv u$, and $(u,\bar{u})$ is a lax morphism of $T$-algebras (equivalently, $(f,\tilde{f})$ is a colax morphism of $T$-algebras, by Lemma \ref{MatesColaxLax}).
 
-3. $((f,\tilde{f}),(u,\tilde{u}),\eta,\varepsilon)$ is an adjunction $(A,a)\rightleftarrows(B,b)$ in $T$ $Alg_c$.
+3. $((f,\tilde{f}),(u,\tilde{u}),\eta,\epsilon)$ is an adjunction $(A,a)\rightleftarrows(B,b)$ in $T$-$Alg_c$.
 
-More precisely, if $\tilde{f}$ satisfies $(f,\tilde{f})\in T Alg_c$ and its mate $\bar{u}$ is invertible, then $(f,\tilde{f})\dashv (u,\bar{u}^{-1})$ in $T Alg_c$, and similarly for the other cases.
+More precisely, if $\tilde{f}$ satisfies $(f,\tilde{f})\in T$-$Alg_c$ and its mate $\bar{u}$ is invertible, then $(f,\tilde{f})\dashv (u,\bar{u}^{-1})$ in $T$-$Alg_c$, and similarly for the other cases.
 
 =--
 
@@ -158,18 +172,28 @@ More precisely, if $\tilde{f}$ satisfies $(f,\tilde{f})\in T Alg_c$ and its mate
 This is the dual result to Proposition \ref{strength}. See [[opposite 2-category]] and ([Bourke 2013, Sect. 2.5](#Bourke13)).
 \end{proof}
 
-+-- {: .num_cor #right_colax_adj_and_equiv_are_strong}
++-- {: .num_cor #right_colax_adj_is_strong}
 ###### Corollary
-Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. The following holds:
 
-1. Every right adjoint in $T$ $Alg_c$ is a strong morphism of $T$-algebras.
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Every right adjoint in $T$-$Alg_c$ is a strong morphism of $T$-algebras.
 
-2. Every equivalence in $T$ $Alg_c$ lies in $T$ $Alg_p$ (i.e., both the equivalence and its quasi-inverse are strong morphisms of $T$-algebras). Precisely: if $(f,\tilde{f})\colon (A,a)\rightleftarrows (B,b)\colon (u,\tilde{u})$ are colax morphisms of $T$-algebras such that $(u,\tilde{u})\circ (f,\tilde{f})$ and $(f,\tilde{f})\circ (u,\tilde{u})$ are isomorphic respectively to the identities on $(A,a)$ and $(B,b)$, then $\tilde{f}$, $\tilde{u}$ are isomorphisms.
+=--
+
++-- {: .num_cor #colax_equiv_is_strong}
+###### Corollary
+
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. Let $(f,\tilde{f})\colon (A,a)\to (B,b)$ be a colax morphism of $T$-algebras. The following are equivalent:
+
+1. $(f,\tilde{f})$ is an equivalence in $T$-$Alg_p$.
+
+2. $(f,\tilde{f})$ is an equivalence in $T$-$Alg_c$.
+
+3. $f$ is an equivalence in $K$ and $\tilde{f}$ is an isomorphism.
 
 =--
 
 \begin{proof}
-Dual to Corollary \ref{left_lax_adj_and_equiv_are_strong}.
+Dual to Corollary \ref{lax_equiv_is_strong}.
 \end{proof}
 
 
@@ -219,7 +243,16 @@ For two [[lax monoidal functors]] $L \dashv R$ between monoidal categories to be
 
 =--
 
-See at _[[oplax monoidal functor]]_ and at _[[monoidal adjunction]]_ for more details.
+See at _[[oplax monoidal functor]]_ and at _[[monoidal adjunction]]_ for more details. Let $MonCat_l$ denote the 2-category of monoidal categories with lax monoidal functors and monoidal natural transformations. Corollary \ref{colax_equiv_is_strong} particularizes to:
+
++-- {: .num_cor}
+###### Corollary
+
+A lax monoidal functor defines an equivalence in $MonCat_l$ if and only if it is it fully faithful, essentially surjective and strong monoidal.
+
+=--
+
+This result is proven directly, without resorting to the doctrinal adjunction, in ([Perrone 2024, Theorem 6.3.22](Perrone24)).
 
 ## Doctrinal adjunction for free algebras
 
@@ -247,6 +280,8 @@ From doctrinal adjunction, we know that if $T f$ admits a right adjoint in $K$, 
 * {#Kelly} [[Max Kelly]], _Doctrinal Adjunction_ Lecture Notes in Mathematics, (1974), Volume 420/1974, doi:[10.1007/BFb0063105](https://dx.doi.org/10.1007/BFb0063105)
 
 * {#Pare21} [[Robert Paré]], _Three Easy Pieces: Imaginary seminar talks in honour of Bob Rosebrugh_, Theory and Applications of Categories, Vol. 36, No. 6, 2021, pp. 171-200. &lbrack;[TAC](http://www.tac.mta.ca/tac/volumes/36/6/36-06abs.html)&rbrack;
+
+* [[Paolo Perrone]], _Starting Category Theory_, World Scientific (2024) [doi:10.1142/13670]
 
 * {#Bourke13} John Bourke, _Two dimensional monadicity_, 2013, [arxiv/1212.5123](http://arxiv.org/abs/1212.5123)
 
