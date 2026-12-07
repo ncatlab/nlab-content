@@ -138,6 +138,9 @@ and on the implementation of the computation in [cubical Agda](Agda#CubicalAgda)
 
 * [[András Kovács]]: *Efficient Evaluation for Cubical Type Theories*, [talk at](CQTS#KovácsApr2024) *[Running HoTT 2024](Center+for+Quantum+and+Topological+Systems#RunningHoTT2024)*, [[CQTS]]@NYUAD (April 2024) &lbrack;video:[kt](https://cdnapisec.kaltura.com/html5/html5lib/v2.73.2/mwEmbedFrame.php/p/1674401/uiconf_id/23435151/entry_id/1_bdom5cdn?wid=_1674401&iframeembed=true&playerId=kaltura_player&entry_id=1_bdom5cdn), slides:[[Kovacs-Apr2024.pdf:file]]&rbrack;
 
+* Pierre Cagne: *The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again* &lbrack;[arXiv:2612.07924](https://arxiv.org/abs/2612.07924)&rbrack;
+
+
 
 
 [[!redirects 1st stable homotopy group of spheres]]
