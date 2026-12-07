@@ -106,12 +106,19 @@ The statement is just ([Shulman 2011, Proposition 5.24](#Shulman11)) applied to 
 
 The proof of ([Kelly 1974, Proposition 1.3](#Kelly)) hinges on the properties of mates:  we take the conditions for the unit and counit to be $T$-transformations and pass to mates wrt $T f \dashv T u$ and $1 \dashv 1$.  Noting that $\tilde f$ is the mate of $\bar u$, the conditions are seen to be equivalent to requiring that $\bar f$ and $\tilde f$ are mutually inverse.
 
-+-- {: .num_cor}
++-- {: .num_cor #left_lax_adj_and_equiv_are_strong}
 ###### Corollary
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. The following holds:
 
-Every left adjoint in $T$ $Alg_l$ is a strong morphism of $T$-algebras.
+1. Every left adjoint in $T$ $Alg_l$ is a strong morphism of $T$-algebras.
+
+2. Every equivalence in $T$ $Alg_l$ lies in $T$ $Alg_p$ (i.e., both the equivalence and its quasi-inverse are strong morphisms of $T$-algebras). Precisely: if $(f,\bar{f})\colon (A,a)\rightleftarrows (B,b)\colon (u,\bar{u})$ are lax morphisms of $T$-algebras such that $(u,\bar{u})\circ (f,\bar{f})$ and $(f,\bar{f})\circ (u,\bar{u})$ are isomorphic respectively to the identities on $(A,a)$ and $(B,b)$, then $\bar{f}$, $\bar{u}$ are isomorphisms.
 
 =--
+
+\begin{proof}
+The first point is a straight application of Lemma \ref{strength}. We prove the second point. Note that in a 2-category any equivalence may be promoted to an adjoint equivalence. Thus $\bar{f}$ is an isomorphism by the first point. Since the mate correspondence preserves isomorphisms with respect to adjoint equivalences, from Lemma \ref{strength} we deduce that $\bar{u}$ is also an isomorphism.
+\end{proof}
 
 +-- {: .num_prop #strengthdual}
 ###### Proposition
@@ -151,12 +158,19 @@ More precisely, if $\tilde{f}$ satisfies $(f,\tilde{f})\in T Alg_c$ and its mate
 This is the dual result to Proposition \ref{strength}. See [[opposite 2-category]] and ([Bourke 2013, Sect. 2.5](#Bourke13)).
 \end{proof}
 
-+-- {: .num_cor}
++-- {: .num_cor #right_colax_adj_and_equiv_are_strong}
 ###### Corollary
+Let $K$ be a 2-category and let $T$ be a 2-monad on $K$. The following holds:
 
-Every right adjoint in $T$ $Alg_c$ is a strong morphism of $T$-algebras.
+1. Every right adjoint in $T$ $Alg_c$ is a strong morphism of $T$-algebras.
+
+2. Every equivalence in $T$ $Alg_c$ lies in $T$ $Alg_p$ (i.e., both the equivalence and its quasi-inverse are strong morphisms of $T$-algebras). Precisely: if $(f,\tilde{f})\colon (A,a)\rightleftarrows (B,b)\colon (u,\tilde{u})$ are colax morphisms of $T$-algebras such that $(u,\tilde{u})\circ (f,\tilde{f})$ and $(f,\tilde{f})\circ (u,\tilde{u})$ are isomorphic respectively to the identities on $(A,a)$ and $(B,b)$, then $\tilde{f}$, $\tilde{u}$ are isomorphisms.
 
 =--
+
+\begin{proof}
+Dual to Corollary \ref{left_lax_adj_and_equiv_are_strong}.
+\end{proof}
 
 
 ## In terms of double categories {#doublecategory}
