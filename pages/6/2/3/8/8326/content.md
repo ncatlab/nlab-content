@@ -5175,7 +5175,11 @@ See also [&#167;812](#812)
 
 > {#808} &#167;808 Diese Bewegung, als Weg des Wissens vorgestellt, so erscheint dieser Anfang vom Seyn und der Fortgang, der es aufhebt und beim Wesen als einem Vermittelten anlangt, eine Th&#228;tigkeit des Erkennens zu seyn, die dem Seyn &#228;u&#223;erlich sey und dessen eigene Natur nichts angehe.
 
+> &#167;808 When this movement is pictured as the path of knowing, then this beginning with being, and the development that sublates it, reaching essence as a mediated result, appears to be an activity of knowing external to being, and irrelevant to being's own nature.
+
 > {#809} &#167;809 Aber dieser Gang ist die Bewegung des Seyns selbst. Es zeigte sich an diesem, da&#223; es durch seine Natur sich erinnert, und durch die&#223; Insichgehen zum Wesen wird.
+
+> &#167;809 But this path is the movement of being itself. It was seen that being inwardises itself through its on nature, and through this movement into itself becomes essence.
 
 Bewegung des Seins from pure being to essence. The [Proce&#223;](#Process).
 
