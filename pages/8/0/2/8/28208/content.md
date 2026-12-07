@@ -1,8 +1,8 @@
 ## Definition
 
-A complex (or real) [[extended C*-algebra]] whose bounded part is a [[von Neumann algebra]].
+An __extended von Neumann algebra__ (alias __extended W\*-algebra__) is a complex (or real) [[extended C*-algebra]] whose bounded part is a [[von Neumann algebra]].
 
-Equivalently (by a theorem due to Dixon and Zakirov–Chilin), an __extended von Neumann algebra__ is a complex (or real) [[*-algebra]] $A$ of closed densely defined unbounded operators on a [[Hilbert space]] that satisfies the following conditions:
+Equivalently (by a theorem of Dixon and Zakirov–Chilin), an __extended von Neumann algebra__ is a complex (or real) [[*-algebra]] $A$ of closed densely defined unbounded operators on a [[Hilbert space]] that satisfies the following conditions:
 
 * $A$ is closed under the operations of strong sum, strong multiplication, and passing to adjoints;
 
