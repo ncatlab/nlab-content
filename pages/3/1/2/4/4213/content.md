@@ -183,7 +183,7 @@ Let $K = $ [[Cat]] and $T$ the 2-monad whose 2-algebras are [[monoidal categorie
 
 * an oplax $T$-morphism is an [[oplax monoidal functor]].
 
-The above theorem then asserts
+Then Theorem \ref{DoctrinalAdjunction} particularizes to:
 
 +-- {: .num_cor}
 ###### Corollary
@@ -192,7 +192,7 @@ For two [[adjoint functors]] $(L \dashv R)$ between monoidal categories, $L$ is 
 
 =--
 
-Moreover:
+And Proposition \ref{strength} particularizes to:
 
 +-- {: .num_cor}
 ###### Corollary
