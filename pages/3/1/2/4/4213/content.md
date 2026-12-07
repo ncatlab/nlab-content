@@ -50,8 +50,6 @@ are [[mates]] under the [[adjunction|adjunctions]] $T f\dashv T u$ and $f\dashv 
 
 =--
 
-We immediately deduce:
-
 +-- {: .num_theorem #DoctrinalAdjunction}
 ###### Theorem
 
@@ -61,6 +59,10 @@ Let $f \dashv u$ be an [[adjunction]] in some [[2-category]] $K$ and let $T$ be 
 There is a [[bijection]] between [[2-morphism]]s $\bar u$ making $(u,\bar u)$ a lax $T$-morphism and 2-morphisms $\tilde f$ making $(f,\tilde f)$ a colax $T$-morphism; it is given by taking [[mates]] with respect to the adjunctions $T f \dashv T u$ and $f \dashv u$.
 
 =--
+
+\begin{proof}
+It follows from Lemma \ref{MatesColaxLax} plus the fact that taking [[mates]] is a bijective operation.
+\end{proof}
 
 Even though ([Kelly 1974](#Kelly)) does not explicitly says so, later authors refer a “doctrinal adjunction” to a pair $((f,\tilde f),(u,\bar u))$ corresponding to each other under the bijection of Theorem \ref{DoctrinalAdjunction}.
 
