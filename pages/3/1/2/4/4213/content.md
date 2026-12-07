@@ -243,12 +243,12 @@ For two [[lax monoidal functors]] $L \dashv R$ between monoidal categories to be
 
 =--
 
-See at _[[oplax monoidal functor]]_ and at _[[monoidal adjunction]]_ for more details. Let $MonCat_l$ denote the 2-category of monoidal categories with lax monoidal functors and monoidal natural transformations. Corollary \ref{colax_equiv_is_strong} particularizes to:
+See at _[[oplax monoidal functor]]_ and at _[[monoidal adjunction]]_ for more details. Let $MonCat_l$ (resp., $MonCat_c$) denote the 2-category of monoidal categories with lax (resp., colax) monoidal functors and monoidal natural transformations. Corollary \ref{lax_equiv_is_strong} (resp., Corollary \ref{colax_equiv_is_strong}) particularizes to:
 
 +-- {: .num_cor}
 ###### Corollary
 
-A lax monoidal functor defines an equivalence in $MonCat_l$ if and only if it is it fully faithful, essentially surjective and strong monoidal.
+A lax (resp., colax) monoidal functor defines an equivalence in $MonCat_l$ (resp., in $MonCat_c$) if and only if it is it fully faithful, essentially surjective and strong monoidal.
 
 =--
 
