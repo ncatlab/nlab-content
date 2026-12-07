@@ -36,7 +36,7 @@ The relation of this more conceptual and more general point of view on abelian s
 
 Brown constructed effectively the [[homotopy category of an (∞,1)-category|homotopy category]] of $\mathbf{H}$ using a model of a [[category of fibrant objects]] paralleling the  [[model structure on simplicial presheaves]] as a [[presentable (∞,1)-category|presentation]] of the [[(∞,1)-category of (∞,1)-sheaves]]. This says that ordinary abelian sheaf cohomology in fact computes the equivalence classes of the [[∞-stackification]] of a sheaf with values in [[chain complexes]] of [[abelian groups]].
 
-The general [[(∞,1)-topos]]-theoreric perspective on cohomology is described in more detail at [[cohomology]]. The details on how to realize abelian sheaf cohomology as an example of this are discussed below.
+The general [[(∞,1)-topos]]-theoretic perspective on cohomology is described in more detail at [[cohomology]]. The details on how to realize abelian sheaf cohomology as an example of this are discussed below.
 
 ### More details on this idea ###
 
@@ -70,7 +70,7 @@ Let $X$ be a [[site]].
 * The category $Sh(X, Ch(Ab))$ of unbounded [[chain complex]]es of [[abelian sheaf|abelian sheaves]] is [[equivalence of categories|equivalent]] to $Sh(X, Sp(Ab))$, the category of sheaves with values in [[combinatorial spectrum|combinatorial spectra]] internal to abelian groups.
 
 
-Let how $F \in Sh(X,Ab)$ be a [[sheaf]] on a [[site]] $X$ with values in the category [[Ab]] of abelian groups.
+Let now $F \in Sh(X,Ab)$ be a [[sheaf]] on a [[site]] $X$ with values in the category [[Ab]] of abelian groups.
 
 For $n \in \mathbb{N}$ write $B^n F \in Sh(X, Ch_+(Ab))$ for the [[complex]] of [[sheaf|sheaves]] with values in abelian groups which is trivial everywhere except in degree $n$, where it is given by $F$.
 
