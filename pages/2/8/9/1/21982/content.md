@@ -196,7 +196,7 @@ Discussion of orbi-orienti-folds using [[equivariant K-theory|equivariant]] [[KO
 * {#SatiSchreiber24} [[Hisham Sati]], [[Urs Schreiber]]: *[[schreiber:Flux Quantization]]*, in *[[Encyclopedia of Mathematical Physics 2nd ed]]* **4**, Academic Press (2025) 281-324 \[<a href="https://doi.org/10.1016/B978-0-323-95703-8.00078-1">doi:10.1016/B978-0-323-95703-8.00078-1</a>, <a href="https://arxiv.org/abs/2402.18473">arXiv:2402.18473</a>\]
 
 
-Amplification of [[torsion subgroup|torsion]]-charges implied by charge quantization in K-theory
+{#TorsionCharges} Amplification of [[torsion subgroup|torsion]]-charges implied by charge quantization in K-theory
 
 * [Witten 1998, p. 23,26](Witten98)
 
