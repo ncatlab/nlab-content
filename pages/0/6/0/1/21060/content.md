@@ -4,7 +4,7 @@ With Imtak Jeon and Kanghoon Lee, Park developed a differential geometry that tr
 
 Stephen Angus, Kyoungho Cho and Park formulated the [Einstein Double Field Equation](https://ncatlab.org/nlab/show/double+field+theory#einstein_double_field_equation) as the unified field equation for the universal massless sector of closed string theory. In a Riemannian parametrization, this $\mathrm{O}(D,D)$-covariant equation encodes the equations of motion for the spacetime metric, the two-form field and the dilaton in the NS–NS sector.
 
-Park also studies finite Bose gases and phase transitions in fluids. In a canonical calculation for an ideal Bose gas in a three-dimensional cubic box with Dirichlet boundary conditions, Park and Sang-Woo Kim found that the isobars in the temperature–volume plane have two turning points when the particle number is at least 7,616. With Imtak Jeon they derived large-$N$ expressions for the supercooling and superheating temperatures in the grand canonical ensemble.
+Park also investigates finite Bose gases and phase transitions in fluids. In a canonical calculation for an ideal Bose gas in a three-dimensional cubic box with Dirichlet boundary conditions, Park and Sang-Woo Kim showed that the isobars in the temperature–volume plane have two turning points when the particle number is at least 7,616. With Imtak Jeon they derived large-$N$ expressions for the supercooling and superheating temperatures in the grand canonical ensemble.
 
 * [personal page](https://park.sogang.ac.kr/)
 
