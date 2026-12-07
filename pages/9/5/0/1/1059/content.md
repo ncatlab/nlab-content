@@ -30,6 +30,9 @@ For this reason, some sources define "regular epimorphism" in a category without
 
 It is easy to see that in *any* category, any regular epimorphism is strict.  In a category without pullbacks, it seems that not every strict epimorphism need be regular.  However, every strict epimorphism is [[strong epimorphism|strong]], and hence [[extremal epimorphism|extremal]], for the same reason that any regular epimorphism is.
 
+## Examples
+
+- in topological spaces an epimorphism is any continuous surjective map however only the quotient maps are strict epimorphisms -- for a strict epi the topology on the target has to be the quotient topology while the coarser topology will still force the map to be continuous.
 
 ## Properties
 If for an epimorphism $f$, the composition $g \circ f$ is a strict epimorphism then $g$ is a strict epimorphism.
