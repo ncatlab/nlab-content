@@ -4,6 +4,8 @@ With Imtak Jeon and Kanghoon Lee, Park developed a differential geometry that tr
 
 Stephen Angus, Kyoungho Cho and Park formulated the [Einstein Double Field Equation](https://ncatlab.org/nlab/show/double+field+theory#einstein_double_field_equation) as the unified field equation for the universal massless sector of closed string theory. In a Riemannian parametrization, this $\mathrm{O}(D,D)$-covariant equation encodes the equations of motion for the spacetime metric, the two-form field and the dilaton in the NS–NS sector.
 
+Park also studies finite Bose gases and phase transitions in fluids. In a canonical calculation for an ideal Bose gas in a three-dimensional cubic box with Dirichlet boundary conditions, Park and Sang-Woo Kim found that the isobars in the temperature–volume plane have two turning points when the particle number is at least 7,616. With Imtak Jeon they derived large-$N$ expressions for the supercooling and superheating temperatures in the grand canonical ensemble.
+
 * [personal page](https://park.sogang.ac.kr/)
 
 * [research program](https://park.sogang.ac.kr/research-program/)
@@ -30,5 +32,18 @@ On the [[BMN matrix model]]:
 On [[topological twists]]:
 
 * [[Jeong-Hyuck Park]], [[Dimitrios Tsimpis]], _Topological twisting of conformal supercharges_, Nucl. Phys. B776:405-430, 2007 ([arXiv:hep-th/0610159](http://arxiv.org/abs/hep-th/0610159))
+
+On finite ideal Bose gases at constant pressure
+
+* [[Jeong-Hyuck Park]], Sang-Woo Kim, _Thermodynamic instability and first-order phase transition in an ideal Bose gas_, Phys. Rev. A **81** (2010), 063636 ([doi:10.1103/PhysRevA.81.063636](https://doi.org/10.1103/PhysRevA.81.063636)).
+* [[Jeong-Hyuck Park]], Sang-Woo Kim, _Existence of a critical point in the phase diagram of the ideal relativistic neutral Bose gas_, New J. Phys. **13** (2011), 033003 ([doi:10.1088/1367-2630/13/3/033003](https://doi.org/10.1088/1367-2630/13/3/033003)).
+* Imtak Jeon, Sang-Woo Kim, [[Jeong-Hyuck Park]], _Isobars of an ideal Bose gas within the grand canonical ensemble_, Phys. Rev. A **84** (2011), 023636 ([doi:10.1103/PhysRevA.84.023636](https://doi.org/10.1103/PhysRevA.84.023636)).
+* [[Jeong-Hyuck Park]], _How many is different? Answer from ideal Bose gas_, J. Phys.: Conf. Ser. **490** (2014), 012018 ([doi:10.1088/1742-6596/490/1/012018](https://doi.org/10.1088/1742-6596/490/1/012018)).
+* Wonyoung Cho, Sang-Woo Kim, [[Jeong-Hyuck Park]], _Two-dimensional Bose-Einstein condensate under pressure_, New J. Phys. **17** (2015), 013038 ([doi:10.1088/1367-2630/17/1/013038](https://doi.org/10.1088/1367-2630/17/1/013038)).
+
+On critical exponents and equations of state for molecular fluids
+
+* Wonyoung Cho, Do-Hyun Kim, [[Jeong-Hyuck Park]], _Isobaric Critical Exponents: Test of Analyticity Against NIST Reference Data_, Front. Phys. **6** (2018), 112 ([doi:10.3389/fphy.2018.00112](https://doi.org/10.3389/fphy.2018.00112)).
+* Jihwan Kim, Do-Hyun Kim, [[Jeong-Hyuck Park]], _Janus van der Waals equations for real molecules with two-sided phase transitions_, Front. Phys. **10** (2022), 917453 ([doi:10.3389/fphy.2022.917453](https://doi.org/10.3389/fphy.2022.917453)).
 
 category: people
