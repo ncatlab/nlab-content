@@ -44,7 +44,7 @@ This construction extends to a [[2-functor]]
 \[
   \label{PlainDecategorification}
   \begin{array}{rcl}
-  \mathllap{K \;\colon\; }
+  K \;\colon\; 
    Cat &\longrightarrow& Set
    \\
    \mathcal{C} &\mapsto& Obj(\mathcal{C})_{/iso}
