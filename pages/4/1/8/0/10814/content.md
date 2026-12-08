@@ -35,6 +35,21 @@ $$
 
 Here $f_i$ and $g_i$ obey the section condition together with the fields, and $\partial^A=\eta^{AB}\partial_B$ uses the invariant $O(D,D)$ metric. [Park (2013), §2](#Park2013) calls this identification _coordinate gauge symmetry_. Each orbit of these shifts represents one physical spacetime point. On the standard section the shifts vary the dual coordinates $\tilde{x}_\mu$ while keeping $x^\mu$ fixed.
 
+### Semi-covariant differential geometry
+
+[Jeon, Lee and Park (2011), §II](#JeonLeePark2011) constructed a derivative $\nabla_A$ on the doubled space that preserves the generalized metric, the $O(D,D)$ pairing and the dilaton density. The generalized metric, with one index raised by the pairing, defines two complementary projectors $P$ and $\bar P$ onto its $+1$ and $-1$ eigenspaces, respectively.
+
+The derivative is called _semi-covariant_ because the transformation of $\nabla_C V_D$ under generalized diffeomorphisms contains extra terms involving second derivatives of the gauge parameter. For a generalized covector $V_D$, the mixed projections
+
+$$
+P_A{}^C\,\bar P_B{}^D\,\nabla_C V_D \,,\qquad
+\bar P_A{}^C\,P_B{}^D\,\nabla_C V_D
+$$
+
+remove these terms. Both expressions are fully covariant under generalized diffeomorphisms and transform by the generalized Lie derivative. For a tensor with several lower indices, the same construction projects the derivative index with $P$ and every tensor index with $\bar P$, or vice versa. See [Jeon, Lee and Park (2011), Eqs. (20)–(21)](#JeonLeePark2011).
+
+At second order, [Kawon Lee and Jeong-Hyuck Park (2026), Eq. (20)](#LeePark2026) combined semi-covariant derivatives with curvature terms to construct a fully covariant, $O(D,D)$-symmetric d'Alembertian (box operator) acting on generalized tensors of arbitrary rank.
+
 ### Non-Riemannian backgrounds
 
 For a fixed physical section, [Morand and Park (2017)](#MorandPark2017) classified the generalized metrics of double field theory by a pair of non-negative integers $(n,\bar n)$ with $n+\bar n\leq D$. Type $(0,0)$ admits the usual parametrization by an invertible spacetime metric and a two-form. For every other type, the block that would be the inverse spacetime metric has a kernel of dimension $n+\bar n$. The full generalized metric is still invertible.
@@ -298,6 +313,8 @@ The background-independent action and its generalized metric formulation were de
 For a differential geometry treating the metric, two-form and dilaton together, see
 
 * {#JeonLeePark2011} Imtak Jeon, Kanghoon Lee, [[Jeong-Hyuck Park]], _Stringy differential geometry, beyond Riemann_, Phys. Rev. D **84** (2011), 044022 ([arXiv:1105.6294](https://arxiv.org/abs/1105.6294)).
+
+* {#LeePark2026} Kawon Lee, [[Jeong-Hyuck Park]], _Universal box operator: $O(D,D)$-symmetry and $\alpha^{\prime}$-corrections_, Phys. Lett. B **872** (2026), 140116 ([arXiv:2506.21143](https://arxiv.org/abs/2506.21143), [doi:10.1016/j.physletb.2025.140116](https://doi.org/10.1016/j.physletb.2025.140116)).
 
 On coordinate gauge symmetry and finite coordinate transformations, see
 
