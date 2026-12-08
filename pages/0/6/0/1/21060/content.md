@@ -1,6 +1,6 @@
-Jeong-Hyuck Park (박정혁) is a professor of theoretical physics at Sogang University in Seoul. He works on the geometry and dynamics of closed strings using [[double field theory]]. In earlier work on four-dimensional superconformal symmetry, Park derived the general form of two- and three-point correlation functions of quasi-primary superfields.
+Jeong-Hyuck Park (박정혁) is a professor of theoretical physics at Sogang University in Seoul. He works on the geometry and dynamics of closed strings using [[double field theory]]. In earlier work on four-dimensional superconformal symmetry, Park derived the general form of two- and three-point correlation functions of quasi-primary superfields. In a [2009 paper](https://doi.org/10.1140/epjc/s10052-009-1132-x), Park and Corneliu Sochichiu used a $p+1=d+n$ split of the worldvolume and partial gauge fixing to recast the classical [Nambu–Goto action](https://ncatlab.org/nlab/show/Nambu-Goto+action#filippovlie_gauge_theory_formulation) for a $p$-brane as a $d$-dimensional gauge theory based on a Filippov–Lie $n$-algebra.
 
-With Imtak Jeon and Kanghoon Lee, Park developed a semi-covariant differential geometry for double field theory that treats the spacetime metric, the two-form gauge field and the dilaton on an equal footing and makes [[T-duality]] manifest. Suitable projections of the semi-covariant derivative of a tensor are fully covariant under generalized diffeomorphisms. In a [2013 paper](https://arxiv.org/abs/1304.5946), Park proposed [coordinate gauge symmetry](https://ncatlab.org/nlab/show/double+field+theory#coordinate_gauge_symmetry) in double field theory, identifying each physical spacetime point with a gauge orbit in the doubled coordinate space. In 2013, Jeon, Lee, Park and Yoonji Suh constructed a ten-dimensional [supersymmetric double field theory](https://ncatlab.org/nlab/show/double+field+theory#type_ii_supersymmetry) with 32 supercharges in which type IIA and type IIB supergravities arise as two classes of solutions.
+Starting from 2010, with Imtak Jeon and Kanghoon Lee, Park developed a [semi-covariant differential geometry](https://ncatlab.org/nlab/show/double+field+theory#semicovariant_differential_geometry) for double field theory that treats the spacetime metric, the two-form gauge field and the dilaton on an equal footing and makes [[T-duality]] manifest. Suitable projections of the semi-covariant derivative of a tensor are fully covariant under generalized diffeomorphisms. In a [2013 paper](https://arxiv.org/abs/1304.5946), Park proposed [coordinate gauge symmetry](https://ncatlab.org/nlab/show/double+field+theory#coordinate_gauge_symmetry) in double field theory, identifying each physical spacetime point with a gauge orbit in the doubled coordinate space. In 2013, Jeon, Lee, Park and Yoonji Suh constructed a ten-dimensional [supersymmetric double field theory](https://ncatlab.org/nlab/show/double+field+theory#type_ii_supersymmetry) with 32 supercharges in which type IIA and type IIB supergravities arise as two classes of solutions.
 
 Park and Kevin Morand [classified the generalized metrics of double field theory](https://ncatlab.org/nlab/show/double+field+theory#nonriemannian_backgrounds) by a pair of non-negative integers $(n,\bar n)$. The non-Riemannian cases admit no parametrization in terms of an invertible spacetime metric.
 
@@ -28,6 +28,7 @@ On [[double field theory]]:
 * Kevin Morand, [[Jeong-Hyuck Park]], _Classification of non-Riemannian doubled-yet-gauged spacetime_, Eur. Phys. J. C **77** (2017), 685 ([arXiv:1707.03713](https://arxiv.org/abs/1707.03713)).
 * Stephen Angus, Kyoungho Cho, [[Jeong-Hyuck Park]], _Einstein double field equations_, Eur. Phys. J. C **78** (2018), 500 ([arXiv:1804.00964](https://arxiv.org/abs/1804.00964)).
 * [[Jeong-Hyuck Park]], _Gravitational Core of Double Field Theory: Lecture Notes_, Eur. Phys. J. C **85** (2025), 1104 ([arXiv:2505.10163](https://arxiv.org/abs/2505.10163)).
+* Kawon Lee, [[Jeong-Hyuck Park]], _Universal box operator: $O(D,D)$-symmetry and $\alpha^{\prime}$-corrections_, Phys. Lett. B **872** (2026), 140116 ([arXiv:2506.21143](https://arxiv.org/abs/2506.21143), [doi:10.1016/j.physletb.2025.140116](https://doi.org/10.1016/j.physletb.2025.140116)).
 
 On superconformal symmetry:
 
@@ -40,6 +41,10 @@ On the [[BMN matrix model]]:
 On [[topological twists]]:
 
 * [[Jeong-Hyuck Park]], [[Dimitrios Tsimpis]], _Topological twisting of conformal supercharges_, Nucl. Phys. B776:405-430, 2007 ([arXiv:hep-th/0610159](http://arxiv.org/abs/hep-th/0610159))
+
+On $p$-branes and Filippov–Lie algebras
+
+* [[Jeong-Hyuck Park]], Corneliu Sochichiu, _Taking off the square root of Nambu–Goto action and obtaining Filippov–Lie algebra gauge theory action_, Eur. Phys. J. C **64** (2009), 161–166 ([arXiv:0806.0335](https://arxiv.org/abs/0806.0335), [doi:10.1140/epjc/s10052-009-1132-x](https://doi.org/10.1140/epjc/s10052-009-1132-x)).
 
 On finite ideal Bose gases at constant pressure
 
