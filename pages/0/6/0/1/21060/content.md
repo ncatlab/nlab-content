@@ -1,10 +1,12 @@
-Jeong-Hyuck Park (박정혁) is a professor of theoretical physics at Sogang University in Seoul. He works on the geometry and dynamics of closed strings using [[double field theory]].
+Jeong-Hyuck Park (박정혁) is a professor of theoretical physics at Sogang University in Seoul. He works on the geometry and dynamics of closed strings using [[double field theory]]. In earlier work on four-dimensional superconformal symmetry, Park derived the general form of two- and three-point correlation functions of quasi-primary superfields.
 
-With Imtak Jeon and Kanghoon Lee, Park developed a differential geometry that treats the spacetime metric, the two-form gauge field and the dilaton on an equal footing and makes [[T-duality]] manifest. In a [2013 paper](https://arxiv.org/abs/1304.5946), Park proposed [coordinate gauge symmetry](https://ncatlab.org/nlab/show/double+field+theory#coordinate_gauge_symmetry) in double field theory, identifying each physical spacetime point with a gauge orbit in the doubled coordinate space. Park and Kevin Morand classified non-Riemannian backgrounds of double field theory, for which the usual description in terms of an invertible spacetime metric breaks down.
+With Imtak Jeon and Kanghoon Lee, Park developed a semi-covariant differential geometry for double field theory that treats the spacetime metric, the two-form gauge field and the dilaton on an equal footing and makes [[T-duality]] manifest. Suitable projections of the semi-covariant derivative of a tensor are fully covariant under generalized diffeomorphisms. In a [2013 paper](https://arxiv.org/abs/1304.5946), Park proposed [coordinate gauge symmetry](https://ncatlab.org/nlab/show/double+field+theory#coordinate_gauge_symmetry) in double field theory, identifying each physical spacetime point with a gauge orbit in the doubled coordinate space. In 2013, Jeon, Lee, Park and Yoonji Suh constructed a ten-dimensional supersymmetric double field theory with 32 supercharges in which type IIA and type IIB supergravities arise as two classes of solutions.
+
+Park and Kevin Morand classified the generalized metrics of double field theory by a pair of non-negative integers $(n,\bar n)$. The non-Riemannian cases admit no parametrization in terms of an invertible spacetime metric.
 
 Stephen Angus, Kyoungho Cho and Park formulated the [Einstein Double Field Equation](https://ncatlab.org/nlab/show/double+field+theory#einstein_double_field_equation) as the unified field equation for the universal massless sector of closed string theory. In a Riemannian parametrization, this $\mathrm{O}(D,D)$-covariant equation encodes the equations of motion for the spacetime metric, the two-form field and the dilaton in the NS–NS sector.
 
-Park also investigates finite Bose gases and phase transitions in fluids. In a canonical calculation for an ideal Bose gas in a three-dimensional cubic box with Dirichlet boundary conditions, Park and Sang-Woo Kim showed that the isobars in the temperature–volume plane have two turning points when the particle number is at least 7,616. With Imtak Jeon they derived large-$N$ expressions for the supercooling and superheating temperatures in the grand canonical ensemble.
+Park also investigates finite Bose gases and phase transitions in fluids. In a canonical calculation for an ideal Bose gas in a three-dimensional cubic box with Dirichlet boundary conditions, Park and Sang-Woo Kim showed that the isobars in the temperature–volume plane have two turning points when the particle number is at least 7,616. This threshold is independent of the side length of the cubic box. In a separate grand canonical calculation, Imtak Jeon, Sang-Woo Kim and Park derived large-$N$ expressions for the supercooling and superheating temperatures.
 
 * [personal page](https://park.sogang.ac.kr/)
 
@@ -22,9 +24,14 @@ On [[double field theory]]:
 
 * Imtak Jeon, Kanghoon Lee, [[Jeong-Hyuck Park]], _Stringy differential geometry, beyond Riemann_, Phys. Rev. D **84** (2011), 044022 ([arXiv:1105.6294](https://arxiv.org/abs/1105.6294)).
 * [[Jeong-Hyuck Park]], _Comments on double field theory and diffeomorphisms_, JHEP **06** (2013), 098 ([arXiv:1304.5946](https://arxiv.org/abs/1304.5946)).
+* Imtak Jeon, Kanghoon Lee, [[Jeong-Hyuck Park]], Yoonji Suh, _Stringy unification of type IIA and IIB supergravities under $\mathcal{N}=2$ $D=10$ supersymmetric double field theory_, Phys. Lett. B **723** (2013), 245–250 ([arXiv:1210.5078](https://arxiv.org/abs/1210.5078)).
 * Kevin Morand, [[Jeong-Hyuck Park]], _Classification of non-Riemannian doubled-yet-gauged spacetime_, Eur. Phys. J. C **77** (2017), 685 ([arXiv:1707.03713](https://arxiv.org/abs/1707.03713)).
 * Stephen Angus, Kyoungho Cho, [[Jeong-Hyuck Park]], _Einstein double field equations_, Eur. Phys. J. C **78** (2018), 500 ([arXiv:1804.00964](https://arxiv.org/abs/1804.00964)).
 * [[Jeong-Hyuck Park]], _Gravitational Core of Double Field Theory: Lecture Notes_, Eur. Phys. J. C **85** (2025), 1104 ([arXiv:2505.10163](https://arxiv.org/abs/2505.10163)).
+
+On superconformal symmetry:
+
+* [[Jeong-Hyuck Park]], _Superconformal symmetry and correlation functions_, Nucl. Phys. B **559** (1999), 455–501 ([arXiv:hep-th/9903230](https://arxiv.org/abs/hep-th/9903230)).
 
 On the [[BMN matrix model]]:
 
