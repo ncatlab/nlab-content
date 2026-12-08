@@ -237,11 +237,11 @@ The alternative embedding of closed categories based on promonoidal Day convolut
 
 * {#Day74} [[Brian Day]], An embedding theorem for closed categories, _Lecture Notes in Mathematics_ 420 (1974), 55-64.
 
-* {#DayLaplaza78} B. J. Day and [[Miguel L. Laplaza|M. L. Laplaza]], On Embedding Closed Categories, _Bull. Austral. Math. Soc._ 18 (1978), 357-371.
+* {#DayLaplaza78} [[Brian Day|B. J. Day]] and [[Miguel L. Laplaza|M. L. Laplaza]], On Embedding Closed Categories, _Bull. Austral. Math. Soc._ 18 (1978), 357-371.
 
 The latter uses the notion of symmetric closed category, which was first defined in
 
-* {#deSchipper75} W.J. de Schipper, _Symmetric  closed categories_ (Mathematical Centre Tracts,  64.  Mathematisch Centrum, Amsterdam, 1975)
+* {#deSchipper75} W. J. de Schipper, _Symmetric  closed categories_ (Mathematical Centre Tracts,  64.  Mathematisch Centrum, Amsterdam, 1975)
 
 The generalization to a bicategory-like notion ("extension systems") appears in
 
