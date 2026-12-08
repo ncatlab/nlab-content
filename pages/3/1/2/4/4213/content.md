@@ -252,7 +252,7 @@ A lax (resp., colax) monoidal functor defines an equivalence in $MonCat_l$ (resp
 
 =--
 
-This result is proven directly, without resorting to the doctrinal adjunction, in ([Perrone 2024, Theorem 6.3.22](Perrone24)).
+This result is proven directly in ([Perrone 2024, Theorem 6.3.22](Perrone24)). Even though the doctrinal adjunction is not invoked in the proof in loc. cit., the argument carried out there is really the proof of Corollary \ref{lax_equiv_is_strong}—equivalently, that of the dual Corollary \ref{colax_equiv_is_strong}—in the monoidal language.
 
 ## Doctrinal adjunction for free algebras
 
