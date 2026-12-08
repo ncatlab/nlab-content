@@ -45,7 +45,7 @@ With these two observations in mind, we can succinctly formulate the relative Ma
 
 The original reference is
 
-* [[Dorothy Maharam]], _On homogeneous measure a     lgebras_, Proc. Nat. Acad. Sci. U.S.A. 28 (1942) 108-111.  [doi](https://doi.org/10.1073/pnas.28.3.108).
+* [[Dorothy Maharam]], _On homogeneous measure algebras_, Proc. Nat. Acad. Sci. U.S.A. 28 (1942) 108-111.  [doi](https://doi.org/10.1073/pnas.28.3.108).
 
 A modern exposition can be found in Chapter 33 (Volume 3, Part I) of
 
