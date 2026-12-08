@@ -35,6 +35,12 @@ $$
 
 Here $f_i$ and $g_i$ obey the section condition together with the fields, and $\partial^A=\eta^{AB}\partial_B$ uses the invariant $O(D,D)$ metric. [Park (2013), §2](#Park2013) calls this identification _coordinate gauge symmetry_. Each orbit of these shifts represents one physical spacetime point. On the standard section the shifts vary the dual coordinates $\tilde{x}_\mu$ while keeping $x^\mu$ fixed.
 
+### Non-Riemannian backgrounds
+
+For a fixed physical section, [Morand and Park (2017)](#MorandPark2017) classified the generalized metrics of double field theory by a pair of non-negative integers $(n,\bar n)$ with $n+\bar n\leq D$. Type $(0,0)$ admits the usual parametrization by an invertible spacetime metric and a two-form. For every other type, the block that would be the inverse spacetime metric has a kernel of dimension $n+\bar n$. The full generalized metric is still invertible.
+
+String Newton–Cartan geometry, introduced for nonrelativistic strings by [Andringa et al. (2012)](#AndringaEtAl2012), is an example of type $(1,1)$. The two longitudinal projections of the string embedding obey opposite chirality constraints on the worldsheet. [Gallegos et al. (2021)](#GallegosEtAl2021) give an explicit embedding of this geometry in double field theory.
+
 ### Einstein Double Field Equation
 
 At two-derivative order, the _Einstein Double Field Equation_ of [Angus, Cho and Park (2018)](#AngusChoPark2018) is a unified field equation for the universal massless sector of closed string theory. It takes the $\mathrm{O}(D,D)$-covariant form
@@ -300,6 +306,14 @@ On coordinate gauge symmetry and finite coordinate transformations, see
 For the supersymmetric theory unifying type IIA and type IIB supergravity, see
 
 * {#JeonLeeParkSuh2013} Imtak Jeon, Kanghoon Lee, [[Jeong-Hyuck Park]], Yoonji Suh, _Stringy unification of type IIA and IIB supergravities under $N=2$ $D=10$ supersymmetric double field theory_, Phys. Lett. B **723** (2013), 245–250 ([arXiv:1210.5078](https://arxiv.org/abs/1210.5078), [doi:10.1016/j.physletb.2013.05.016](https://doi.org/10.1016/j.physletb.2013.05.016)).
+
+On the classification of non-Riemannian backgrounds and the string Newton–Cartan example, see
+
+* {#MorandPark2017} Kevin Morand, [[Jeong-Hyuck Park]], _Classification of non-Riemannian doubled-yet-gauged spacetime_, Eur. Phys. J. C **77** (2017), 685 ([arXiv:1707.03713](https://arxiv.org/abs/1707.03713), [doi:10.1140/epjc/s10052-017-5257-z](https://doi.org/10.1140/epjc/s10052-017-5257-z)).
+
+* {#AndringaEtAl2012} Roel Andringa, Eric Bergshoeff, Joaquim Gomis, Mees de Roo, _‘Stringy’ Newton–Cartan gravity_, Class. Quantum Grav. **29** (2012), 235020 ([arXiv:1206.5176](https://arxiv.org/abs/1206.5176), [doi:10.1088/0264-9381/29/23/235020](https://doi.org/10.1088/0264-9381/29/23/235020)).
+
+* {#GallegosEtAl2021} A. D. Gallegos, U. Gürsoy, S. Verma, N. Zinnato, _Non-Riemannian gravity actions from double field theory_, JHEP **06** (2021), 173 ([arXiv:2012.07765](https://arxiv.org/abs/2012.07765), [doi:10.1007/JHEP06(2021)173](https://doi.org/10.1007/JHEP06%282021%29173)).
 
 The field equation with matter sources is derived in
 
