@@ -25,7 +25,7 @@ Under suitable conditions these are precisely the [[cofibrant resolution]] or [[
 
 For instance for non-negatively graded chain complexes of abelian groups there is a model structure with [[weak equivalences]] are the quasi-isomorphisms and the [[fibrations]] are the positive-degreewise surjections. Here every object is a [[fibrant object]] and hence no [[fibrant resolution]] is necessary; while the [[cofibrant resolutions]] are precisely the projective resolutions.
 
-Dually, for non-negatively graded chain complexes of abelian groups there is a model structure with [[weak equivalences]] are the quasi-isomorphisms and the [[cofibrations]] the positive-degreewise injections. Here every object is a [[cofibrant object]] and hence no [[cofibrant resolution]] is necessary; while the [[fibrant resolutions]] are precisely the projective resolutions.
+Dually, for non-negatively graded chain complexes of abelian groups there is a model structure with [[weak equivalences]] are the quasi-isomorphisms and the [[cofibrations]] the positive-degreewise injections. Here every object is a [[cofibrant object]] and hence no [[cofibrant resolution]] is necessary; while the [[fibrant resolutions]] are precisely the injective resolutions.
 
 ## Definition
 
