@@ -6,6 +6,57 @@ Artan Sheshmani is a professor of mathematics at Beijing Institute of Mathematic
 
 #### Algebraic geometry
 
+* [[Artan Sheshmani]], Surface sheaves on Calabi–Yau threefolds III, Behrend weight on singular sections and period identity, 227 pages, [arXiv:2612.11202](https://arxiv.org/abs/2612.11202).
+
+* [[Artan Sheshmani]], Surface sheaves on Calabi–Yau threefolds II, Donaldson–Thomas invariants and M5 brane modified elliptic genus in String theory, 213 pages, [arXiv:2611.26217](https://arxiv.org/abs/2611.26217).
+
+* [[Artan Sheshmani]], Surface sheaves on Calabi–Yau threefolds I, expanded degenerations and virtual gluing, 194 pages, [arXiv:2611.26207](https://arxiv.org/abs/2611.26207).
+
+* Yang He, [[Artan Sheshmani]] and Shing-Tung Yau, Quantum Periods and threefold flips, 37 pages, [arXiv:2611.19506](https://arxiv.org/abs/2611.19506).
+
+* [[Artan Sheshmani]], Degeneration of (-1)-Shifted Symplectic stacks and Categorification of Donaldson–Thomas Invariants, 183 pages, [arXiv:2610.40336](https://arxiv.org/abs/2610.40336).
+
+* Niccolo Piazzalunga, [[Artan Sheshmani]] and Shing-Tung Yau, Counting higher rank sheaves on Toric threefolds, 18 pages, [arXiv:2610.04965](https://arxiv.org/abs/2610.04965).
+
+* [[Artan Sheshmani]], Jianping Wang and Xiaopeng Xia, On the image of Hitchin morphism for some classical groups on algebraic surfaces, 27 pages, [arXiv:2606.17505](https://arxiv.org/abs/2606.17505).
+
+* Yang He and [[Artan Sheshmani]], Toric Landau Ginzburg in threefold divisorial contractions, 37 pages, [arXiv:2605.20126](https://arxiv.org/abs/2605.20126).
+
+* Yuxiang Liu, [[Artan Sheshmani]] and Shing-Tung Yau, Hodge rigidity of Chern classes, 23 pages, [arXiv:2603.25456](https://arxiv.org/abs/2603.25456).
+
+* Jacob Kryczka, Vladimir Rubtsov, [[Artan Sheshmani]] and Shing-Tung Yau, Microlocal index theorems and analytic torsion invariants in the geometric theory of partial differential equations, 52 pages, [arXiv:2603.11198](https://arxiv.org/abs/2603.11198).
+
+* Aimeric Malter and [[Artan Sheshmani]], Non-commutative crepant resolutions for (almost) simplicial toric algebras, [arXiv:2602.21802](https://arxiv.org/abs/2602.21802).
+
+* Caucher Birkar, Jia Jia, [[Artan Sheshmani]] and Chengxi Wang, Sheaf stable pairs on projective surfaces and birational geometry, [arXiv:2601.00153](https://arxiv.org/abs/2601.00153).
+
+* Jacob Kryczka and [[Artan Sheshmani]], Tyurin degenerations, Derived Lagrangians and Categorification of DT invariants, [arXiv:2510.20325](https://arxiv.org/abs/2510.20325).
+
+* [[Artan Sheshmani]], Shing-Tung Yau and Benjamin Zhou, Tropical Super Gromov–Witten Invariants, [arXiv:2510.17400](https://arxiv.org/abs/2510.17400).
+
+* Jacob Kryczka and [[Artan Sheshmani]], The D-Geometric Hilbert Scheme, Part II: Hilbert and Quot DG-Schemes, 50 pages, [arXiv:2411.02387](https://arxiv.org/abs/2411.02387).
+
+* Jacob Kryczka and [[Artan Sheshmani]], The D-Geometric Hilbert Scheme, Part I: Involutability and Stability, 87 pages, [arXiv:2507.07937](https://arxiv.org/abs/2507.07937).
+
+* Yang He and [[Artan Sheshmani]], Geography of Landau–Ginzburg models and threefold syzygies, 57 pages, [arXiv:2506.15427](https://arxiv.org/abs/2506.15427).
+
+* [[Artan Sheshmani]], Xiaopeng Xia and Beihui Yuan, On the normality of commuting scheme for general linear Lie algebra, 30 pages, [arXiv:2505.13013](https://arxiv.org/abs/2505.13013).
+
+* Yuxiang Liu, [[Artan Sheshmani]] and Shing-Tung Yau, Multi-rigidity of Schubert classes in partial flag varieties, 39 pages, [arXiv:2410.21726](https://arxiv.org/abs/2410.21726).
+
+* [[Artan Sheshmani]] and Angel Toledo, Relative Monoidal Bondal–Orlov, 36 pages, [arXiv:2410.20942](https://arxiv.org/abs/2410.20942).
+
+* Enno Kessler, [[Artan Sheshmani]] and Shing-Tung Yau, Torus actions on moduli spaces of super stable maps of genus zero, 41 pages, [arXiv:2306.09730](https://arxiv.org/abs/2306.09730).
+
+* Enno Kessler, [[Artan Sheshmani]] and Shing-Tung Yau, Super quantum cohomology I: Super stable maps of genus zero with Neveu–Schwarz punctures, 55 pages, [arXiv:2010.15634](https://arxiv.org/abs/2010.15634).
+
+* Aimeric Malter and [[Artan Sheshmani]], Towards Non-commutative Crepant resolutions of Affine Toric Gorenstein varieties, Journal of Noncommutative Geometry, Accepted (2026), [arXiv:2509.11664](https://arxiv.org/abs/2509.11664).
+
+* Jacob Kryczka, [[Artan Sheshmani]] and Shing-Tung Yau, Derived moduli Spaces of Non-linear PDEs II: Variational Tricomplex and BV Formalism, Journal of Moduli (Compositio Mathematica), Accepted (2026), 59 pages, [arXiv:2406.16825](https://arxiv.org/abs/2406.16825).
+
+* Jacob Kryczka, [[Artan Sheshmani]] and Shing-Tung Yau, Derived moduli Spaces of Non-linear PDEs I: Singular Propagations, Advances in Mathematics, Volume 502, Part C (2026), 84 pages, [arXiv:2312.05226](https://arxiv.org/abs/2312.05226).
+
+
 * Caucher Birkar, Jia Jia, Artan Sheshmani, Sheaf stable pairs, Quot schemes and Birational geometry, Nagoya Mathematical Journal, Accepted (2026), 44 pages, arXiv:2406.00230
 
 * Yuxiang Liu, Artan Sheshmani, and Shing-Tung Yau, Rigid Schubert classes in partial flag varieties, Journal of Differential Geometry, Accepted (2026), 36 pages,  arXiv:2401.11375
