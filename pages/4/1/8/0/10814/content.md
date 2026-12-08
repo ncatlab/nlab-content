@@ -56,6 +56,10 @@ Here $\nabla_A$ is the semi-covariant derivative on the doubled space. In the di
 
 On a physical section with the usual Riemannian parametrization, this tensor equation encodes three sets of equations of motion. The symmetric and antisymmetric parts of its mixed projection give the equations for the spacetime metric $g_{\mu\nu}$ and the two-form gauge field $B_{\mu\nu}$, respectively. Its scalar part gives the dilaton equation. Together these govern the massless NS–NS fields.
 
+### Type II supersymmetry
+
+[Jeon, Lee, Park and Suh (2013)](#JeonLeeParkSuh2013) constructed a ten-dimensional $\mathcal{N}=2$ supersymmetric double field theory with 32 supercharges. Type IIA and type IIB supergravity arise as two classes of solutions of this single theory.
+
 ## Proposal of formalization in para-Hermitian geometry
 
 The most popular proposal of formalization of double field theory is in the context of para-Hermitian geometry.
@@ -292,6 +296,10 @@ For a differential geometry treating the metric, two-form and dilaton together, 
 On coordinate gauge symmetry and finite coordinate transformations, see
 
 * {#Park2013} [[Jeong-Hyuck Park]], _Comments on double field theory and diffeomorphisms_, JHEP **06** (2013), 098 ([arXiv:1304.5946](https://arxiv.org/abs/1304.5946), [doi:10.1007/JHEP06(2013)098](https://doi.org/10.1007/JHEP06%282013%29098)).
+
+For the supersymmetric theory unifying type IIA and type IIB supergravity, see
+
+* {#JeonLeeParkSuh2013} Imtak Jeon, Kanghoon Lee, [[Jeong-Hyuck Park]], Yoonji Suh, _Stringy unification of type IIA and IIB supergravities under $N=2$ $D=10$ supersymmetric double field theory_, Phys. Lett. B **723** (2013), 245–250 ([arXiv:1210.5078](https://arxiv.org/abs/1210.5078), [doi:10.1016/j.physletb.2013.05.016](https://doi.org/10.1016/j.physletb.2013.05.016)).
 
 The field equation with matter sources is derived in
 
