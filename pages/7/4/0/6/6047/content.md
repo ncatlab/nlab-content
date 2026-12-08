@@ -60,6 +60,10 @@ Notice that the rank-2 [[tensor]] $\phi^\ast g\in \Gamma(T* \Sigma \oplus T* \Si
 
 The NG is classically equivalent to the [[Polyakov action]] with "[[worldvolume]] [[cosmological constant]]". See at _[Polyakov action -- Relation to Nambu-Goto action](Polyakov+action#RelationToNambuGotoAction)_.
 
+### Filippov–Lie gauge theory formulation
+
+[Park and Sochichiu (2009)](#ParkSochichiu2009) split the worldvolume coordinates of a $p$-brane into $d$ external and $n$ internal coordinates, with $d+n=p+1$. After partial gauge fixing, the classical Nambu–Goto action can be rewritten as a $d$-dimensional gauge theory based on a Filippov–Lie $n$-algebra. Volume-preserving diffeomorphisms of the internal space act as gauge transformations, and the potential is quadratic in the Nambu $n$-brackets of the embedding fields.
+
 ## Applications
 
 The NG-action serves as the kinetic [[action functional]] of the [[sigma-model]] that described a fundamental [[brane]] propagating on $X$. For 
@@ -101,6 +105,10 @@ Historical review:
 Detailed discussion of the relation to the [[Polyakov action]] and the [[Dirac-Born-Infeld action]] is in
 
 * {#Nieto01} J. A. Nieto, _Remarks on Weyl invariant p-branes and Dp-branes_ ([arXiv:hep-th/0110227](http://arxiv.org/abs/hep-th/0110227))
+
+For the reformulation as a Filippov–Lie gauge theory, see
+
+* {#ParkSochichiu2009} [[Jeong-Hyuck Park]], Corneliu Sochichiu, _Taking off the square root of Nambu–Goto action and obtaining Filippov–Lie algebra gauge theory action_, Eur. Phys. J. C **64** (2009), 161–166 ([arXiv:0806.0335](https://arxiv.org/abs/0806.0335), [doi:10.1140/epjc/s10052-009-1132-x](https://doi.org/10.1140/epjc/s10052-009-1132-x)).
 
 One [[string theory]] textbook that deals with the Nambu-Goto action in a bit more detail than usual is
 
