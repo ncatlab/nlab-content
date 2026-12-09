@@ -14,7 +14,7 @@ On [[quantum L-infinity algebras]] for the [[BV-BRST formalism]]:
 
 On the [[classical double copy]] ([[KLT relations]], relating [[gravity]] to [[Yang-Mills theory]]) via [[L-infinity algebras|$L_\infty$-algebras]]:
 
-* [[Leron Borsten]], [[Branislav Jurčo]], [[Hyungrok Kim]], [[Tommaso Macrelli]], [[Christian Saemann]], [[Martin Wolf]], _Double copy from homotopy algebras_, Fortschritte der Physik, **69** 8-9 (2021) 2100075 $[$[arXiv:2102.11390](https://arxiv.org/abs/2102.11390), [doi:10.1002/prop.202100075](https://doi.org/10.1002/prop.202100075)$]$
+* [[Leron Borsten]], [[Branislav Jurčo]], [[Hyungrok Kim]], [[Tommaso Macrelli]], [[Christian Saemann]], [[Martin Wolf]], _Double copy from homotopy algebras_, Fortschritte der Physik, **69** 8-9 (2021) 2100075 &lbrack;[arXiv:2102.11390](https://arxiv.org/abs/2102.11390), [doi:10.1002/prop.202100075](https://doi.org/10.1002/prop.202100075)&rbrack;
 
 On the [[higher parallel transport]] for [[higher gauge theory]] with [[adjusted Weil algebras]]:
 
@@ -39,6 +39,11 @@ On limits on [[computation]] in relation to [[Bekenstein-Hawking entropy]]:
 On proper [[geometry of physics -- flux quantization|flux quantization]] in view of potential relation to [[generalized global symmetries]] and "[[swampland conjectures]]":
 
 * [[Luigi Alfonsi]], [[Hyungrok Kim]], William G. A. Luciani: *Generalised Symmetries and Swampland-Type Constraints from Charge Quantisation via Rational Homotopy Theory* \[<a href="https://arxiv.org/abs/2604.22656">arXiv:2604.22656</a>\]
+
+
+On [[connections on smooth principal infinity-bundles|connections on smooth principal $\infty$-bundles]] via splitting of higher [[Atiyah Lie algebroids]]:
+
+* [[Leron Borsten]], [[Mehran Jalali Farahani]], [[Branislav Jurčo]], [[Hyungrok Kim]], [[Jiří Nárožný]], [[Christian Saemann]], [[Martin Wolf]]: *Higher Connections from Higher Symmetries* \[<a href="http://arxiv.org/abs/2612.13370">arXiv:2612.13370</a>\]
 
 
 category: people
