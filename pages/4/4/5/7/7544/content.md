@@ -14,9 +14,8 @@
 =--
 
 
-#Contents#
-* table of contents
-{:toc}
+\tableofcontents
+
 
 ## Idea
 
@@ -222,6 +221,16 @@ On [[homotopy type with finite homotopy groups|π-finite homotopy types]] as a p
 The filter product construction is used to construct elementary (∞,1)-toposes which aren't Grothendieck (∞,1)-toposes in:
 
 * {#Rasekh21} [[Nima Rasekh]], *Filter Quotients and Non-Presentable (∞,1)-Toposes*, ([arXiv:2001.10088](https://arxiv.org/abs/2001.10088))
+
+On [[homotopy type theory]] as the [[internal language]] of elementary $\infty$-topoi:
+
+* Maximilian Petrowitsch: *Homotopy Type Theory as the Internal Language of Elementary $\infty$-Toposes* &lbrack;[arXiv:2612.10708](https://arxiv.org/abs/2612.10708)&rbrack;
+
+following 
+
+* {#KapulkinLumsdaine16} [[Chris Kapulkin]], [[Peter Lumsdaine]]: *The homotopy theory of type theories*, Advances in Mathematics **337** (2018) 1--38 &lbrack;[arXiv:1610.00037](https://arxiv.org/abs/1610.00037), [doi:10.1016/j.aim.2018.08.003](https://doi.org/10.1016/j.aim.2018.08.003)&rbrack;
+
+
 
 [[!redirects elementary (∞,1)-topos]]
 [[!redirects elementary (infinity,1)-topos]]
