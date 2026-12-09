@@ -17,9 +17,8 @@
 =--
 
 
-#Contents#
-* tale of contents
-{:toc}
+\tableofcontents
+
 
 ## Idea
 
