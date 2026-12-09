@@ -13,9 +13,8 @@
 =--
 =--
 
-#Contents#
-* table of contents
-{:toc}
+
+\tableofcontents
 
 ## Idea
 
@@ -83,7 +82,7 @@ A pronounced statement of the weaker version was highlighted in
 
 and stated more precisely in 
 
-* {#KapulkinLumsdaine16} [[Chris Kapulkin]], [[Peter Lumsdaine]], *The homotopy theory of type theories*, Advances in Mathematics **337** (2018) 1-38 $[$[arXiv:1610.00037](https://arxiv.org/abs/1610.00037), [doi:10.1016/j.aim.2018.08.003](https://doi.org/10.1016/j.aim.2018.08.003)$]$
+* {#KapulkinLumsdaine16} [[Chris Kapulkin]], [[Peter Lumsdaine]]: *The homotopy theory of type theories*, Advances in Mathematics **337** (2018) 1--38 &lbrack;[arXiv:1610.00037](https://arxiv.org/abs/1610.00037), [doi:10.1016/j.aim.2018.08.003](https://doi.org/10.1016/j.aim.2018.08.003)&rbrack;
 
 ### Proof
  {#ReferencesProof}
