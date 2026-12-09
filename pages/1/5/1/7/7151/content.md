@@ -93,6 +93,11 @@ and application to a kind of [[topological T-duality]] for the [[supergravity C-
 * Gianni Gagliardo, [[Christian Saemann]], [[Roberto Tellez-Dominguez]]: *Differential $T_2$-Duality and Spans of Principal 3-Bundles with Connections* &lbrack;[arXiv:2610.12383](https://arxiv.org/abs/2610.12383)&rbrack;
 
 
+On [[connections on smooth principal infinity-bundles|connections on smooth principal $\infty$-bundles]] via splitting of higher [[Atiyah Lie algebroids]]:
+
+* [[Leron Borsten]], [[Mehran Jalali Farahani]], [[Branislav Jurčo]], [[Hyungrok Kim]], [[Jiří Nárožný]], [[Christian Saemann]], [[Martin Wolf]]: *Higher Connections from Higher Symmetries* \[<a href="http://arxiv.org/abs/2612.13370">arXiv:2612.13370</a>\]
+
+
 
 ## Related  entries
 
