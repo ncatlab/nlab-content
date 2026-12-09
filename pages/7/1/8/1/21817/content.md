@@ -1,6 +1,13 @@
 
-* [webpage](https://www2.physics.ox.ac.uk/contacts/people/ruehle)
+* [personal page](https://ruehlef.github.io/)
 
+* [insitute page](https://cos.northeastern.edu/people/fabian-ruehle/)
+
+* [inSpire page](https://inspirehep.net/authors/1061173)
+
+* [GoogleScholar page](https://scholar.google.com/citations?user=Sk5U1goAAAAJ&hl=en)
+
+* [ResearchGate page](https://www.researchgate.net/scientific-contributions/Fabian-Ruehle-29521308)
 
 
 ## Selected writings
@@ -16,6 +23,10 @@ On [[machine learning]] the detection of [[unknots]]:
 On the [[duality between F-theory and heterotic string theory]] in relation to [[D=6 N=(1,0) SCFT]]:
 
 * Paul-Konstantin Oehlmann, [[Fabian Ruehle]], Benjamin Sung, *The Frozen Phase of Heterotic F-theory Duality* &lbrack;[arXiv:2404.02191](https://arxiv.org/abs/2404.02191)&rbrack;
+
+On [[heterotic string theory|heterotic string]] [[phenomenology]]:
+
+* Yuri Chervonyi, [[Fabian Ruehle]]: *A Top-Down Approach to Quark and Lepton Masses in Heterotic String Theory* \[<a href="https://arxiv.org/abs/2612.12480">arXiv:2612.12480</a>\]
 
 
 
