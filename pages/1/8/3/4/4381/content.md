@@ -35,7 +35,7 @@ In its [[skeleton|skeletal]] incarnation on their right , this carries the [[str
 
 The [[presheaves]] on the permutation groupoid are also known as *[[combinatorial species]]*.
 
-The [[cardinality|groupoid cardinality]] of the permutation groupoid is Euler's number [[e]].
+The [[groupoid cardinality|cardinality]] of the permutation groupoid is Euler's number [[e]].
 
 ## Related concept
 
