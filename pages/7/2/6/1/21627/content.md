@@ -117,6 +117,9 @@ See also:
 
 * {#AngelantonjFlorakis18} [[Carlo Angelantonj]], [[Ioannis Florakis]], *GUT Scale Unification in Heterotic Strings*, Physics Letters B **789** (2019) 496-501 \[<a href="https://doi.org/10.1016/j.physletb.2018.12.054">doi:10.1016/j.physletb.2018.12.054</a>[arXiv:1812.06915](https://arxiv.org/abs/1812.06915)\]
 
+* Yuri Chervonyi, [[Fabian Ruehle]]: *A Top-Down Approach to Quark and Lepton Masses in Heterotic String Theory* \[<a href="https://arxiv.org/abs/2612.12480">arXiv:2612.12480</a>\]
+
+
 
 #### The $SemiSpin(32)$-heterotic string
  {#HeteroticStringPhenomenologyReferencesForSemiSpin32}
