@@ -54,6 +54,11 @@ On [[event horizons]] in [[D=11 supergravity]]:
 * [[Jan Gutowski]], Chettha Saelim, [[Martin Wolf]]: *Classification of Killing Horizons in $D=11$ Supergravity* &lbrack;[arXiv:2606.27843](https://arxiv.org/abs/2606.27843)&rbrack;
 
 
+On [[connections on smooth principal infinity-bundles|connections on smooth principal $\infty$-bundles]] via splitting of higher [[Atiyah Lie algebroids]]:
+
+* [[Leron Borsten]], [[Mehran Jalali Farahani]], [[Branislav Jurčo]], [[Hyungrok Kim]], [[Jiří Nárožný]], [[Christian Saemann]], [[Martin Wolf]]: *Higher Connections from Higher Symmetries* \[<a href="http://arxiv.org/abs/2612.13370">arXiv:2612.13370</a>\]
+
+
 ## Related entries
 
 * [[twistor correspondence]]
