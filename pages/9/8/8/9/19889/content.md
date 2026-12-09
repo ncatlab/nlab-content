@@ -1,5 +1,7 @@
 
-* [webpage](http://imag.umontpellier.fr/~campos/)
+* [personal page](https://www.math.univ-toulouse.fr/~rcampos/)
+
+* [GoogleScholar page](http://scholar.google.de/citations?user=Q4jOeWIAAAAJ)
 
 ## Selected writings
 
@@ -16,6 +18,11 @@ On [[graph complex]]-models for [[configuration spaces of points]]:
 On [[configuration spaces of points]] in relation to [[graph complexes]]:
 
 * [[Ricardo Campos]]: *Configuration Spaces of Points*, [CIM Bulletin **41** (2020)](https://www.cim.pt/magazines/bulletin/41) 41-47 &lbrack;[pdf](https://www.cim.pt/magazines/bulletin/41/article/296/pdf), [hal:03754254](https://hal.science/hal-03754254)&rbrack;
+
+On [[rational homotopy theory]]:
+
+* [[Ricardo Campos]], Mario Fuentes: *Free rational homotopy theory via curved Lie algebras and counital $C_\infty$-coalgebras* \[<a href="https://arxiv.org/abs/2612.11622">arXiv:2612.11622</a>\]
+
 
 
 ## Related entries
