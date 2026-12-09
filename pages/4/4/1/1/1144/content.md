@@ -1244,6 +1244,8 @@ On this non-nilpotent generalization see also:
 
 * [[Urtzi Buijs]], [[Yves Félix]], [[Aniceto Murillo]], [[Daniel Tanré]], _Homotopy theory of complete Lie algebras and Lie models of simplicial sets_, Journal of Topology (2018) 799-825 ([arXiv:1601.05331](https://arxiv.org/abs/1601.05331), [doi:10.1112/topo.12073](https://doi.org/10.1112/topo.12073))
 
+* [[Ricardo Campos]], Mario Fuentes: *Free rational homotopy theory via curved Lie algebras and counital $C_\infty$-coalgebras* \[<a href="https://arxiv.org/abs/2612.11622">arXiv:2612.11622</a>\]
+
 
 Emphasis of the role of [[de Rham complexes]] of [[smooth manifolds]]:
 
