@@ -33,6 +33,10 @@ On limits on [[computation]] in relation to [[Bekenstein-Hawking entropy]]:
  
 * [[Leron Borsten]], [[Hyungrok Kim]]: *Limits to Computational Acceleration Imposed by Quantum Field Theory and Quantum Gravity* &lbrack;[arXiv:2604.00182](https://arxiv.org/abs/2604.00182)&rbrack;
 
+On [[connections on smooth principal infinity-bundles|connections on smooth principal $\infty$-bundles]] via splitting of higher [[Atiyah Lie algebroids]]:
+
+* [[Leron Borsten]], [[Mehran Jalali Farahani]], [[Branislav Jurčo]], [[Hyungrok Kim]], [[Jiří Nárožný]], [[Christian Saemann]], [[Martin Wolf]]: *Higher Connections from Higher Symmetries* \[<a href="http://arxiv.org/abs/2612.13370">arXiv:2612.13370</a>\]
+
 
 
 ## Related entries
