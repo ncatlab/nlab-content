@@ -677,6 +677,7 @@ Approach via splitting of higher [[Atiyah Lie algebroids]]:
 
 * [[Severin Bunk]], [[Lukas Müller]], [[Joost Nuiten]], [[Richard J. Szabo]]: *Symmetries and Higher-Form Connections in Derived Differential Geometry* &lbrack;[arXiv:2602.03441 math.DG](https://arxiv.org/abs/2602.03441)&rbrack;
 
+* [[Leron Borsten]], [[Mehran Jalali Farahani]], [[Branislav Jurčo]], [[Hyungrok Kim]], [[Jiří Nárožný]], [[Christian Saemann]], [[Martin Wolf]]: *Higher Connections from Higher Symmetries* \[<a href="http://arxiv.org/abs/2612.13370">arXiv:2612.13370</a>\]
 
 
 [[!redirects connections on smooth principal infinity-bundles]]
