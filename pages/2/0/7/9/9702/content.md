@@ -39,7 +39,9 @@ On the [[supergeometry|super]]-[[moduli space]] of [[super Riemann surfaces]] (p
 
 * [Supermoduli Workshop: May 18 &#8211; 22, 2015](http://scgp.stonybrook.edu/archives/10356), videos of lecture courses by [[Pierre Deligne]], [[Eric D'Hoker]], [[Ron Donagi]] and [[Edward Witten]]
 
-* [[Ron Donagi]], [[Nadia Ott]], *Supermoduli Space with Ramond punctures is not projected* &lbrack;[arXiv:2308.07957](https://arxiv.org/abs/2308.07957)&rbrack;
+* [[Ron Donagi]], [[Nadia Ott]]: *Supermoduli Space with Ramond punctures is not projected* &lbrack;[arXiv:2308.07957](https://arxiv.org/abs/2308.07957)&rbrack;
+
+* [[Ron Donagi]]: *Spinor-Valued Measure on Punctured Supermoduli* \[<a href="https://arxiv.org/abs/2612.13909">arXiv:2612.13909</a>\]
 
 On the [[supergravity C-field]] over [[ADE singularities]]:
 
