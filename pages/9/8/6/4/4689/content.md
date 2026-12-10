@@ -230,7 +230,7 @@ Surveys of the state of and perspectives on the field:
 
 Claim of successful quantization of 4D Einstein gravity:
 
-* [[Venkatesa Chandrasekaran]]: *An algebraic quantization of gravity from the null cone* &lbrack;[arXiv:2611.34924](https://arxiv.org/abs/2611.34924)&rbrack;
+* [[Venkatesa Chandrasekaran]]: *An algebraic quantization of gravity from the null cone* &lbrack;[arXiv:2611.34924](https://arxiv.org/abs/2611.34924), talk video:[yt](https://youtu.be/LBYqN77j2ts)&rbrack;
 
 
 ### As a perturbative quantum field theory
