@@ -94,6 +94,7 @@ In particular, there is a functor $[C^{op} \times C, B] \to [Tw(C), B]$ sending 
 * [[twisted arrow (∞,1)-category]]
 
 ## References
+
 * {#BN00}[[Marta Bunge|M. Bunge]], [[Susan Niefield|S. Niefield]], _Exponentiability and single universes_, JPAA **148** (2000) pp.217-250.
 
 * L. Errington, _Twisted Systems_, PhD thesis Imperial College London 1999.  ([doi](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.34.6369))
@@ -107,6 +108,8 @@ In particular, there is a functor $[C^{op} \times C, B] \to [Tw(C), B]$ sending 
 * [[Saunders Mac Lane]], _Categories for the Working Mathematician_, Springer Heidelberg 1998&#178;. (cf. exercise IX.6.3, p.227)
 
 * [[Paul-André Melliès]], [[Noam Zeilberger]], _Isbell Duality for Refinement Types_, [arXiv:1501.05115](http://arxiv.org/abs/1501.05115) (2015). {#MZ15}
+
+* L. Riva, _Some equivalent characterizations of the twisted arrow category_, [arXiv:2612.13641](https://arxiv.org/abs/2612.13641) (2026).
 
 See also:
 
