@@ -45,3 +45,10 @@ Further discussion of [[supergeometry|supergeometric]] [[Teichmüller space]]:
 In relation to [[fat graphs]]:
 
 * [[Albert S. Schwarz]], [[Anton M. Zeitlin]], *Super Riemann surfaces and fatgraphs*, Universe **9** 9 (2023) 384 \[<a href="https://doi.org/10.3390/universe9090384">doi:10.3390/universe9090384</a>, [arXiv:2307.02706](https://arxiv.org/abs/2307.02706)\]
+
+See also:
+
+* [[Ron Donagi]]: *Spinor-Valued Measure on Punctured Supermoduli* \[<a href="https://arxiv.org/abs/2612.13909">arXiv:2612.13909</a>\]
+
+
+
