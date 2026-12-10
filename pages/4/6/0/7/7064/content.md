@@ -490,10 +490,11 @@ See also:
 
 * [[eom]], _[Spheres, homotopy groups of the](http://www.encyclopediaofmath.org/index.php/Spheres,_homotopy_groups_of_the)_
 
-
 * MathOverflow: **Computational complexity of computing homotopy groups of spheres &lbrack;[MO:q/31004](https://mathoverflow.net/q/31004/381)&rbrack;
 
 * [[Prasit Bhattacharya]], Irina Bobkova, [[J. D. Quigley]]: *New infinite families in the stable homotopy groups of spheres* (2024) &lbrack;[arXiv:2404.10062](https://arxiv.org/abs/2404.10062)&rbrack;
+
+* {#Völkel2026} [[Konrad Völkel]]: *[Homotopy groups of spheres: tables in 8 atlases](https://spheres.konradvoelkel.com/)*
 
 Expressing the homotopy groups of the [[2-sphere]] in terms of Brunnian [[braid groups]]:
 
