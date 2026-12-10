@@ -12,7 +12,7 @@ On [[von Neumann algebra factors]] [[algebra of observables|of observables]] for
 
 Claim of 4D [[quantum gravity]]:
 
-* [[Venkatesa Chandrasekaran]]: *An algebraic quantization of gravity from the null cone* &lbrack;[arXiv:2611.34924](https://arxiv.org/abs/2611.34924)&rbrack;
+* [[Venkatesa Chandrasekaran]]: *An algebraic quantization of gravity from the null cone* &lbrack;[arXiv:2611.34924](https://arxiv.org/abs/2611.34924), talk video:[yt](https://youtu.be/LBYqN77j2ts)&rbrack;
 
 
 category: people
