@@ -20,6 +20,10 @@ The joint generalization of [[conformal geometry]] and [[supergeometry]].
 
 See at _[Supersymmetry -- Classification of superconformal algebras](supersymmetry#ClassificationSuperconformal)_
 
+## Superconformal correlation functions
+
+Using superconformal covariance in superspace, [[Jeong-Hyuck Park]] gave general forms for the two- and three-point correlation functions of quasi-primary superfields in [three dimensions](#Park3d2000) and [four dimensions](#Park4d1999), as well as in [six dimensions](#Park6d1999) with chiral $(\mathcal{N},0)$ supersymmetry. For the conserved supercurrent in four-dimensional $\mathcal{N}=1$ theories, the two-point function is fixed up to normalization and the three-point function has two linearly independent tensor structures ([Park 1998](#Park4d1998)).
+
 ## Related concepts
 
 * [[supersymmetry]]
@@ -48,6 +52,16 @@ Generalization to *local* superconformal algebras:
 
 
 
+
+### Correlation functions in superspace
+
+* {#Park4d1998} [[Jeong-Hyuck Park]], _$\mathcal{N}=1$ superconformal symmetry in four dimensions_, Int. J. Mod. Phys. A **13** (1998), 1743–1772 ([arXiv:hep-th/9703191](https://arxiv.org/abs/hep-th/9703191), [doi:10.1142/S0217751X98000755](https://doi.org/10.1142/S0217751X98000755)).
+
+* {#Park6d1999} [[Jeong-Hyuck Park]], _Superconformal symmetry in six dimensions and its reduction to four_, Nucl. Phys. B **539** (1999), 599–642 ([arXiv:hep-th/9807186](https://arxiv.org/abs/hep-th/9807186), [doi:10.1016/S0550-3213(98)00720-2](https://doi.org/10.1016/S0550-3213%2898%2900720-2)).
+
+* {#Park4d1999} [[Jeong-Hyuck Park]], _Superconformal symmetry and correlation functions_, Nucl. Phys. B **559** (1999), 455–501 ([arXiv:hep-th/9903230](https://arxiv.org/abs/hep-th/9903230), [doi:10.1016/S0550-3213(99)00432-0](https://doi.org/10.1016/S0550-3213%2899%2900432-0)).
+
+* {#Park3d2000} [[Jeong-Hyuck Park]], _Superconformal symmetry in three dimensions_, J. Math. Phys. **41** (2000), 7129–7161 ([arXiv:hep-th/9910199](https://arxiv.org/abs/hep-th/9910199), [doi:10.1063/1.1290056](https://doi.org/10.1063/1.1290056)).
 
 ### In dimension $6 = 5+1$
 
