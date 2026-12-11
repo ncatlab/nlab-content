@@ -173,8 +173,12 @@ Discussion of [[lattice gauge theory|lattice]] 2d Yang-Mills theory via [[derive
 
 A [[ZX-calculus]]:
 
-
 * Gabriel Wong, Razin A. Shaikh, William Donnelly: *A ribbon ZX calculus for gauge theory* &lbrack;[arXiv:2606.13551](https://arxiv.org/abs/2606.13551)&rbrack;
+
+See also:
+
+* [[Matthias R. Gaberdiel]], Bob Knighton, Kiarash Naderi: *2D Yang-Mills, topological string theory and the AdS/CFT correspondence* &lbrack;[arXiv:2612.15662](arxiv.org/abs/2612.15662)&rbrack;
+
 
 [[!redirects 2d Yang-Mills theory]]
 [[!redirects 2d Yang-Mills theories]]
