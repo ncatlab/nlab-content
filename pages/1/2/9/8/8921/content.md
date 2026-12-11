@@ -14,9 +14,7 @@
 =--
 
 
-#Contents#
-* table of contents
-{:toc}
+\tableofcontents
 
 ## Idea
 
@@ -114,7 +112,7 @@ See also:
 
 ### Review
 
-General review includes
+General review:
 
 * Beno&#238;t Famaey and Stacy S. McGaugh, _Modified Newtonian Dynamics (MOND): Observational Phenomenology and Relativistic Extensions_,2012, Living Reviews in Relativity, 15, 10  ([arXiv:1112.3960](https://arxiv.org/abs/1112.3960))
 
@@ -127,6 +125,8 @@ General review includes
 * {#Peebles22} [[Phillip James E. Peebles]], §5.7 "Why is MOND Successful but Unpoular" of: *Anomalies in Physical Cosmology* &lbrack;[arXiv:2208.05018](https://arxiv.org/abs/2208.05018)&rbrack;
 
 * {#Merritt20} [[David Merritt]], *A Philosophical Approach to MOND: Assessing the Milgromian Research Program in Cosmology*. Cambridge University Press, 2020. ISBN:978-1108492690
+
+* *The MOND research program: A white paper on status and prospects* &lbrack;[arXiv:2612.15663](https://arxiv.org/abs/2612.15663)&rbrack;
 
 ### Experimental constraints
 
