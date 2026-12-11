@@ -49,6 +49,9 @@ On [[AdS3/CFT2 duality]]:
 * Giorgio Belleri, [[Matthias R. Gaberdiel]]: 
 *D-Branes in $Ads_3 \times S^3 \times S^3 \times S^1$* &lbrack;[arXiv:2506.15776](https://arxiv.org/abs/2506.15776)&rbrack;
 
+On [[2D Yang-Mills theory]] in the [[large N limit]]:
+
+* [[Matthias R. Gaberdiel]], Bob Knighton, Kiarash Naderi: *2D Yang-Mills, topological string theory and the AdS/CFT correspondence* &lbrack;[arXiv:2612.15662](arxiv.org/abs/2612.15662)&rbrack;
 
 
 ## Related entries
