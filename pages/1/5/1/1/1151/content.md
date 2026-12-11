@@ -72,7 +72,7 @@ before the next main section
 
 * [Examples](#Examples)
 
-then starts going through concrete examples in detail. The reader uneasy with the abstract generality of our perspective is advised to skip ahead to this section and find from a long list of examples discussed his or her favorite 
+then starts going through concrete examples in detail. The reader uneasy with the abstract generality of our perspective is advised to skip ahead to this section and find from a long list of examples discussed their favorite 
 traditional notion of cohomology and how it fits into the general structure. 
 
 Finally we discuss why [[(∞,1)-toposes]] are a particularly nice environment for cohomology in
