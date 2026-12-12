@@ -15,3 +15,7 @@ The formula for $0$ is actually a special case of the formula for a limit ordina
 * $V_\alpha = \cup_{\beta \lt \alpha} P(V_\beta)$
 
 The [[axiom of foundation]] in [[ZFC]] is equivalent to the statement that every set is an element of $V_\alpha$ for some ordinal $\alpha$.  The **rank** of a set $x$ is defined to be the least $\alpha$ for which $x\in V_\alpha$ (this is well-defined since the ordinals are [[well-order|well-ordered]]).
+
+## Related concepts
+
+* [[cumulative hierarchy]]
