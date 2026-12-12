@@ -23,7 +23,7 @@ _Double field theory_ (DFT) is a low-energy theory of gravity for the universal 
 
 In 1993, Warren Siegel used independent left and right frames to describe the metric and the two-form so that $O(d,d)$ duality acts linearly ([Siegel 1993a](#Siegel1993a)). He then extended spacetime duality to superspace using an enlarged coordinate space ([Siegel 1993b](#Siegel1993b)). [Hull and Zwiebach (2009)](#HullZwiebach2009) later derived a cubic action for massless fields on a doubled torus from closed string field theory. In the generalized metric formulation of [Hohm, Hull and Zwiebach (2010)](#HohmHullZwiebach2010b), the spacetime metric and the two-form combine into a single generalized metric on the doubled space, making [[T-duality]] manifest.
 
-The term _double field theory_ has come to be used for [[field theory]] ([[prequantum field theory]]/[[quantum field theory]]) on [[spacetimes]] which are [[T-folds]] ([[doubled geometries]]) hence for "[[T-duality]]-[[equivariance|equivariant]] field theory".
+Double field theory can also describe [[T-folds]], whose local spacetime descriptions are related by [[T-duality]] transformations.
 
 ### Coordinate gauge symmetry
 
@@ -33,11 +33,11 @@ $$
 X^A \sim X^A + \sum_i f_i\,\partial^A g_i .
 $$
 
-Here $f_i$ and $g_i$ obey the section condition together with the fields, and $\partial^A=\eta^{AB}\partial_B$ uses the invariant $O(D,D)$ metric. [Park (2013), §2](#Park2013) calls this identification _coordinate gauge symmetry_. Each orbit of these shifts represents one physical spacetime point. On the standard section the shifts vary the dual coordinates $\tilde{x}_\mu$ while keeping $x^\mu$ fixed.
+Here $f_i$ and $g_i$ obey the section condition together with the fields, and $\partial^A=\eta^{AB}\partial_B$ uses the invariant $O(D,D)$ metric. Park calls this identification _coordinate gauge symmetry_ ([Park 2013, §2](#Park2013)). Each orbit of these shifts represents one physical spacetime point. On the standard section the shifts vary the dual coordinates $\tilde{x}_\mu$ while keeping $x^\mu$ fixed.
 
 ### Semi-covariant differential geometry
 
-[Jeon, Lee and Park (2011), §II](#JeonLeePark2011) constructed a derivative $\nabla_A$ on the doubled space that preserves the generalized metric, the $O(D,D)$ pairing and the dilaton density. The generalized metric, with one index raised by the pairing, defines two complementary projectors $P$ and $\bar P$ onto its $+1$ and $-1$ eigenspaces, respectively.
+[Jeon, Lee and Park (2011)](#JeonLeePark2011) constructed a derivative $\nabla_A$ on the doubled space that preserves the generalized metric, the $O(D,D)$ pairing and the dilaton density. The generalized metric, with one index raised by the pairing, defines two complementary projectors $P$ and $\bar P$ onto its $+1$ and $-1$ eigenspaces, respectively.
 
 The derivative is called _semi-covariant_ because the transformation of $\nabla_C V_D$ under generalized diffeomorphisms contains extra terms involving second derivatives of the gauge parameter. For a generalized covector $V_D$, the mixed projections
 
@@ -48,7 +48,7 @@ $$
 
 remove these terms. Both expressions are fully covariant under generalized diffeomorphisms and transform by the generalized Lie derivative. For a tensor with several lower indices, the same construction projects the derivative index with $P$ and every tensor index with $\bar P$, or vice versa. See [Jeon, Lee and Park (2011), Eqs. (20)–(21)](#JeonLeePark2011).
 
-At second order, [Kawon Lee and Jeong-Hyuck Park (2026), Eq. (20)](#LeePark2026) combined semi-covariant derivatives with curvature terms to construct a fully covariant, $O(D,D)$-symmetric d'Alembertian (box operator) acting on generalized tensors of arbitrary rank.
+At second order, [Kawon Lee and Jeong-Hyuck Park (2026)](#LeePark2026) combined semi-covariant derivatives with curvature terms to construct a fully covariant, $O(D,D)$-symmetric d'Alembertian (box operator) acting on generalized tensors of arbitrary rank (their Eq. (20)).
 
 ### Non-Riemannian backgrounds
 
@@ -75,7 +75,7 @@ $$
 
 Here $\nabla_A$ is the semi-covariant derivative on the doubled space. In the divergences $\nabla_A G^{A}{}_{B}$ and $\nabla_A T^{A}{}_{B}$, the non-tensorial terms cancel. Both divergences are therefore fully covariant under generalized diffeomorphisms, even before imposing any equations of motion. The DFT connection preserves the $\mathrm{O}(D,D)$ pairing, the generalized metric and the dilaton density $e^{-2d}$. It is distinct from the Levi-Civita connection of the spacetime metric $g_{\mu\nu}$. In a Riemannian parametrization, the matter conservation law contains both the dilaton gradient and the three-form field strength $H$ in addition to spacetime Levi-Civita derivatives. See [Park (2025), Eqs. (1.6), (2.64)–(2.66), (2.115), (2.144) and (2.150)](#Park2025DFT).
 
-On a physical section with the usual Riemannian parametrization, this tensor equation encodes three sets of equations of motion. The symmetric and antisymmetric parts of its mixed projection give the equations for the spacetime metric $g_{\mu\nu}$ and the two-form gauge field $B_{\mu\nu}$, respectively. Its scalar part gives the dilaton equation. Together these govern the massless NS–NS fields.
+On a physical section with the usual Riemannian parametrization, this tensor equation encodes three sets of equations of motion. After conversion to spacetime indices, the symmetric and antisymmetric parts of the mixed equation give the equations for the spacetime metric $g_{\mu\nu}$ and the two-form gauge field $B_{\mu\nu}$, respectively. The scalar equation follows from varying the generalized dilaton $d$. Together these govern the massless NS–NS fields.
 
 ### Type II supersymmetry
 
@@ -104,18 +104,18 @@ with eigenbundles
 
 with associated foliations
 
-* $\mathcal{F}_+=\{x^\mu = \mathrm{const}\}$,
+* $\mathcal{F}_+=\{\tilde{x}_\mu = \mathrm{const}\}$,
 
-* $\mathcal{F}_-=\{\tilde{x}_\mu = \mathrm{const}\}$. 
+* $\mathcal{F}_-=\{x^\mu = \mathrm{const}\}$. 
 
 
-In analogy with [[complex geometry]], if we define $\Omega^{r,s}(M)$ as the space of sections of $\Lambda^r(T^+M)\wedge\Lambda^s(T^-M)$, we have the decomposition
+In analogy with [[complex geometry]], if we define $\Omega^{r,s}(M)$ as the space of sections of $\Lambda^r((T^+M)^\ast)\otimes\Lambda^s((T^-M)^\ast)$, we have the decomposition
 $$
     \Omega^k(M)=\bigoplus_{k=r+s}\Omega^{r,s}(M)
 $$
 Let us call $\pi^{r,s}:\Omega^{r+s}(M)\rightarrow\Omega^{r,s}(M)$ the canonical projector induced by $P_\pm$.
 
-In analogy with complex geometry, there are _para-Dolbeault operators_:
+For an integrable para-complex structure, the _para-Dolbeault operators_ are
 
 * $\mathrm{d}^+=\pi^{r+1,s}\circ\mathrm{d} : \Omega^{r,s}(M)\longrightarrow \Omega^{r+1,s}(M)$,
 
@@ -136,7 +136,7 @@ $$
 for any vector $X_\pm\in\Gamma(T^\pm M)$ and $\xi\in\Omega^{r,s}(M)$.
 \end{rmk}
 
-\begin{defn} An _almost para-hermitian manifold_ is an almost para-complex manifold $M$ equipped with a compatible metric, i.e a symmetric tensor $\eta\in\mathrm{Sym}^2(T M)$ such that $\eta(F\cdot\,,F\cdot\,)=-\eta(\,\cdot\,,\,\cdot\,)$. \end{defn}
+\begin{defn} An _almost para-hermitian manifold_ is an almost para-complex manifold $M$ equipped with a compatible metric, i.e. a nondegenerate symmetric tensor $\eta\in\mathrm{Sym}^2(T^\ast M)$ such that $\eta(F\cdot\,,F\cdot\,)=-\eta(\,\cdot\,,\,\cdot\,)$. \end{defn}
 
 \begin{rmk} The contraction with the metric $\eta$ defines two isomorphisms 
 
@@ -156,7 +156,7 @@ This can be used to define a new couple of isomorphisms
 $$
     \Phi^\pm : T M \longrightarrow T^\pm M\oplus(T^\pm M)^\ast 
 $$
-that maps a vector a vector $X=X_++X_-$ with $X_\pm\in T^\pm M$ into $X_+ + X_-^\flat$. \end{rmk}
+which send a vector $X=X_++X_-$ with $X_\pm\in T^\pm M$ to $X_\pm + X_\mp^\flat$, respectively. \end{rmk}
 
 \begin{defn} A _para-hermitian manifold_ is an almost para-hermitian manifold $(M,\eta,F)$ such that $(M,F)$ is a para-complex manifold. \end{defn}
 
@@ -169,11 +169,11 @@ Given a $+$-para-hermitian manifold $(M,\eta,F)$, consider the triple $\big(T^+ 
 * the anchor $1_{T^\pm M}:=1_{T M}|_{T^\pm M}$
 are the restrictions of Lie bracket and identity of $T M$.
 
-Since $M$ is $+$-para-hermitian we have that $T^+M$ is integrable and therefore it is the tangent bundle $T^+M = T\mathcal{F}_\pm$ of a foliation $\mathcal{F}_+$. This means that this triple is just the tangent Lie algebroid of the foliation $\mathcal{F}_+$:
+Since $M$ is $+$-para-hermitian we have that $T^+M$ is integrable and therefore it is the tangent bundle $T^+M = T\mathcal{F}_+$ of a foliation $\mathcal{F}_+$. This means that this triple is just the tangent Lie algebroid of the foliation $\mathcal{F}_+$:
 $$
     \big(T^+ M,[\,\cdot\,,\,\cdot\,]_+,1_{T^+ M}\big) = \big(T\mathcal{F}_+,[\,\cdot\,,\,\cdot\,]_{T\mathcal{F}_+},1_{T\mathcal{F}_+}\big). 
 $$
-There is a natural Courant algebroid structure on the bundle $T^+ M\oplus(T^+ M)^\ast$ with skew-symmetric pairing 
+There is a natural Courant algebroid structure on the bundle $T^+ M\oplus(T^+ M)^\ast$ with the leafwise Dorfman bracket 
 $$
     [X+\alpha,Y+\beta]_{+} = [X,Y]_+ + \mathcal{L}_X^+\beta -\mathcal{L}_Y^+\alpha +\mathrm{d}_+(\iota_Y\alpha)
 $$
@@ -182,7 +182,7 @@ $$
     \langle X+\alpha,Y+\beta\rangle_+ = \iota_X\beta + \iota_Y\alpha.
 $$
 
-The isomorphism $\Phi^+:T^+ M\oplus (T^+ M)^\ast\rightarrow T^+ M\oplus T^- M = T M$ previously defined induces a Courant algebroid isomorphism and hence a Courant algebroid structure on $T M$. This induces a metric $\eta$ on $M$ and a skew-symmetric pairing on $T M$ by
+The inverse isomorphism $(\Phi^+)^{-1}:T^+ M\oplus (T^+ M)^\ast\rightarrow T^+ M\oplus T^- M = T M$ previously defined induces a Courant algebroid isomorphism and hence a Courant algebroid structure on $T M$. This induces a metric $\eta$ on $M$ and the transported Dorfman bracket on $T M$ given by
 $$
    [[X_++X_-,Y_++Y_-]]_+ := [X_+,Y_+] + \Big[\mathcal{L}_{X_+}^+ Y_-^\flat -\mathcal{L}_{Y_+}^+ X_-^\flat +\mathrm{d}_+\big(\eta(X_-,Y_+)\big)\Big]^\sharp,
 $$
@@ -195,11 +195,11 @@ where $X\in T M$ is split in $X_\pm=P_\pm X$.
 ###C-bracket
 In previous section we assumed that the $+1$-eigenbundle $T^+M$ is integrable. This is equivalent to assuming that there exists a well defined foliation that can be interpreted as the physical spacetime. However it is possible to construct a more general bracket that does not require such an assumption, but only an almost para-complex structure. Therefore it works even when a global physical spacetime foliation is not defined. This is achieved by Vaisman with the definition of _C-bracket_ by using a generalization of the notion of Levi-Civita connection (look ([Vai 2012](#Vaisman))).
 
-In the special case of an (integrable) para-hermitian manifold C-bracket is given by
+On an integrable para-Hermitian manifold, antisymmetrizing the D-bracket gives the C-bracket ([Svoboda, Eq. (27) and the following formula](#Svoboda))
 
 $$
-    [[ X+\alpha,Y+\beta ]]_{\mathrm{C}} = [X,Y] + \mathcal{L}_X\beta -\mathcal{L}_Y\alpha + \mathrm{d}\big(\eta(X+\alpha,Y+\beta)\big) +
-    [\alpha,\beta]^\ast + \mathcal{L}^\ast_\alpha Y -\mathcal{L}^\ast_\beta X - \mathrm{d}^\ast\big(\eta(X+\alpha,Y+\beta)\big)
+    [[ X+\alpha,Y+\beta ]]_{\mathrm{C}} = [X,Y] + \mathcal{L}_X\beta -\mathcal{L}_Y\alpha + \tfrac12\mathrm{d}\big(\alpha(Y)-\beta(X)\big) +
+    [\alpha,\beta]^\ast + \mathcal{L}^\ast_\alpha Y -\mathcal{L}^\ast_\beta X + \tfrac12\mathrm{d}^\ast\big(\beta(X)-\alpha(Y)\big)
 $$
 
 where $[\,\cdot\,,\,\cdot\,]$, $\mathcal{L}_X$ and $\mathrm{d}$ are usual Lie bracket, Lie derivative and differential on $T\mathcal{F}_+$. On the other hand $[\,\cdot\,,\,\cdot\,]^\ast$, $\mathcal{L}^\ast_\alpha$ and $\mathrm{d}^\ast$ are Lie bracket, Lie derivative and differential on $T\mathcal{F}_+^\ast$ induced by the former ones. 
@@ -233,7 +233,7 @@ To find a working atlas we can consider the dual [[homomorphism]] of [[Chevalley
 
 $$ f^\ast: \mathrm{CE}(\mathbb{R}^d \oplus \mathbf{b}\mathfrak{u}(1)) \longrightarrow \mathrm{CE}(\mathfrak{a}). $$
 
-The [[dg-algebra]] $\mathrm{CE}(\mathbb{R}^d \oplus \mathbf{b}\mathfrak{u}(1))$ has a degree $2$ generator $b$ which is annihilated by the differential, i.e. $\mathrm{d} b=0$. Therefore its image $\omega := f^\ast b$ in $\mathfrak{a}$ is a of degree $2$ element which satisfies the equation
+The [[dg-algebra]] $\mathrm{CE}(\mathbb{R}^d \oplus \mathbf{b}\mathfrak{u}(1))$ has a degree $2$ generator $b$ which is annihilated by the differential, i.e. $\mathrm{d} b=0$. Therefore its image $\omega := f^\ast b$ in $\mathrm{CE}(\mathfrak{a})$ is an element of degree $2$ which satisfies the equation
 
 $$ \mathrm{d} \omega = 0 .$$
 
@@ -243,7 +243,7 @@ $$ \omega = \mathrm{d}\tilde{x}_\mu \wedge \mathrm{d}x^\mu. $$
 
 where $\mathrm{d}\tilde{x}_\mu$ and $\mathrm{d}x^\mu$ are respectively generators of $\mathrm{CE}((\mathbb{R}^d)^\ast)$ and $\mathrm{CE}(\mathbb{R}^d)$. 
 
-The vector space $\mathbb{R}^d \oplus (\mathbb{R}^d)^\ast$ equipped with $\omega = \mathrm{d}\tilde{x}_\mu \wedge \mathrm{d}x^\mu \in \Omega_{\mathrm{LI}}^1(\mathbb{R}^d \oplus (\mathbb{R}^d)^\ast)$ is nothing but the local space on which para-Hermitian geometry is modelled. On the other side of the [[atlas]] map $f: \mathfrak{a} \longrightarrow \mathbb{R}^d \oplus \mathbf{b}\mathfrak{u}(1)$ we have an [[extended Minkowski spacetime]], on which [[bundle gerbes]] are modelled. 
+The vector space $\mathbb{R}^d \oplus (\mathbb{R}^d)^\ast$ equipped with $\omega = \mathrm{d}\tilde{x}_\mu \wedge \mathrm{d}x^\mu \in \Omega_{\mathrm{LI}}^2(\mathbb{R}^d \oplus (\mathbb{R}^d)^\ast)$ is nothing but the local space on which para-Hermitian geometry is modelled. On the other side of the [[atlas]] map $f: \mathfrak{a} \longrightarrow \mathbb{R}^d \oplus \mathbf{b}\mathfrak{u}(1)$ we have an [[extended Minkowski spacetime]], on which [[bundle gerbes]] are modelled. 
 
 This relation is introduced in ([Alf20](#Alfonsi20)).
 
@@ -291,7 +291,7 @@ The idea of "doubled spacetime geometry" is a variant of the idea of [[T-folds]]
 
 * {#Hull06} [[Chris Hull]], _Doubled geometry and T-folds_ JHEP0707:080,2007  ([arXiv:hep-th/0605149](http://arxiv.org/abs/hep-th/0605149))
 
-The terminology "section condition" in double field hteory originates with the following article (which is more generally concerned with a kind of [[exceptional field theory]]):
+The terminology "section condition" in double field theory originates with the following article (which is more generally concerned with a kind of [[exceptional field theory]]):
 
 * [[David S. Berman]], [[Malcolm J. Perry]]: *Generalized Geometry and M theory*,  J. High Energ. Phys. **2011** 74 (2011)  &lbrack;[arXiv:1008.1763v4](https://arxiv.org/abs/1008.1763v4), <a href="https://doi.org/10.1007/JHEP06(2011)074">doi:10.1007/JHEP06(2011)074</a>&rbrack;
 
