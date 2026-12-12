@@ -148,11 +148,11 @@ On [[higher curvature corrections]]:
 
 ### Via double field theory
 
-Discusdion of type IIA and IIB supergravities via [[double field theory]]:
+For type IIA and type IIB supergravity in [[double field theory]], see
 
 * Olaf Hohm, Seung Ki Kwak, Barton Zwiebach, _Unification of Type II Strings and T-duality_ ([arXiv:1106.5452](https://arxiv.org/abs/1106.5452))
 
-and,  to the full order in fermions, in
+For the theory to all orders in fermions, see
 
 * Imtak Jeon, Kanghoon Lee, Jeong-Hyuck Park, Yoonji Suh, _Stringy Unification of Type IIA and IIB Supergravities under N=2 D=10 Supersymmetric Double Field Theory_ ([arxiv:1210.5078](https://arxiv.org/abs/1210.5078)) 
 
