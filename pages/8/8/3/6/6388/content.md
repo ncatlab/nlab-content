@@ -76,8 +76,7 @@ In relation to [[holographic entanglement entropy]]:
 
 Genuine [[PDE]] theory for Einstein's equations goes back to local existence results by [[Yvonne Choquet-Bruhat]] in the 1950s. Global existence in the presence of a [[Cauchy surface]] was then shown in  
 
-* [[Sergiu Klainerman]], Francesco Nicolo, _The evolution problem in general relativity_, Progress in Mathematical Physics, 25. Birkh&#228;user Boston, Inc., Boston, MA, 2003. xiv+385 pp. ISBN: 0-8176-4254-4 
-  {#KlainermanNicolo03}
+* {#KlainermanNicolo03} [[Sergiu Klainerman]], Francesco Nicolo, _The evolution problem in general relativity_, Progress in Mathematical Physics, 25. Birkh&#228;user Boston, Inc., Boston, MA, 2003. xiv+385 pp. ISBN: 0-8176-4254-4 
 
 For further developments see
 
