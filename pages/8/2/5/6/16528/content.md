@@ -49,7 +49,7 @@ More on [[G-structures]] in [[supergravity]]:
 
 On [[topological twists]]:
 
-* [[Jeong-Hyuck Park]], [[Dimitrios Tsimpis]], _Topological twisting of conformal supercharges_, Nucl. Phys. B776:405-430, 2007 ([arXiv:hep-th/0610159](http://arxiv.org/abs/hep-th/0610159))
+* [[Jeong-Hyuck Park]], [[Dimitrios Tsimpis]], _Topological twisting of conformal supercharges_, Nucl. Phys. B **776** (2007), 405–430 ([arXiv:hep-th/0610159](https://arxiv.org/abs/hep-th/0610159))
 
 Discussion of *asymptotic* [[de Sitter spacetimes]] from time-dependent [[KK-compactification]] of [[type II supergravity]]:
 
