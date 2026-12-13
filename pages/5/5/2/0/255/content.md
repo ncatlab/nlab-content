@@ -69,7 +69,7 @@ Beyond this footnote, the only contemporary account that seems to exist of the t
 
 > In the summer (or maybe late spring, the Oberwohlfach records will show this) of 1966, there was a category meeting there. &lbrack;...&rbrack; One day at lunch or dinner I happened to be sitting next to Jean Bénabou and he turned to me and said something like "How about `monad'?" I thought about and said it sounded pretty good to me. So Jean proposed it to the general audience and there was general agreement. It suggested "monoid" of course and it is a monoid in a functor category.
 
-{#MonadTerminologyFurtherDiscussion} Further discussion on the issue in 2023 has recollections by [[Jirí Adámek]] of recollections by [[Bill Lawvere]] to the extent that:
+{#MonadTerminologyFurtherDiscussion} Further discussion on the issue in 2023 has recollections by [[Jiří Adámek]] of recollections by [[Bill Lawvere]] to the extent that:
 
 > it was in the common room of the old castle at Oberwolfach when Sammy &lbrack;[[Samuel Eilenberg]]&rbrack; came out from behind the piano and announced the change.
 
