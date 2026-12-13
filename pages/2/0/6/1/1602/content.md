@@ -17,9 +17,7 @@
 =--
 =--
 
-#Contents#
-* table of contents
-{:toc}
+\tableofcontents
 
 
 ## Idea
@@ -669,8 +667,14 @@ In [[D=6 supergravity]]/[[F-theory]]:
 [[!redirects Green–Schwarz mechanism]]
 
 [[!redirects Green--Schwarz mechanism]]
+[[!redirects Green--Schwarz mechanisms]]
+
 [[!redirects Green Schwartz mechanism]]
+[[!redirects Green Schwartz mechanisms]]
+
 [[!redirects Green-Schwartz mechanism]]
+[[!redirects Green-Schwartz mechanisms]]
+
 [[!redirects Green–Schwartz mechanism]]
 [[!redirects Green--Schwartz mechanism]]
 
