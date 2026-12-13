@@ -7,7 +7,7 @@ The **n-Category Café** is a blog about [[category theory]]. It was created in 
 
 ## References
 
-* [website](https://golem.ph.utexas.edu/category/)
+* [website](https://golem.ph/category/)
 
 [[!redirects nCafé]]
 [[!redirects nCafe]]
