@@ -171,7 +171,7 @@ Under [[AdS/CFT duality in solid state physics]] the [[K-theory classification o
 [[!include D-brane charge quantization in topological K-theory -- references]]
 
 
-
+[[!redirects D-brane charge quantization in twisted K-theory]]
 
 [[!redirects D-brane charge quantization in topological K-theory]]
 
