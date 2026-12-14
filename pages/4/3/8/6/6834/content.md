@@ -292,16 +292,16 @@ In the context of [[flux quantization laws]]:
 
 * {#SS25-PhaseSpace} [[Hisham Sati]], [[Urs Schreiber]]: *[[schreiber:Flux Quantization on Phase Space]]*, Annales Henri Poincaré **26** (2025) 895–919 \[<a href="https://doi.org/10.1007/s00023-024-01438-x">doi:10.1007/s00023-024-01438-x</a>, [arXiv:2312.12517](https://arxiv.org/abs/2312.12517)\]
 
-* [[Hisham Sati]], [[Urs Schreiber]]: *[[schreiber:Flux Quantization]]*, [[nLab:Encyclopedia of Mathematical Physics 2nd ed]] **4**, Academic Press (2025) 281-324 \[<a href="https://doi.org/10.1016/B978-0-323-95703-8.00078-1">doi:10.1016/B978-0-323-95703-8.00078-1</a>, [arXiv:](https://arxiv.org/abs/2402.18473)\]
+* [[Hisham Sati]], [[Urs Schreiber]]: *[[schreiber:Flux Quantization]]*, [[nLab:Encyclopedia of Mathematical Physics 2nd ed]] **4**, Academic Press (2025) 281--324 \[<a href="https://doi.org/10.1016/B978-0-323-95703-8.00078-1">doi:10.1016/B978-0-323-95703-8.00078-1</a>, [arXiv:](https://arxiv.org/abs/2402.18473)\]
 
 * [[Hisham Sati]], [[Urs Schreiber]]: *[[schreiber:Complete Topological Quantization|Complete Topological Quantization of Higher Gauge Fields]]*, [SciPost Physics](https://scipost.org/submissions/2512.12431v1) (2026) \[<a href="https://arxiv.org/abs/2512.12431">arXiv:2512.12431</a>\]
 
-* [[Hisham Sati]], [[Urs Schreiber]]: *[[schreiber:Zagreb 2026|Higher Gauge Theory via Differental Nonabelian Cohomology]]* &lbrack;[arXiv:2606.12534](https://arxiv.org/abs/2606.12534)&rbrack;
+* [[Hisham Sati]], [[Urs Schreiber]]: *[[schreiber:Zagreb 2026|Higher Gauge Theory via Differental Nonabelian Cohomology]]*, Reviews in Mathematical Physics (2027) &lbrack;[arXiv:2606.12534](https://arxiv.org/abs/2606.12534)&rbrack;
 
 * [[Gregory W. Moore]], [[Vivek Saxena]]: *Differential Cohomology*, Part II of: *TASI Lectures On Topological Field Theories And Differential Cohomology* \[<a href="https://arxiv.org/abs/2510.07408">arXiv:2510.07408 hep-th</a>, [inSpire:3065857](https://inspirehep.net/literature/3065857)\]
 
 * [[Grigorios Giotopoulos]]: *Higher Groupoids of Gauge Potentials in Higher Gauge Theories admitting Weights* &lbrack;[arXiv:2611.03064](http://arxiv.org/abs/2611.03064)&rbrack;
-  > ([[infinity-groupoids]] of higher [[gauge potntials]])
+  > ([[infinity-groupoids]] of higher [[gauge potentials]])
 
 
 More on the [[RR-field]] as a higher gauge field (for more see at *[[D-brane charge quantization in K-theory]]*):
