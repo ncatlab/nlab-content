@@ -1,5 +1,5 @@
 
-
+* [Combinatorics and more](https://gilkalai.wordpress.com/) by Gil Kalai 
 
 * [Joel David Hamkins](http://jdh.hamkins.org) "mathematics and philosophy of the infinite", foundations
 
@@ -35,7 +35,7 @@
 
 * [Quomodocumque](http://quomodocumque.wordpress.com/) University professor Jordan Ellenberg's blog
 
-* [Shadows of Simplicity](http://tcjpn.wordpress.com) - notes on analytic, algebraic, geometric, and topological enumerative combinatorics, fractional and operational calculus, and umbral calculus
+* [Shadows of Simplicity](http://tcjpn.wordpress.com) - notes on analytic, algebraic, geometric, and topological enumerative combinatorics and fractional, operational, umbral, and Sheffer polynomial calculi by Tom Copeland
 
 * [SymOmega](http://symomega.wordpress.com) (root systems, Weyl groups, buildings, algebraic groups...) 
 
