@@ -83,7 +83,7 @@ Having [[typecase]] is inconsistent with explicit polymorphism, since explicit p
 
 * {#Moulin16} [[Guilhem Moulin]]. *Internalizing parametricity.* PhD thesis, Chalmers University, 2016. &lbrack;[pdf](https://publications.lib.chalmers.se/records/fulltext/235758/235758.pdf)&rbrack;
 
-* {#Cavallo21} [[Evan Cavallo]]. 2021. *Higher Inductive Types and Internal Parametricity for Cubical Type Theory.* Ph. D. Dissertation. Carnegie Mellon University, USA. &lbrack;[doi:10.1184/r1/14555691](https://doi.org/10.1184/r1/14555691)&rbrack;
+* {#Cavallo21} [[Evan Cavallo]]. 2021. *Higher Inductive Types and Internal Parametricity for Cubical Type Theory.* Ph.D. Dissertation. Carnegie Mellon University, USA. &lbrack;[doi:10.1184/r1/14555691](https://doi.org/10.1184/r1/14555691)&rbrack;
 
 * {#CH21} [[Evan Cavallo]] and [[Robert Harper]]. 2021. *Internal Parametricity for Cubical Type Theory.* Log. Methods Comput. Sci. 17, 4 (2021). &lbrack;<a href="https://doi.org/10.46298/lmcs-17(4:5)2021">doi:10.46298/lmcs-17(4:5)2021</a>, [arXiv:2005.11290](https://arxiv.org/abs/2005.11290)&rbrack;
 
@@ -96,6 +96,8 @@ Having [[typecase]] is inconsistent with explicit polymorphism, since explicit p
 * {#Aberle24} [[C.B. Aberlé]], *Parametricity via Cohesion* &lbrack;[arXiv:2404.03825](https://arxiv.org/abs/2404.03825)&rbrack; 
 
 * {#GWB24} [[Daniel Gratzer]], [[Jonathan Weinberger]], [[Ulrik Buchholtz]], *Directed univalence in simplicial homotopy type theory* ([arXiv:2407.09146](https://arxiv.org/abs/2407.09146))
+
+* {#Reboullet25} [[Sarah Reboullet]], *Universe Discrepancies in Nominal Presheaf Models of Parametric Type Theory*, Ph.D. Thesis, Université Paris Cité (2025) &lbrack;[hal:tel-05584055](https://theses.hal.science/tel-05584055v1)&rbrack;
 
 * {#NaryaDocs} *Parametricity*, [[Narya]] documentation. ([web](https://narya.readthedocs.io/en/latest/parametricity.html))
 
