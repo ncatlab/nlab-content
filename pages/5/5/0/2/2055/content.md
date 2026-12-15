@@ -43,7 +43,7 @@
 
 * [theHigherGeometer](https://thehighergeometer.wordpress.com/) ([[David Roberts]])
 
-* [The n-Category Caf&#233;](http://golem.ph.utexas.edu/category) A group blog on math, physics and philosophy written by (currently) seven people and affiliated with this wiki
+* [The n-Category Caf&#233;](http://golem.ph/category) A group blog on math, physics and philosophy written by (currently) seven people and affiliated with this wiki
  
 * [Three-Toed Sloth](http://bactra.org/weblog)  (Cosma Shalizi: books, science, automata, complex networks, stochastic processes, numerics and simulation, arts, literature, politics)
 
