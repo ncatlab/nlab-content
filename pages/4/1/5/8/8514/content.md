@@ -1,7 +1,6 @@
 
-#Contents#
-* table of contents
-{:toc}
+
+\tableofcontents
 
 
 ## Idea
@@ -162,7 +161,7 @@ A popular account of the problem of the math community checking the proof is in
 
 * Caroline Chen, _The Paradox of the Proof_ ([web](http://projectwordsworth.com/the-paradox-of-the-proof/))
 
-### Another alleged proof
+### Alleged proof by Joshi
 
 Kirti Joshi has put out an alleged proof of the abc conjecture on the arXiv:
 
@@ -175,6 +174,21 @@ According to [[Peter Scholze]], there is a mistake in Joshi's proof at Propositi
 According to Edison Mai's Lean formalization of Kirti Joshi's proof, there is a gap in Joshi's proof at Corollary 9.11.1.1, which is Joshi's equivalent of Mochizuki's Corollary 3.12:
 
 * Edison Mai, *KirtiJoshi-abc* [github](https://github.com/Ember-Institute/KirtiJoshi-abc/releases/tag/BadEnd)
+
+
+### Verified proofs
+
+[[Lean]]-proof obtained with the help of Claude [[AI]]:
+
+* [[Levent Alpöge]] et al: [alpo.ge/statements_only.tar.gz](https://alpo.ge/statements_only.tar.gz) (7 Dec 2026)
+  > (announcement of the result)
+
+* {#alpoge-anon-claude2026} Andrew Sutherland: [math.mit.edu/~drew/alpoge-anon-claude/index.html](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) (14 Dec 2026) &lbrack;[github.com/Deicyde/alpoge-dec14](https://github.com/Deicyde/alpoge-dec14)&rbrack;
+  > (Alpöge's proof files editorialized)
+
+De-obfuscated version:
+
+* Michael Devin: [github.com/MichaelDevine/Alpoge-Anonymous-Claude](https://github.com/MichaelDevine/Alpoge-Anonymous-Claude)
 
 [[!redirects abc-conjecture]]
 [[!redirects abc]]
