@@ -146,9 +146,9 @@ Proposals to model the condition by a [[Wu class]]-shifted variant of [[ordinary
 
 * {#HopkinsSinger02} [[Michael Hopkins]], [[Isadore Singer]]: *[[Quadratic Functions in Geometry, Topology, and M-Theory]]*  J. Differential Geom. **70** 3 (2005) 329-452  &lbrack;[euclid:1143642908](https://projecteuclid.org/euclid.jdg/1143642908), [arXiv:math.AT/0211216](http://arxiv.org/abs/math.AT/0211216)&rbrack;
 
-* {#DiaconescuFreedMoore03} [[Duiliu-Emanuel Diaconescu]], [[Dan Freed]], [[Greg Moore]],  _The $M$-theory 3-form and $E_8$-gauge theory_, chapter in [[Haynes Miller]], [[Douglas Ravenel]] (eds.) _Elliptic Cohomology Geometry, Applications, and Higher Chromatic Analogues_, Cambridge University Press (2007) &lbrack;[arXiv:hep-th/0312069](http://arxiv.org/abs/hep-th/0312069), [doi:10.1017/CBO9780511721489](https://doi.org/10.1017/CBO9780511721489)&rbrack;
+* {#DiaconescuFreedMoore03} [[Duiliu-Emanuel Diaconescu]], [[Dan Freed]], [[Greg Moore]]:  _The $M$-theory 3-form and $E_8$-gauge theory_, chapter in [[Haynes Miller]], [[Douglas Ravenel]] (eds.): _Elliptic Cohomology Geometry, Applications, and Higher Chromatic Analogues_, Cambridge University Press (2007) &lbrack;[arXiv:hep-th/0312069](http://arxiv.org/abs/hep-th/0312069), [doi:10.1017/CBO9780511721489](https://doi.org/10.1017/CBO9780511721489)&rbrack;
 
-* {#FreedMoore04} [[Dan Freed]], [[Greg Moore]], _Setting the [[quantum integrand]] of M-theory_, Communications in Mathematical Physics **263** 1 (2006) 89-132 &lbrack;[arXiv:hep-th/0409135](http://arxiv.org/abs/hep-th/0409135), [doi:10.1007/s00220-005-1482-7](https://doi.org/10.1007/s00220-005-1482-7)&rbrack;
+* {#FreedMoore04} [[Dan Freed]], [[Greg Moore]]: _Setting the [[quantum integrand]] of M-theory_, Communications in Mathematical Physics **263** 1 (2006) 89-132 &lbrack;[arXiv:hep-th/0409135](http://arxiv.org/abs/hep-th/0409135), [doi:10.1007/s00220-005-1482-7](https://doi.org/10.1007/s00220-005-1482-7)&rbrack;
 
 * {#Moore04} [[Greg Moore]]: *On Flux Quantization in M-Theory*, talk at IHES (June 2004) &lbrack;[pdf](https://www.physics.rutgers.edu/~gmoore/IHES_TalkI_v2.pdf), [[Moore-OnFluxQuantization.pdf|pdf:file]]&rbrack;
 
