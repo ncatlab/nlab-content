@@ -1,4 +1,14 @@
 
++-- {: .rightHandSide}
++-- {: .toc .clickDown tabindex="0"}
+###Context###
+#### Arithmetic
++--{: .hide}
+[[!include arithmetic geometry - contents]]
+=--
+=--
+=--
+
 
 \tableofcontents
 
@@ -186,9 +196,8 @@ According to Edison Mai's Lean formalization of Kirti Joshi's proof, there is a 
 * {#alpoge-anon-claude2026} Andrew Sutherland: [math.mit.edu/~drew/alpoge-anon-claude/index.html](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) (14 Dec 2026) &lbrack;[github.com/Deicyde/alpoge-dec14](https://github.com/Deicyde/alpoge-dec14)&rbrack;
   > (Alpöge's proof files editorialized)
 
-De-obfuscated version:
-
 * Michael Devin: [github.com/MichaelDevine/Alpoge-Anonymous-Claude](https://github.com/MichaelDevine/Alpoge-Anonymous-Claude)
+  > (de-obfuscated version)
 
 [[!redirects abc-conjecture]]
 [[!redirects abc]]
