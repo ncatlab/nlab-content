@@ -272,6 +272,10 @@ Discussion in [[solid state physics]]:
 
 * [[Lean]] code: [github.com/yang-mills-group/OpenAI-YM-20261028](https://github.com/yang-mills-group/OpenAI-YM-20261028)
 
+Survey:
+
+* [[Geoff Penington]]: *Continuum Yang-Mills Theory*, talk at *[OpenAI's Proof of Existence of Quantum Yang-Mills Theory: An Overview](https://www.ias.edu/sns/events/ias-cmpqft-group-meeting-43)*, IAS CMP/QFT Group Meeting (11 Dec 2026) &lbrack;video:[yt](https://youtu.be/jlxShTXQbiA)&rbrack;
+
 \linebreak
 
 \linebreak
