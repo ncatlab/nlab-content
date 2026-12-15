@@ -411,6 +411,11 @@ More on this with an eye on [[associated ∞-bundles]] is in
 
 * [[Matthias Wendt]], _Classifying spaces and fibrations of simplicial sheaves_ ([arXiv](http://arxiv.org/abs/1009.2930))
 
+See also:
+
+* Vihaan Dheer: *Every $\infty$-topos is a sheaf $\infty$-topos* &lbrack;[arXiv:2612.22604](https://arxiv.org/abs/2612.22604)&rbrack;
+
+
 ### Homotopy type theory
 
 Proof that all [[∞-stack]] [[(∞,1)-topos]] have [[presentable (∞,1)-category|presentations]] by [[model categories]] which interpret (provide [[categorical semantics]]) for [[homotopy type theory]] with [[univalence|univalent]] [[type universes]]:
