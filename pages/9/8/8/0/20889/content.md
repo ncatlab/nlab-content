@@ -34,6 +34,10 @@ On [[supergravity|super]]-[[JT-gravity]]:
 
 * [[Geoff Penington]], [[Edward Witten]]: *Algebras and states in super-JT gravity* &lbrack;[arXiv:2412.15549](https://arxiv.org/abs/2412.15549)&rbrack;
 
+On the [[Yang-Mills theory|Yang-Mills]] [[constructive quantum field theory]] in the context of the [[Yang-Mills mass gap]] problem:
+
+* [[Geoff Penington]]: *Continuum Yang-Mills Theory*, talk at *[OpenAI's Proof of Existence of Quantum Yang-Mills Theory: An Overview](https://www.ias.edu/sns/events/ias-cmpqft-group-meeting-43)*, IAS CMP/QFT Group Meeting (11 Dec 2026) &lbrack;video:[yt](https://youtu.be/jlxShTXQbiA)&rbrack;
+
 
 
 category: people
