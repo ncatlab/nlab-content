@@ -103,7 +103,7 @@ On the origin of the Jacobian conjecture:
 
 A [[counterexample]] for $n = 3$ was announced by:
 
-* {#Alpöge2026} [Levent Alpöge](https://alpo.ge/) (20 July 2026) &lbrack;[x.com:2079028340955197566](https://x.com/__alpoge__/status/2079028340955197566)&rbrack;
+* {#Alpöge2026} [[Levent Alpöge]] (20 July 2026) &lbrack;[x.com:2079028340955197566](https://x.com/__alpoge__/status/2079028340955197566)&rbrack;
 
 <center>
 <div style="margin:-30px 0px 00px 00px;">
