@@ -29,9 +29,8 @@
 =--
 =--
 
-#Contents#
-* table of contents
-{:toc}
+\tableofcontents
+
 
 ## Idea
 
@@ -203,15 +202,21 @@ Related lecture notes / slides include
 
 ### Type I'
 
-Original articles on [[type I' string theory]]:
+The terminology *[[type I' string theory]]* originates with
 
-* {#Schwarz00} [[John Schwarz]], _Some Properties of Type I' String Theory_, in: [[Mikhail Shifman]] (ed.), _[[The Many Faces of the Superworld]]_, pp. 388-397 (2000) ([arXiv:hep-th/9907061](https://arxiv.org/abs/hep-th/9907061), [doi:10.1142/9789812793850_0023](https://doi.org/10.1142/9789812793850_0023))
+* {#PolchinskiWitten96} [[Joseph Polchinski]], [[Edward Witten]]: _Evidence for Heterotic - Type I String Duality_, Nucl. Phys. B **460** 525--540 (1996) &lbrack;[arXiv:hep-th/9510169](http://arxiv.org/abs/hep-th/9510169)&rbrack;
 
-* Justin R. David, Avinash Dhar, Gautam Mandal, _Probing Type I' String Theory Using D0 and D4-Branes_, Phys. Lett. B415 (1997) 135-143 ([arXiv:hep-th/9707132](https://arxiv.org/abs/hep-th/9707132))
+Further discussion:
+
+* {#Schwarz00} [[John Schwarz]]: _Some Properties of Type I' String Theory_, in: [[Mikhail Shifman]] (ed.): _[[The Many Faces of the Superworld]]_ (2000) 88--397 &lbrack;[arXiv:hep-th/9907061](https://arxiv.org/abs/hep-th/9907061), [doi:10.1142/9789812793850_0023](https://doi.org/10.1142/9789812793850_0023)&rbrack;
+
+* Justin R. David, Avinash Dhar, Gautam Mandal: _Probing Type I' String Theory Using D0 and D4-Branes_, Phys. Lett. B **415** (1997) 135--143 &lbrack;[arXiv:hep-th/9707132](https://arxiv.org/abs/hep-th/9707132)&rbrack;
+
+* {#GKSTY02} E. Gorbatov, [[Vadim Kaplunovsky]], [[Jacob Sonnenschein]], [[Stefan Theisen]], [[Shimon Yankielowicz]]: _On Heterotic Orbifolds, M Theory and Type I' Brane Engineering_, JHEP 0205:015 (2002) &lbrack;[arXiv:hep-th/0108135](https://arxiv.org/abs/hep-th/0108135), [doi:10.1088/1126-6708/2002/05/015](https://doi.org/10.1088/1126-6708/2002/05/015)&rbrack;
 
 Type I' on [[toroidal orbifold|toroidal]] [[orientifolds]] with [[ADE-singularities]] ([[duality in string theory|dual]] to [[heterotic M-theory on ADE-orbifolds]]):
 
-* {#BergmanRodriguezGomez12} [[Oren Bergman]], Diego Rodriguez-Gomez, _5d quivers and their $AdS_6$ duals_, JHEP07 (2012) 171 ([arxiv:1206.3503](https://arxiv.org/abs/1206.3503))
+* {#BergmanRodriguezGomez12} [[Oren Bergman]], Diego Rodriguez-Gomez: _5d quivers and their $AdS_6$ duals_, JHEP07 (2012) 171 &lbrack;[arxiv:1206.3503](https://arxiv.org/abs/1206.3503)&rbrack;
 
 
 
@@ -240,7 +245,7 @@ The original conjecture is due to
 
 More details are then in
 
-* {#PolchinskiWitten96} [[Joseph Polchinski]], [[Edward Witten]], _Evidence for Heterotic - Type I String Duality_, Nucl.Phys.B460:525-540,1996 ([arXiv:hep-th/9510169](http://arxiv.org/abs/hep-th/9510169))
+* {#PolchinskiWitten96} [[Joseph Polchinski]], [[Edward Witten]]: _Evidence for Heterotic - Type I String Duality_, Nucl. Phys. B **460** 525--540 (1996) &lbrack;[arXiv:hep-th/9510169](http://arxiv.org/abs/hep-th/9510169)&rbrack;
 
 ### Geometric engineering of $D=6$ $\mathcal{N}=(1,0)$ SCFT
 
