@@ -44,7 +44,7 @@ Morphisms between varieties are sometimes called [[regular map]]s.
 
 Sometimes a smooth algebraic variety may also be called __algebraic manifold__.
 
-To define abstract algebraic varieties in the sense of Serre’ [[FAC]] (see \ref{DefinitionVarietyFAC}), we need an auxiliary concept:
+To define abstract algebraic varieties in the sense of Serre’ [[FAC]] (see Definition \ref{DefinitionVarietyFAC}), we need an auxiliary concept:
 
 +-- {: .num_defn}
 ###### Definition
