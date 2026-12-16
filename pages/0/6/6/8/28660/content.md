@@ -1,3 +1,4 @@
+[[!redirects Eric Makoto Schmid Jr.]]
 Eric Makoto Schmid Jr. is a Doktorand (doctoral student) in the Fachbereich Informatik (Department of Computer Science), within the Mathematisch-Naturwissenschaftliche Fakultät (Faculty of Science), at the [University of Tübingen](https://uni-tuebingen.de/).
 
 * [Personal website](https://ericschmid-uchicago.github.io/)
