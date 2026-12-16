@@ -13,9 +13,7 @@
 =--
 =--
 
-#Contents#
-* table of contents
-{:toc}
+\tableofcontents
 
 ## Idea
 
@@ -106,6 +104,9 @@ Lecture notes:
 * [[Kirill Krasnov]], *Formulations of General Relativity*, PIRSA lecture series (Feb 2019) &lbrack;part 1:[doi:10.48660/19020079](https://doi.org/10.48660/19020079), 2:[doi:10.48660/19020080](https://doi.org/10.48660/19020080), 3:[doi:10.48660/19020081](https://doi.org/10.48660/19020081), 4:[doi:10.48660/19020082](https://doi.org/10.48660/19020082)&rbrack;
 
 * Peter Hayman: *A Lean and Mean Introduction to Modern General Relativity* &lbrack;[arXiv:2412.08026](https://arxiv.org/abs/2412.08026)&rbrack;
+
+* Grant N. Remmen: *Lectures on Advanced General Relativity* &lbrack;[arXiv:2612.23128](https://arxiv.org/abs/2612.23128)&rbrack;
+
 
 
 Background on [[pseudo-Riemannian manifold|pseudo-]][[Riemannian geometry]]:
