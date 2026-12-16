@@ -26,7 +26,7 @@ Historically, there were several formalisms of various schools including the Ita
 
 ## Definition
 
-Given an [[algebraically closed field]] $k$, an __algebraic $k$-variety__ usually means either a [[quasiprojective variety]] or an abstract variety (in the sense of Serre). 'Quasiprojective' unifies affine, quasiaffine, [[projective variety|projective]] and embedded  quasiprojective $k$-varieties. Many modern sources by a variety mean a reduced separated scheme of finite type over a field, often requiring also irreducibility (that is integral = reduced and irreducible). 
+Given an [[algebraically closed field]] $k$, an __algebraic $k$-variety__ usually means either a [[quasiprojective variety]] or an abstract variety (in the sense of Serre’s [[FAC]]). 'Quasiprojective' unifies affine, quasiaffine, [[projective variety|projective]] and embedded  quasiprojective $k$-varieties. Many modern sources by a variety mean a reduced separated scheme of finite type over a field, often requiring also irreducibility (that is integral = reduced and irreducible). 
 
 * An embedded affine $k$-variety (or an affine algebraic set) is a set of zeros of a locus of common zeros of a set of polynomial equations in the affine space $\mathbf{A}^n_k$. By the Hilbert [[Nullstellensatz]] there is a more invariant definition. __[[affine variety|Affine]]__ $k$-varieties are [[maximal spectrum|maximal spectra]] (= sets of [[maximal ideals]]) of finitely generated [[noetherian ring|noetherian]] (commutative unital) $k$-[[commutative algebra|algebras]] without [[nilpotent element|nilpotents]] with the [[Zariski topology]]; the algebra can be recovered as the coordinate ring of the variety; this correspondence is an equivalence of categories, if the morphisms are properly defined.
 
@@ -38,13 +38,13 @@ Given an [[algebraically closed field]] $k$, an __algebraic $k$-variety__ usuall
 
 * Embedded __quasiprojective__ $k$-varieties are Zariski-open subspaces of projective $k$-varieties. We can remove the embedding by equipping them with the sheaf of regular functions and therefore considering them as [[locally ringed space]]s. In the category of locally ringed spaces, projective, affine, and quasiaffine varieties are (isomorphic to) special cases of quasiprojective. Alternatively, we can put all 4 classes without sheaves into a category, by defining regular maps directly, and we get an isomorphic category of varieties.
 
-  In fact, by noticing that the affine $k$-space is Zariski open in a projective space of the same dimension, we see that the quasiprojective case includes all others. 
+In fact, by noticing that the affine $k$-space is Zariski open in a projective space of the same dimension, we see that the quasiprojective case includes all others. 
 
 Morphisms between varieties are sometimes called [[regular map]]s.  
 
 Sometimes a smooth algebraic variety may also be called __algebraic manifold__.
 
-To define abstract algebraic varieties in the sense of Serre’ [[FAC]] (see Definition \ref{DefinitionVarietyFAC}), we need an auxiliary concept:
+To define abstract algebraic varieties in the sense of Serre’s [[FAC]] (see Definition \ref{DefinitionVarietyFAC}), we need an auxiliary concept:
 
 +-- {: .num_defn}
 ###### Definition
@@ -95,7 +95,7 @@ If $X,Y$ are spaces with $k$-valued functions that are locally ringed, then the 
 
 =--
 
-Let $k$ be a field (in the context of algebraic geometry, $k$ is algebraically closed). Let $Z\subseteq\mathbb{A}_{k,\mathrm{class}}^n\coloneqq k^n$ be a Zariski closed subset (i.e., an algebraic set). A regular function on an open subset $U\subseteq Z$ is a function $U\to k$ that is _locally rational_, i.e., it is locally a quotient of polynomials from $k[x_1,\dots,x_n]$ (with non-vanishing denominator). The regular functions assemble into a sheaf $\mathcal{O}_Z$ that turns $(Z,\mathcal{O}_Z)$ into a space with $k$-valued functions that is a locally ringed space. See ([Milne 2017, Sect. 3.c](#Milne17)), ([Gathmann 2021, Sect. 3](#Gathmann21)).
+Let $k$ be a field (in the context of algebraic geometry, $k$ is algebraically closed). Let $Z\subseteq\mathbb{A}_{k,\mathrm{class}}^n\coloneqq k^n$ be a Zariski closed subset (i.e., an algebraic set). A regular function on an open subset $U\subseteq Z$ is a function $U\to k$ that is _locally rational_, i.e., it is locally a quotient of polynomials from $k[x_1,\dots,x_n]$ (with non-vanishing denominator). The regular functions assemble into a sheaf $\mathcal{O}_Z$ that turns $(Z,\mathcal{O}_Z)$ into a space with $k$-valued functions that is a locally ringed space. See ([Milne 2017, Sect. 3.c](#Milne17)), ([Gathmann 2021, Sect. 3](#Gathmann21)), ([Ellingsrud, Ottem, Sections 3.1, 3.2](#EllingsrudOttem)).
 
 +-- {: .num_defn #DefinitionVarietyFAC}
 ###### Definition
@@ -109,6 +109,8 @@ Let $k$ be an algebraically closed field.
 =--
 
 Equivalently, by Remark \ref{RemarkMorphismsSpaceskValuedFunctions}, an (abstract) $k$-prevariety is a locally ringed space over $Spec k$ which is locally isomorphic over $Spec k$ to a classical affine $k$-variety. In [[FAC]] it is also required that $X$ is quasi-compact. A morphism of $k$-prevarieties, also called a [[regular map]], is a morphism of spaces with $k$-valued functions. The category of $k$-prevarieties has a product which is obtained by locally gluing products in the category of affine $k$-varieties. This enables defining a diagonal $X\to X\times X$. An abstract $k$-variety (in the sense of Serre’s [[FAC]]) is a separated $k$-prevariety, i.e., the diagonal is closed in Zariski topology (which is, of course, not a product of Zariski topologies of factors). Again, [[FAC]] requires quasi-compactness in the definition of abstract $k$-variety.
+
+Definition \ref{DefinitionVarietyFAC}, again under the additional assumption of quasi-compactness (resp., [[irreducible topological space|irreducibility]], connectedness), may also be found in ([Milne 2017, Definitions 5.2, 5.7](#Milne17)), ([Gathmann 2021, Definitions 5.1, 5.17](#Gathmann21)), (resp., ([Ellingsrud, Ottem, Sections 3.33, 3.35](#EllingsrudOttem)), ([Görtz, Wedhorn 2020, Definition 1.46, Example 9.17](#GortzWedhorn20))).
 
 ## Equivalence between affine varieties and affine $k$-algebras
 
