@@ -193,7 +193,7 @@ According to Edison Mai's Lean formalization of Kirti Joshi's proof, there is a 
 * [[Levent Alpöge]] et al: [alpo.ge/statements_only.tar.gz](https://alpo.ge/statements_only.tar.gz) (7 Dec 2026)
   > (announcement of the result)
 
-* {#alpoge-anon-claude2026} Andrew Sutherland: [math.mit.edu/~drew/alpoge-anon-claude/index.html](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) (14 Dec 2026) &lbrack;[github.com/Deicyde/alpoge-dec14](https://github.com/Deicyde/alpoge-dec14)&rbrack;
+* {#alpoge-anon-claude2026} Andrew Sutherland: *Verification of the Alpöge–Anonymous–Claude Lean proofs* (14 Dec 2026) &lbrack;[math.mit.edu/~drew/alpoge-anon-claude/index.html](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)&rbrack; &lbrack;[github.com/Deicyde/alpoge-dec14](https://github.com/Deicyde/alpoge-dec14)&rbrack;
   > (Alpöge's proof files editorialized)
 
 * Michael Devin: [github.com/MichaelDevine/Alpoge-Anonymous-Claude](https://github.com/MichaelDevine/Alpoge-Anonymous-Claude)
