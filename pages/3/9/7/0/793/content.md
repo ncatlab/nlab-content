@@ -409,6 +409,8 @@ T-duality formulated on [[superspace]] (see also references at *[double supergeo
 
 * [[Grigorios Giotopoulos]], [[Hisham Sati]], [[Urs Schreiber]]: *[[schreiber:Super-Lie-infinity T-Duality and M-Theory|Super $L_\infty$ T-Duality and M-theory]]* &lbrack;[arXiv:2411.10260](https://arxiv.org/abs/2411.10260)&rbrack;
 
+* [[Grigorios Giotopoulos]], [[Hisham Sati]]: *Geometrical T-duality via Superspace* \[<a href="https://arxiv.org/abs/2612.26145">arXiv:2612.26145</a>\]
+
 
 ### In topological phases of matter
 
