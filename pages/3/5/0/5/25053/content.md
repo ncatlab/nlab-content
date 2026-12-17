@@ -80,6 +80,9 @@ On [[infinity-groupoids|$\infty$-groupoids]] of higher [[gauge potentials]] in [
 
 * [[Grigorios Giotopoulos]]: *Higher Groupoids of Gauge Potentials in Higher Gauge Theories admitting Weights* &lbrack;[arXiv:2611.03064](http://arxiv.org/abs/2611.03064)&rbrack;
 
+On [[T-duality]] formulated on [[superspace]]:
+
+* [[Grigorios Giotopoulos]], [[Hisham Sati]]: *Geometrical T-duality via Superspace* \[<a href="https://arxiv.org/abs/2612.26145">arXiv:2612.26145</a>\]
 
 
 
