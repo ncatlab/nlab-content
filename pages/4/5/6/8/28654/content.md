@@ -38,6 +38,19 @@ of the [[abc conjecture]] and a whole list of further central conjectures of [[n
 </div>
 </center>
 
+* [[Levent Alpöge]] et al: [alpo.ge/statements_only.tar.gz](https://alpo.ge/statements_only.tar.gz) (7 Dec 2026)
+  > (announcement of the result)
+
+* {#alpoge-anon-claude2026} Andrew Sutherland: *Verification of the Alpöge–Anonymous–Claude Lean proofs* (14 Dec 2026) &lbrack;[math.mit.edu/~drew/alpoge-anon-claude/index.html](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)&rbrack; &lbrack;[github.com/Deicyde/alpoge-dec14](https://github.com/Deicyde/alpoge-dec14)&rbrack;
+  > (Alpöge's proof files editorialized)
+
+* {#alpoge-anon-claude2026} Andrew Sutherland: *Verification of the Alpöge–Anonymous–Claude Lean proofs -- The further theorems* (16 Dec 2026) &lbrack;[math.mit.edu/~drew/alpoge-anon-claude/further/index.html](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)&rbrack; &lbrack;
+  > (Alpöge's proof files editorialized)
+
+
+* Michael Devin: [github.com/MichaelDevine/Alpoge-Anonymous-Claude](https://github.com/MichaelDevine/Alpoge-Anonymous-Claude)
+  > (de-obfuscated version)
+
 
 
 [[!redirects Levent Alpoge]]
