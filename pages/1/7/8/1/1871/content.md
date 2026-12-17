@@ -157,6 +157,10 @@ This is the problem of [[non-perturbative quantum field theory|non-perturbative]
 
 ## References
 
+On the rigorous construction of 4D Yang-Mills theory:
+
+* [[Geoff Pennington]], *Continuum Yang-Mills Theory*, Workshop on Quantum Aspects of Spacetime, [[Institute for Advanced Study]], 11 December 2026 [video](https://www.youtube.com/watch?v=jlxShTXQbiA)
+
 ### General
 
 Yang-Mills theory is named after the article
