@@ -45,7 +45,7 @@ A semisimple object is __isotypic__ if it is a [[direct sum]] of [[isomorphism|i
 +-- {: .num_prop}
 ###### Proposition 
 
-An object in an abelian category is semisimple if and only if it is the coproduct of all its simple subobjects.
+An object in an abelian category is semisimple if and only if it is a coproduct of simple subobjects.
 
 =--
 
