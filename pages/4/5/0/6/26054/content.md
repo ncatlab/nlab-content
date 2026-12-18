@@ -1,12 +1,20 @@
 
-* [institute page](https://www.math.upenn.edu/people/nadia-ott)
+* [personal website](https://sites.google.com/view/nadiaott/bio)
 
-* [GoogleScholar page](https://scholar.google.com/citations?user=V-EnCCEAAAAJ&hl=en)
+* [institute page](https://www.sdu.dk/en/forskning/qm/about-qm/employees/vip-staff/nadia-ott)
+
+* [GoogleScholar page](https://scholar.google.com/citations?user=GW9M10AAAAAJ&hl=en)
 
 * [MathGenealogy page](https://www.mathgenealogy.org/id.php?id=266602)
 
 
 ## Selected writings
+
+* [[Nadia Ott]], *Algebraicity of supermoduli of curves via Artin’s criteria* ([arXiv:2603.16254](https://arxiv.org/abs/2603.16254)).
+
+* [[Nadia Ott]], *Super Teichmüller Space* ([arXiv:2610.03488](https://arxiv.org/abs/2610.03488)).
+
+* [[Nadia Ott]], *A Direct Construction of Spinor-Valued Measures on Supermoduli with Ramond Punctures* ([arXiv:2612.28049](https://arxiv.org/abs/2612.28049)).
 
 On the [[supergeometry|super]]-[[moduli space]] of [[super Riemann surfaces]] (proving it is generically not "projected" in the presence of [[Ramond punctures]], in that it does not [[retraction|retract]] onto its bosonic [[body]]):
 
