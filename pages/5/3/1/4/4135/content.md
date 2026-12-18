@@ -14,9 +14,7 @@
 =--
 
 
-# Contents
-* table of contents
-{: toc}
+\tableofcontents
 
 ## Idea
 
@@ -285,30 +283,32 @@ $$
 
 Lecture notes:
 
-* _Hodge theory on Riemannian manifolds_ , lecture notes ([pdf](http://math.uh.edu/~minru/Riemann08/hodgetheory.pdf))
+* _Hodge theory on Riemannian manifolds_ , lecture notes &lbrack;[pdf](http://math.uh.edu/~minru/Riemann08/hodgetheory.pdf)&rbrack;
 
 Textbook accounts:
 
-* {#Frankel97} [[Theodore Frankel]], §14.1a in: *[[The Geometry of Physics - An Introduction]]*, Cambridge University Press (1997, 2004, 2012) \[<a href="https://doi.org/10.1017/CBO9781139061377">doi:10.1017/CBO9781139061377</a>\]
+* {#Frankel97} [[Theodore Frankel]]; §14.1a in: *[[The Geometry of Physics - An Introduction]]*, Cambridge University Press (1997, 2004, 2012) \[<a href="https://doi.org/10.1017/CBO9781139061377">doi:10.1017/CBO9781139061377</a>\]
 
 * {#Padmanabhan10} [[Thanu Padmanabhan]], §11.5 in: _Thermodynamical Aspects of Gravity: New insights_, Rep. Prog. Phys. **73** (2010) 046901 &lbrack;[arXiv:0911.5004](http://arxiv.org/abs/0911.5004)&rbrack;
 
 
 A unified perspective in terms of [[Berezin integration]]:
 
-* [[Leonardo Castellani]], [[Roberto Catenacci]], [[Pietro Antonio Grassi]], _The Hodge Operator Revisited_ ([arXiv:1511.05105](https://arxiv.org/abs/1511.05105))
+* [[Leonardo Castellani]], [[Roberto Catenacci]], [[Pietro Antonio Grassi]]: _The Hodge Operator Revisited_ &lbrack;[arXiv:1511.05105](https://arxiv.org/abs/1511.05105)&rbrack;
 
 Discussion in [[complex geometry]]:
 
-* {#BiquerdHoering08} O. Biquard, A. H&#246;ring, _K&#228;hler geometry and Hodge theory_, 2008 ([pdf](http://math.unice.fr/~hoering/hodge/hodge.pdf))
+* {#BiquerdHoering08} O. Biquard, A. H&#246;ring, _K&#228;hler geometry and Hodge theory_ (2008) &lbrack;[pdf](http://math.unice.fr/~hoering/hodge/hodge.pdf)&rbrack;
 
 With an eye towards application in [[supergravity]] and [[string theory]]:
 
-* {#BNS04} [[Igor Bandos]], [[Alexei Nurmagambetov]], [[Dmitri Sorokin]], Appendix A of _Various Faces of Type IIA Supergravity_, Nucl. Phys. B676 (2004) 189-228 ([arXiv:hep-th/0307153](https://arxiv.org/abs/hep-th/0307153))
+* {#BNS04} [[Igor Bandos]], [[Alexei Nurmagambetov]], [[Dmitri Sorokin]],; Appendix A of: _Various Faces of Type IIA Supergravity_, Nucl. Phys. B **676** (2004) 189--228 &lbrack;[arXiv:hep-th/0307153](https://arxiv.org/abs/hep-th/0307153)&rbrack;
 
 Discussion of the [[Hodge star operator]] on [[supermanifolds]] (in terms of [[picture changing operators]] and integral top-forms for [[integration over supermanifolds]]):
 
-* [[Leonardo Castellani]], [[Roberto Catenacci]], [[Pietro Antonio Grassi]], _Hodge Dualities on Supermanifolds_, Nuclear Physics B Volume 899, October 2015, Pages 570-593 ([arXiv:1507.01421](https://arxiv.org/abs/1507.01421))
+* [[Leonardo Castellani]], [[Roberto Catenacci]], [[Pietro Antonio Grassi]]: _Hodge Dualities on Supermanifolds_, Nuclear Physics B **899** (2015) 570--593 &lbrack;[arXiv:1507.01421](https://arxiv.org/abs/1507.01421)&rbrack;
+
+
 
 [[!redirects Hodge star operators]]
 
