@@ -34,6 +34,8 @@ On the [[moduli space of super Riemann surfaces|moduli space of]] [[super Rieman
 
 
 
+* [[Nadia Ott]], *Algebraicity of supermoduli of curves via Artin’s criteria* ([arXiv:2603.16254](https://arxiv.org/abs/2603.16254)).
+
 Further discussion of [[supergeometry|supergeometric]] [[Teichmüller space]]:
 
 * [[Robert Penner]], [[Anton Zeitlin]], _Decorated Super-Teichmüller Space_ ([arXiv:1509.06302](https://arxiv.org/abs/1509.06302))
@@ -41,6 +43,8 @@ Further discussion of [[supergeometry|supergeometric]] [[Teichmüller space]]:
 * Ivan C.H. Ip, [[Robert Penner]], [[Anton Zeitlin]], _$\mathcal{N}=2$ Super-Teichmüller Theory_, Advances in Mathematics 336 (2018) 409-454 ([arXiv:1605.08094](https://arxiv.org/abs/1605.08094))
 
 * [[Anton Zeitlin]], _Super-Teichmüller spaces and related structures_ ([arXiv:1811.09939](https://arxiv.org/abs/1811.09939))
+
+* [[Nadia Ott]], *Super Teichmüller Space* ([arXiv:2610.03488](https://arxiv.org/abs/2610.03488)).
 
 In relation to [[fat graphs]]:
 
