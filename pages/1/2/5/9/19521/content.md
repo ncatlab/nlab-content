@@ -187,7 +187,7 @@ is invertible in the homotopy category, hence that the composite is a [[weak equ
 Let $\mathcal{C}$, $\mathcal{D}$ be [[model categories]], and let 
 
 $$
-  \mathcal{C} \overset{\phantom{A}F\phantom{A}}{\longrightarrow} \mathcal{C}
+  \mathcal{C} \overset{\phantom{A}F\phantom{A}}{\longrightarrow} \mathcal{D}
 $$
 
 be a functor that is both a [[left Quillen functor]] as well as a [[right Quillen functor]]. This means equivalently that there is a [[2-morphism]] in the [[double category of model categories]] (Def. \ref{DoubleCategoryOfModelCategories}) of the form
