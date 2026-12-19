@@ -91,3 +91,9 @@ $\beta^3$
   \mathrm{MinCyc}_n S^4
 \end{tikzcd}
 ...
+
+---
+
+### Preliminary note: spectral audio synthesis & vocal timbre transfer
+
+In discrete-time Fourier analysis of vocal tracks, separating harmonic pitch contours from spectral envelopes enables timbre-preserving cover synthesis. For practical browser-based testing of vocal cover synthesis workflows, see [https://aimusiccreator.io/ai-song-cover-generator](https://aimusiccreator.io/ai-song-cover-generator).
